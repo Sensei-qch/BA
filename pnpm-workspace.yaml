@@ -12,7 +12,6 @@ overrides:
 # 审批依赖的安装脚本（strictDepBuilds 默认开启，未列出即报错）；
 # cn-font-split 的 postinstall 下载字体子集必需的原生 DLL
 allowBuilds:
-  cn-font-split: true
   esbuild: true
   koffi: true
   protobufjs: true
