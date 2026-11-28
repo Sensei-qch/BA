@@ -18,6 +18,25 @@ export function useLoading() {
   const resourceLoader = useResourceLoader()
   const { configs, waitForConfig } = useConfig()
 
+  // 加载看门狗：无论任何资源异常（网络慢 / 缓存错配 / PIXI 挂起），
+  // 到时强制进入大厅，避免永久卡在加载屏。正常情况 2~3 秒完成，不受影响。
+  let watchdogTimer: ReturnType<typeof setTimeout> | null = null
+  const clearWatchdog = () => {
+    if (watchdogTimer !== null) {
+      clearTimeout(watchdogTimer)
+      watchdogTimer = null
+    }
+  }
+  const armWatchdog = () => {
+    clearWatchdog()
+    watchdogTimer = setTimeout(() => {
+      if (loading.value) {
+        console.warn('加载超时（20s），强制进入大厅；部分角色可能降级为静态背景')
+        finishLoading()
+      }
+    }, 20000)
+  }
+
   // 平滑动画函数
   const animateProgress = () => {
     const current = percent.value
@@ -134,16 +153,18 @@ export function useLoading() {
   }
 
   onUnmounted(() => {
-    // 清理动画帧与资源加载状态
+    // 清理动画帧、看门狗与资源加载状态
     if (animationFrame.value) {
       cancelAnimationFrame(animationFrame.value)
     }
+    clearWatchdog()
     resourceLoader.reset()
   })
 
   // 完成加载（仅在资源全部就绪时调用）
   const finishLoading = () => {
-    // 清理动画
+    // 清理动画与看门狗
+    clearWatchdog()
     if (animationFrame.value) {
       cancelAnimationFrame(animationFrame.value)
       animationFrame.value = null
@@ -172,9 +193,11 @@ export function useLoading() {
 
   onMounted(() => {
     const begin = () => {
+      // 挂上看门狗：极端情况下 20s 后强制进大厅，杜绝永久卡加载
+      armWatchdog()
       startLoading().catch((error) => {
-        // 有意不强制进大厅：资源未全部就绪则留在加载屏（还原游戏必须加载完才进）
-        console.error('资源加载失败，停留在加载界面:', error)
+        // 资源异常时不再永久停留：看门狗会在超时后强制 finishLoading
+        console.error('资源加载失败，等待看门狗兜底:', error)
       })
     }
     // 减少动效时跳过人为延迟，否则让 Loading 先亮起再从 0% 开始
