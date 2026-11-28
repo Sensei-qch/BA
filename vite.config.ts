@@ -10,7 +10,6 @@ import { ViteImageOptimizer } from 'vite-plugin-image-optimizer'
 import { VitePWA } from 'vite-plugin-pwa'
 import type { ManifestOptions } from 'vite-plugin-pwa'
 import { createHtmlPlugin } from 'vite-plugin-html'
-import Font from 'vite-plugin-font'
 import yaml from '@rollup/plugin-yaml'
 import { l2dWebpPlugin } from './build/vite-plugin-l2d-webp.ts'
 import { createPublicWebpPlugins } from './build/vite-plugin-public-webp.ts'
@@ -25,8 +24,6 @@ import {
   PWA_SHOT_HEIGHT,
   PWA_SHOT_WIDTH
 } from './build/og-images.ts'
-
-type FontViteOptions = Parameters<typeof Font.vite>[0]
 
 interface BuildConfig {
   title?: string
@@ -132,11 +129,6 @@ export default defineConfig(async ({ mode }): Promise<UserConfig> => {
     configValidatePlugin(),
     bioMarkdownPlugin(),
     vue(),
-    Font.vite({
-      css: {
-        fontFamily: 'Resource Han Rounded CN'
-      }
-    } as FontViteOptions),
     createHtmlPlugin({
       inject: {
         data: {

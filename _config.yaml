@@ -53,12 +53,12 @@ manifest:
   # PWA图标配置
   icons:
     # 大尺寸图标 - 用于桌面安装
-    - src: /BA.png
+    - src: /favicon512.png
       sizes: 512x512
       purpose: any maskable
 
     # 小尺寸图标 - 用于移动设备
-    - src: /BA.png
+    - src: /favicon144.png
       sizes: 144x144
 
 # 个人游戏等级信息
@@ -71,54 +71,44 @@ pyroxene: 24000 # 青辉石初始值（首次访问后由本地「每日签到�
 # Iconfont JS（默认用仓库内置 public/js/iconfont.js；可改为 iconfont.cn 自建项目的 JS 链接）
 iconfont: /js/iconfont.js
 
-# 底部项目展示区域 - 显示相关项目链接
+# 底部项目展示区域 - 显示相关项目链接（办公类主站）
 dock:
-  # 项目1
+  # 项目1 - GitHub
   - name: github
     href: 'https://github.com'
     imgSrc: /img/github.png
 
-  # 项目2
-  - name: bilibili
-    href: 'https://bilibili.com'
-    imgSrc: /img/bilibili.png
-
-  # 项目3
-  - name: Waddle Project
-    href: 'https://waddle.cocotais.cn/'
-    imgSrc: /img/waddle2.png
-
-  # 项目4
-  - name: desmos
-    href: 'https://desmos.cn/'
-    imgSrc: /img/desmos.png
-
-  # 项目5
+  # 项目2 - Outlook 邮箱
   - name: outlook
     href: 'https://outlook.com'
     imgSrc: /img/outlook.png
 
-# 左侧联系方式区域
+  # 项目3 - OneNote
+  - name: onenote
+    href: 'https://www.onenote.com'
+    imgSrc: /img/onenote.png
+
+  # 项目4 - Netlify
+  - name: netlify
+    href: 'https://www.netlify.com'
+    imgSrc: /img/netlify.png
+
+# 左侧联系方式区域（娱乐类主站）
 contact:
-  # 联系方式1
-  - name: BandBBS
-    href: 'https://www.bandbbs.cn/members/969142/'
-    iconfont: icon-bandbbs
+  # 联系方式1 - 哔哩哔哩
+  - name: bilibili
+    href: 'https://www.bilibili.com'
+    imgSrc: /img/bilibili.png
 
-  # 联系方式2
-  - name: Gitee
-    href: 'https://gitee.com/sf-yuzifu'
-    iconfont: icon-gitee
+  # 联系方式2 - Desmos
+  - name: desmos
+    href: 'https://www.desmos.com'
+    imgSrc: /img/desmos.png
 
-  # 联系方式3
-  - name: Github
-    href: 'https://github.com/sf-yuzifu'
-    iconfont: icon-github
-
-  # 联系方式4
-  - name: BiliBili
-    href: 'https://space.bilibili.com/447666445'
-    iconfont: icon-bilibili
+  # 联系方式3 - Bing 搜索
+  - name: bing
+    href: 'https://www.bing.com'
+    imgSrc: /img/bing.png
 
 # 任务按钮配置 - 页面左下角的任务按钮
 task:
@@ -261,16 +251,6 @@ bio:
       atlas: 'CH0334_spr.atlas'
   btn:
     - name: 蔚蓝档案
-      path: /img/card/ba.png/l2d/CH0334_spr/'
-      # 骨骼动画文件
-      skel: 'CH0334_spr.skel'
-      # 纹理图集文件
-      atlas: 'CH0334_spr.atlas'
-  btn:
-    - name: 蔚蓝档案
       path: /img/card/ba.png
     - name: 明日方舟
       path: /img/card/arknight.png
-ard/arknight.png
-path: /img/card/arknight.png
-ard/arknight.png

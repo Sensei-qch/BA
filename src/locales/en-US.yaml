@@ -25,18 +25,16 @@ author: Yuzifu
 
 # Bottom project display area - Project name translations
 dock:
-  - name: Bandcomic
-  - name: BCM Converter
-  - name: Waddle
-  - name: Boxy
-  - name: Eat Fish Together
+  - name: github
+  - name: outlook
+  - name: onenote
+  - name: netlify
 
 # Left contact methods area - Contact method name translations
 contact:
-  - name: BandBBS
-  - name: Gitee
-  - name: Github
-  - name: BiliBili
+  - name: bilibili
+  - name: desmos
+  - name: bing
 
 # Task button configuration - Task button display text translation
 task:

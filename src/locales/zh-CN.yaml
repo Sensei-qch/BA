@@ -26,18 +26,16 @@ author: 小鱼yuzifu
 
 # 底部项目展示区域 - 项目名称翻译
 dock:
-  - name: 腕上漫画
-  - name: 编程猫格式工厂
-  - name: Waddle编辑器
-  - name: Boxy编辑器
-  - name: 一起吃小鱼
+  - name: github
+  - name: outlook
+  - name: onenote
+  - name: netlify
 
 # 左侧联系方式区域 - 联系方式名称翻译
 contact:
-  - name: BandBBS
-  - name: Gitee
-  - name: Github
-  - name: BiliBili
+  - name: bilibili
+  - name: desmos
+  - name: bing
 
 # 任务按钮配置 - 任务按钮显示文本翻译
 task:
