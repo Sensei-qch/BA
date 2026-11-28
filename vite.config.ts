@@ -160,20 +160,8 @@ export default defineConfig(async ({ mode }): Promise<UserConfig> => {
       },
       webp: {
         quality: 85
-      },
-      svg: {
-        multipass: true,
-        plugins: [
-          {
-            name: 'preset-default',
-            params: {
-              overrides: {
-                removeViewBox: false
-              }
-            }
-          }
-        ]
       }
+      // SVG 不做优化：图标为精简矢量，原样复制即可；也避免 svgo 版本差异导致的构建告警
     }),
     VitePWA({
       mode: 'production',
