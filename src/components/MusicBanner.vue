@@ -20,8 +20,19 @@ const {
   beginSeek,
   updateSeek,
   endSeek,
-  seekTo
+  seekTo,
+  currentPoolIndex,
+  playlist,
+  loadAllMeta,
+  playByIndex
 } = useMusicPlayer()
+
+// 歌单展开状态
+const playlistOpen = ref(false)
+const togglePlaylist = () => {
+  playlistOpen.value = !playlistOpen.value
+  if (playlistOpen.value) loadAllMeta()
+}
 
 // 使用i18n配置系统
 const { configs } = useConfig()
@@ -221,6 +232,55 @@ onBeforeUnmount(() => {
           <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
         </svg>
       </button>
+      <button
+        type="button"
+        class="music-banner__btn css-cursor-hover-enabled"
+        :aria-label="translate?.musicPlaylist || '播放列表'"
+        :aria-expanded="playlistOpen"
+        @click.stop="togglePlaylist"
+      >
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3 6h13v2H3zm0 5h13v2H3zm0 5h9v2H3zM17 9l6 3-6 3z" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- 可展开歌单列表：显示播放池全部曲目，高亮当前，点选切歌 -->
+    <div v-if="playlistOpen" class="music-banner__playlist" @pointerdown.stop @click.stop>
+      <div class="music-banner__playlist-head">
+        <span>{{ translate?.musicPlaylist || '播放列表' }}（{{ playlist.length }}）</span>
+        <button
+          type="button"
+          class="music-banner__playlist-close"
+          :aria-label="translate?.cancel || '关闭'"
+          @click="playlistOpen = false"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3z" />
+          </svg>
+        </button>
+      </div>
+      <ul class="music-banner__playlist-items">
+        <li
+          v-for="(entry, index) in playlist"
+          :key="index"
+          class="music-banner__playlist-item"
+          :class="{ 'is-current': index === currentPoolIndex }"
+        >
+          <button
+            type="button"
+            class="music-banner__playlist-track"
+            @click="playByIndex(index)"
+          >
+            <span class="music-banner__playlist-no">{{ index + 1 }}</span>
+            <span class="music-banner__playlist-meta">
+              <span class="music-banner__playlist-name">{{ entry.name }}</span>
+              <span class="music-banner__playlist-artist">{{ entry.artist }}</span>
+            </span>
+            <span v-if="index === currentPoolIndex" class="music-banner__playlist-now" aria-hidden="true">♪</span>
+          </button>
+        </li>
+      </ul>
     </div>
 
     <!-- mini 圆盘模式：整盘即播放/暂停大按钮——真实 button 覆盖盘面，键盘可达；
@@ -623,6 +683,146 @@ onBeforeUnmount(() => {
 @media screen and (max-width: 300px), screen and (max-height: 440px) {
   .music-banner {
     display: none !important;
+  }
+}
+
+/* ---- 可展开歌单列表 ---- */
+.music-banner__playlist {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + clamp(8px, calc(0.5 * var(--u)), 100vw));
+  width: clamp(280px, calc(20 * var(--u)), 100vw);
+  max-height: clamp(280px, calc(22 * var(--u)), 60vh);
+  display: flex;
+  flex-direction: column;
+  background: rgba(8, 26, 48, 0.94);
+  border: 1px solid rgba(137, 213, 253, 0.35);
+  border-radius: clamp(10px, calc(0.625 * var(--u)), 100vw);
+  box-shadow: 0 clamp(6px, calc(0.375 * var(--u)), 100vw)
+    clamp(16px, calc(1 * var(--u)), 100vw) rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  z-index: 30;
+  overflow: hidden;
+  color: #fff;
+}
+
+.music-banner__playlist-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(8px, calc(0.5 * var(--u)), 100vw)
+    clamp(12px, calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(15px, calc(0.9375 * var(--u)), 100vw);
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  flex-shrink: 0;
+}
+
+.music-banner__playlist-close {
+  appearance: none;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  width: clamp(22px, calc(1.375 * var(--u)), 100vw);
+  height: clamp(22px, calc(1.375 * var(--u)), 100vw);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.music-banner__playlist-close svg {
+  width: 100%;
+  height: 100%;
+}
+
+.music-banner__playlist-items {
+  list-style: none;
+  margin: 0;
+  padding: clamp(4px, calc(0.25 * var(--u)), 100vw) 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.music-banner__playlist-item.is-current {
+  background: rgba(137, 213, 253, 0.16);
+}
+
+.music-banner__playlist-track {
+  appearance: none;
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  padding: clamp(6px, calc(0.375 * var(--u)), 100vw)
+    clamp(12px, calc(0.75 * var(--u)), 100vw);
+  text-align: left;
+  font: inherit;
+}
+.music-banner__playlist-track:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.music-banner__playlist-track:active {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.music-banner__playlist-no {
+  font-size: clamp(13px, calc(0.8125 * var(--u)), 100vw);
+  color: rgba(255, 255, 255, 0.55);
+  min-width: clamp(18px, calc(1.125 * var(--u)), 100vw);
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.music-banner__playlist-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.music-banner__playlist-name,
+.music-banner__playlist-artist {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.music-banner__playlist-name {
+  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  font-weight: 600;
+}
+.music-banner__playlist-artist {
+  font-size: clamp(12px, calc(0.75 * var(--u)), 100vw);
+  color: rgba(255, 255, 255, 0.65);
+}
+.music-banner__playlist-now {
+  color: #89d5fd;
+  font-size: clamp(16px, calc(1 * var(--u)), 100vw);
+  flex-shrink: 0;
+}
+
+/* 展开歌单时禁止卡片整体的按下缩放反馈 */
+.music-banner:has(.music-banner__playlist):active {
+  transform: none;
+}
+
+/* mini 圆盘模式下：歌单锚定到圆盘下方，宽度不随圆盘缩 */
+.music-banner.is-mini .music-banner__playlist {
+  left: 50%;
+  bottom: auto;
+  top: calc(100% + clamp(20px, calc(1.25 * var(--u)), 100vw));
+  transform: translateX(-50%);
+  width: clamp(260px, calc(20 * var(--u)), 82vw);
+}
+
+/* 极窄屏：歌单尽量占满可用宽度 */
+@media screen and (max-width: 495px) {
+  .music-banner__playlist {
+    width: clamp(240px, 78vw, 100vw);
   }
 }
 </style>
