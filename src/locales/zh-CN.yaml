@@ -34,8 +34,7 @@ dock:
 # 左侧联系方式区域 - 联系方式名称翻译
 contact:
   - name: bilibili
-  - name: desmos
-  - name: bing
+  - name: github
 
 # 任务按钮配置 - 任务按钮显示文本翻译
 task:

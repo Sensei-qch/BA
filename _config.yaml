@@ -95,20 +95,15 @@ dock:
 
 # 左侧联系方式区域（娱乐类主站）
 contact:
-  # 联系方式1 - 哔哩哔哩
+  # 联系方式1 - 我的哔哩哔哩主页（苦力sensei）
   - name: bilibili
-    href: 'https://www.bilibili.com'
+    href: 'https://space.bilibili.com/3706986128476915'
     imgSrc: /img/bilibili.webp
 
-  # 联系方式2 - Desmos
-  - name: desmos
-    href: 'https://www.desmos.com'
-    imgSrc: /img/desmos.webp
-
-  # 联系方式3 - Bing 搜索
-  - name: bing
-    href: 'https://www.bing.com'
-    imgSrc: /img/bing.webp
+  # 联系方式2 - 我的 GitHub 主页（Sensei-qch）
+  - name: github
+    href: 'https://github.com/Sensei-qch'
+    imgSrc: /img/github.png
 
 # 任务按钮配置 - 页面左下角的任务按钮
 task:
