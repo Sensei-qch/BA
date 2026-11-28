@@ -1,0 +1,29 @@
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# 本地环境变量（备案号等敏感信息不提交）
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# 日志与缓存
+*.log
+pnpm-debug.log*
+npm-debug.log*
+yarn-error.log*
+.cache/
+coverage/
+
+# 编辑器 / 系统
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
