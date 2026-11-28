@@ -110,6 +110,7 @@ translate:
   musicPause: 暂停
   musicNext: 下一首
   musicProgress: 播放进度
+  musicPlaylist: 播放列表
   settings: 设置
   settingsAudio: 音量
   settingsPresentation: 演出
