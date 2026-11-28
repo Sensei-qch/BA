@@ -12,8 +12,8 @@ const icpTitle = computed(() => configs.value?.icp?.title || '备案信息')
 <template>
   <!-- id 保留给 init/links.ts 的幕布跳转排除钩子；样式走 BEM class -->
   <div id="icp-container" class="icp-banner" data-tour="icp">
-    <img class="icp-banner__bg" src="/img/bannerBG.png" alt="" draggable="false" />
-    <img class="icp-banner__ribbon" src="/img/banner.png" alt="" draggable="false" />
+    <img class="icp-banner__bg" src="/img/bannerBG.webp" alt="" draggable="false" />
+    <img class="icp-banner__ribbon" src="/img/banner.webp" alt="" draggable="false" />
     <template v-if="ifICP || ifGongan">
       <!-- 顶部描边立体字角标（仿游戏 EVENT! 标签）：一半探出卡片上边缘 -->
       <span class="icp-banner__title">{{ icpTitle }}</span>

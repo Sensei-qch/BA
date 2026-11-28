@@ -81,12 +81,12 @@ dock:
   # 项目2 - Outlook 邮箱
   - name: outlook
     href: 'https://outlook.com'
-    imgSrc: /img/outlook.png
+    imgSrc: /img/outlook.webp
 
   # 项目3 - OneNote
   - name: onenote
     href: 'https://www.onenote.com'
-    imgSrc: /img/onenote.png
+    imgSrc: /img/onenote.webp
 
   # 项目4 - Netlify
   - name: netlify
@@ -98,17 +98,17 @@ contact:
   # 联系方式1 - 哔哩哔哩
   - name: bilibili
     href: 'https://www.bilibili.com'
-    imgSrc: /img/bilibili.png
+    imgSrc: /img/bilibili.webp
 
   # 联系方式2 - Desmos
   - name: desmos
     href: 'https://www.desmos.com'
-    imgSrc: /img/desmos.png
+    imgSrc: /img/desmos.webp
 
   # 联系方式3 - Bing 搜索
   - name: bing
     href: 'https://www.bing.com'
-    imgSrc: /img/bing.png
+    imgSrc: /img/bing.webp
 
 # 任务按钮配置 - 页面左下角的任务按钮
 task:
@@ -236,6 +236,6 @@ bio:
       atlas: 'CH0334_spr.atlas'
   btn:
     - name: 蔚蓝档案
-      path: /img/card/ba.png
+      path: /img/card/ba.webp
     - name: 明日方舟
-      path: /img/card/arknight.png
+      path: /img/card/arknight.webp
