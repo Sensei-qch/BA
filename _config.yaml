@@ -88,7 +88,7 @@ dock:
     href: 'https://www.onenote.com'
     imgSrc: /img/onenote.webp
 
-  # 项目4 - OneNote
+  # 项目4 - bing
   - name: bing
     href: 'https://bing.com'
     imgSrc: /img/bing.webp
