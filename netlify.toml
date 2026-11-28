@@ -19,14 +19,19 @@
   to = "/index.html"
   status = 200
 
-# Live2D 骨骼/图集文件不缓存，保证更新后立即生效
+# Live2D 骨骼/图集文件
+# skel 是 4.2MB 的二进制文本（JSON 变体），默认 MIME=application/octet-stream 不在
+# Netlify 自动压缩白名单，导致国内裸传极易超时卡在加载 43%。
+# 这里把它的 Content-Type 声明为 application/json，触发 Netlify 的 brotli 自动压缩
+# （4.2MB -> 约 1MB）；PIXI/Spine 按字节解析，不依赖 MIME，不影响加载。
 [[headers]]
-  for = "/l2d/*.atlas"
+  for = "/l2d/*.skel"
   [headers.values]
+    Content-Type = "application/json"
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
-  for = "/l2d/*.skel"
+  for = "/l2d/*.atlas"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
