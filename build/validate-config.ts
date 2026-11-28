@@ -7,7 +7,7 @@ import { loadEnv, type Plugin } from 'vite'
 import { resolveOgShots } from './og-images.ts'
 import { substituteEnv } from './env-substitute.ts'
 
-const LOCALES = ['zh-CN', 'zh-TW', 'en-US', 'ja-JP'] as const
+const LOCALES = ['zh-CN'] as const
 const LOBBY_INDEX_KEY = /^memorialLobbies\[(\d+)\]$/
 
 const nonEmpty = z.string().min(1, '不能为空')
@@ -355,11 +355,11 @@ export function validateProjectConfig(
 
   const bioDir = path.join(root, 'bio')
   if (!fs.existsSync(bioDir) || !fs.statSync(bioDir).isDirectory()) {
-    errors.push('  bio/: 目录不存在（请创建 bio/{locale}.md，例如 bio/en-US.md）')
+    errors.push('  bio/: 目录不存在（请创建 bio/{locale}.md，例如 bio/zh-CN.md）')
   } else {
     const bioFiles = fs.readdirSync(bioDir).filter((name) => name.toLowerCase().endsWith('.md'))
     if (bioFiles.length === 0) {
-      errors.push('  bio/: 至少需要一个 .md 文件（缺语言时回退到 en-US）')
+      errors.push('  bio/: 至少需要一个 .md 文件（缺语言时回退到 zh-CN）')
     }
   }
 

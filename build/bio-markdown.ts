@@ -27,7 +27,7 @@ class BioRenderer extends Renderer {
 
 const bioRenderer = new BioRenderer()
 
-/** 将 bio/{locale}.md 编译为 HTML 字符串模块；缺语言时由页面回退到 en-US */
+/** 将 bio/{locale}.md 编译为 HTML 字符串模块；缺语言时由页面回退到 zh-CN */
 export function bioMarkdownPlugin(): Plugin {
   let root = process.cwd()
   return {

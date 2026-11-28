@@ -62,11 +62,11 @@ async function renderOgJpeg(absSrc: string): Promise<Buffer> {
 function readBioLabel(root: string): string {
   try {
     const locale = load(
-      fs.readFileSync(path.join(root, 'src', 'locales', 'en-US.yaml'), 'utf8')
+      fs.readFileSync(path.join(root, 'src', 'locales', 'zh-CN.yaml'), 'utf8')
     ) as { translate?: { bio?: string } }
     if (locale.translate?.bio) return locale.translate.bio
   } catch {
-    /* 缺语言包时用英文兜底，与 _config.yaml 默认语言一致 */
+    /* 缺语言包时用中文兜底，与 _config.yaml 默认语言一致 */
   }
   return 'Biography'
 }

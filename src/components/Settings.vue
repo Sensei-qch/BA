@@ -4,7 +4,6 @@ import { useConfig } from '@/composables/useConfig'
 import { useGuide } from '@/composables/useGuide'
 import SettingsAboutTab from '@/components/settings/SettingsAboutTab.vue'
 import SettingsAudioTab from '@/components/settings/SettingsAudioTab.vue'
-import SettingsLanguageTab from '@/components/settings/SettingsLanguageTab.vue'
 import SettingsPresentationTab from '@/components/settings/SettingsPresentationTab.vue'
 
 const props = defineProps<{
@@ -19,13 +18,12 @@ const { configs } = useConfig()
 
 const t = computed(() => configs.value?.translate ?? {})
 
-type TabKey = 'audio' | 'presentation' | 'language' | 'about'
+type TabKey = 'audio' | 'presentation' | 'about'
 const activeTab = ref<TabKey>('audio')
 
 const tabs = computed<Array<{ key: TabKey; label: string }>>(() => [
   { key: 'audio', label: t.value.settingsAudio || 'Volume' },
   { key: 'presentation', label: t.value.settingsPresentation || 'Presentation' },
-  { key: 'language', label: t.value.settingsLanguage || 'Language' },
   { key: 'about', label: t.value.about || 'About' }
 ])
 
@@ -111,7 +109,6 @@ const moveTab = (step: number) => {
       <div class="panel scroll-hidden" role="tabpanel">
         <SettingsAudioTab v-if="activeTab === 'audio'" />
         <SettingsPresentationTab v-else-if="activeTab === 'presentation'" />
-        <SettingsLanguageTab v-else-if="activeTab === 'language'" />
         <SettingsAboutTab v-else-if="activeTab === 'about'" />
       </div>
     </div>

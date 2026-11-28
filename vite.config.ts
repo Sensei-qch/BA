@@ -178,9 +178,11 @@ export default defineConfig(async ({ mode }): Promise<UserConfig> => {
     VitePWA({
       mode: 'production',
       base: '/',
-      registerType: 'prompt',
+      registerType: 'autoUpdate',
       injectRegister: 'auto',
       workbox: {
+        clientsClaim: true,
+        skipWaiting: true,
         // SPA 导航回退（navigateFallback 默认为 index.html）不拦截静态资源直链：
         // URL 带文件扩展名时不返回 index.html，直接走网络，避免图片/媒体/CSS 直链被回退成首页
         navigateFallbackDenylist: [/\.[a-zA-Z0-9]{1,10}(\?.*)?$/],

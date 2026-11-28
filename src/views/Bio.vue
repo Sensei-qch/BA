@@ -7,7 +7,7 @@ import LevelCard from '@/components/LevelCard.vue'
 import Live2D from '@/components/Live2D.vue'
 import type { BioBtn } from '@/types/config'
 
-const BIO_FALLBACK_LOCALE = 'en-US'
+const BIO_FALLBACK_LOCALE = 'zh-CN'
 
 const bioPages = import.meta.glob('../../bio/*.md', {
   eager: true,

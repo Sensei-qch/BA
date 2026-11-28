@@ -7,7 +7,8 @@ import { detectBrowserLanguage, createConfigLoader } from './configUtils'
 export type LocalePreference = 'auto' | LocaleCode
 
 const LOCALE_STORAGE_KEY = 'fa-locale'
-const SUPPORTED_LOCALES: LocaleCode[] = ['zh-CN', 'zh-TW', 'en-US', 'ja-JP']
+// 站点只保留中文：支持列表 / 默认语言均锁死为 zh-CN
+const SUPPORTED_LOCALES: LocaleCode[] = ['zh-CN']
 
 const isLocaleCode = (value: string): value is LocaleCode =>
   SUPPORTED_LOCALES.includes(value as LocaleCode)
@@ -136,19 +137,16 @@ const createLocaleLoader = (importFn: () => Promise<{ default: AppConfig }>) => 
   }
 }
 
-// 支持的语言配置
+// 支持的语言配置（站点仅中文）
 const localeConfigs = {
-  'zh-CN': createLocaleLoader(() => import('../locales/zh-CN.yaml')),
-  'zh-TW': createLocaleLoader(() => import('../locales/zh-TW.yaml')),
-  'en-US': createLocaleLoader(() => import('../locales/en-US.yaml')),
-  'ja-JP': createLocaleLoader(() => import('../locales/ja-JP.yaml'))
+  'zh-CN': createLocaleLoader(() => import('../locales/zh-CN.yaml'))
 }
 
 // 创建配置加载器
 const configLoader = createConfigLoader(localeConfigs)
 
 // 全局状态（单例模式）
-const globalCurrentLocale = ref('en-US')
+const globalCurrentLocale = ref('zh-CN')
 const globalLocalePreference = ref<LocalePreference>('auto')
 const globalCurrentConfig: Ref<AppConfig | null> = ref(null)
 const globalIsLoading = ref(false)
@@ -189,7 +187,7 @@ const loadConfig = async () => {
   } catch (error) {
     if (token !== configLoadToken) return
     console.error('加载配置失败:', error)
-    // 使用兜底配置；文案与项目默认语言 en-US 一致（同 init/pwa.ts 的兜底）
+    // 使用兜底配置；文案与项目默认语言 zh-CN 一致（同 init/pwa.ts 的兜底）
     globalCurrentConfig.value = {
       level: 1,
       exp: 0,
@@ -198,12 +196,12 @@ const loadConfig = async () => {
       contact: [],
       memorialLobbies: [],
       banner: { musicID: [] },
-      title: 'BA Archive',
+      title: 'BA档案',
       translate: {
-        info: 'Update',
-        update: 'A new version is available. Refresh now?',
-        ok: 'Refresh',
-        cancel: 'Later'
+        info: '通知',
+        update: '老师！站点已更新，刷新即可访问最新内容！',
+        ok: '刷新',
+        cancel: '稍后'
       }
     }
   } finally {
@@ -260,7 +258,7 @@ export function useConfig() {
       })
     } catch (error) {
       console.error('语言检测失败:', error)
-      globalCurrentLocale.value = 'en-US' // 备用语言
+      globalCurrentLocale.value = 'zh-CN' // 备用语言
       globalIsInitialized.value = true
       registerLocaleStorageSync()
     }

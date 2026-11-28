@@ -14,24 +14,24 @@ export function initPWA() {
         try {
           config = await waitForConfig()
         } catch (error) {
-          // 配置加载超时等极端情况：使用兜底文案（与项目默认语言 en-US 一致），保证更新提示不丢失
+          // 配置加载超时等极端情况：使用兜底文案（与项目默认语言 zh-CN 一致），保证更新提示不丢失
           console.error('等待配置失败，PWA 更新提示使用兜底文案:', error)
           config = {
             translate: {
-              info: 'Update',
-              update: 'A new version is available. Refresh now?',
-              ok: 'Refresh',
-              cancel: 'Later'
+              info: '通知',
+              update: '老师！站点已更新，刷新即可访问最新内容！',
+              ok: '刷新',
+              cancel: '稍后'
             }
           }
         }
 
         const t = config.translate
         Modal.open({
-          title: t?.info ?? 'Update',
-          content: t?.update ?? 'A new version is available. Refresh now?',
-          okText: t?.ok ?? 'Refresh',
-          cancelText: t?.cancel ?? 'Later',
+          title: t?.info ?? '通知',
+          content: t?.update ?? '老师！站点已更新，刷新即可访问最新内容！',
+          okText: t?.ok ?? '刷新',
+          cancelText: t?.cancel ?? '稍后',
           onOk: () => {
             updateSW(true)
           }
