@@ -87,7 +87,7 @@
 
 /* 背景样式 */
 .app-background {
-  background-image: url('/shitim/Event_Main_Stage_Bg.png');
+  background-image: url('/shitim/Event_Main_Stage_Bg.webp');
   background-position: center;
   background-size: cover;
   width: 100%;

@@ -9,10 +9,10 @@ const percentInt = computed(() => Math.floor(props.percent * 100))
 const canPlayTransition = canPlayTransitionVideo()
 
 const imgList = [
-  '/img/loading/avatar1.png',
-  '/img/loading/avatar2.png',
-  '/img/loading/avatar3.png',
-  '/img/loading/avatar4.png'
+  '/img/loading/avatar1.webp',
+  '/img/loading/avatar2.webp',
+  '/img/loading/avatar3.webp',
+  '/img/loading/avatar4.webp'
 ]
 const imgUrl = ref(imgList[0])
 
@@ -45,7 +45,7 @@ onUnmounted(() => {
           <source :src="TRANSITION_SETS.plana.webm" type='video/webm; codecs="vp9"' />
         </video>
         <img src="/shitim/Tran_Shitim_Icon.png" alt="" />
-        <img src="/shitim/Event_Main_Stage_Bg_Purple.png" alt="" />
+        <img src="/shitim/Event_Main_Stage_Bg_Purple.webp" alt="" />
       </div>
     </div>
     <div class="progress_wrapper">
@@ -96,7 +96,7 @@ img {
 }
 
 .loading_wrapper {
-  background: url('/img/loading/bg.png') center;
+  background: url('/img/loading/bg.webp') center;
   background-size: cover;
   overflow: hidden;
   z-index: 99;

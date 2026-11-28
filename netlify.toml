@@ -25,18 +25,49 @@
 # 这里把它的 Content-Type 声明为 application/json，触发 Netlify 的 brotli 自动压缩
 # （4.2MB -> 约 1MB）；PIXI/Spine 按字节解析，不依赖 MIME，不影响加载。
 [[headers]]
-  for = "/l2d/*.skel"
+  for = "/l2d/**/*.skel"
   [headers.values]
     Content-Type = "application/json"
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
-  for = "/l2d/*.atlas"
+  for = "/l2d/**/*.atlas"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
 # 静态资源长缓存
 [[headers]]
   for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# 图片 / 语音 / 视频等不变资源长缓存：国内重复访问无需每次校验，减少往返延迟
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/shitim/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/l2d/**/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/l2d/**/*.mp3"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.webm"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.mov"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"

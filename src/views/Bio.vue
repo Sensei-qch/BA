@@ -210,7 +210,7 @@ onUnmounted(() => {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url('/shitim/Event_Main_Stage_Bg.png');
+  background-image: url('/shitim/Event_Main_Stage_Bg.webp');
   background-position: center;
   background-size: cover;
   z-index: -1;

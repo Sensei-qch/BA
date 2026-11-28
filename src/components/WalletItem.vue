@@ -23,8 +23,8 @@ const props = defineProps<{
 const { ap, maxAp, gold, pyroxene, apTooltip, goldTooltip, pyroxeneTooltip } = useWallet()
 
 const icons: Record<WalletKind, string> = {
-  ap: '/img/ap.png',
-  gold: '/img/gold.png',
+  ap: '/img/ap.webp',
+  gold: '/img/gold.webp',
   pyroxene: '/img/pyroxene.png'
 }
 

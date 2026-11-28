@@ -14,12 +14,12 @@ export const TRANSITION_SETS: Record<TransitionVariant, TransitionSet> = {
   arona: {
     mov: '/transfrom.mov',
     webm: '/transfrom.webm',
-    curtainBg: '/shitim/Event_Main_Stage_Bg.png'
+    curtainBg: '/shitim/Event_Main_Stage_Bg.webp'
   },
   plana: {
     mov: '/transfrom_plana.mov',
     webm: '/transfrom_plana.webm',
-    curtainBg: '/shitim/Event_Main_Stage_Bg_Purple.png'
+    curtainBg: '/shitim/Event_Main_Stage_Bg_Purple.webp'
   }
 }
 

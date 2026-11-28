@@ -19,7 +19,7 @@ const props = defineProps<{
 }>()
 
 const currentConfig = computed(() => configs.value)
-const img = ref('/img/max.png')
+const img = ref('/img/max.webp')
 const showMin = ref(false)
 const showSettings = ref(false)
 // 触屏设备（hover: none）状态
@@ -28,7 +28,7 @@ const hover = ref(hoverMedia.matches)
 
 const change = () => {
   if (!props.canskip) {
-    img.value = img.value === '/img/min.png' ? '/img/max.png' : '/img/min.png'
+    img.value = img.value === '/img/min.webp' ? '/img/max.webp' : '/img/min.webp'
     emit('switch')
   }
 }
