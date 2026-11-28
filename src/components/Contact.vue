@@ -34,12 +34,12 @@ const contacts = computed(() => {
   position: absolute;
   left: calc(clamp(20px, calc(1.25 * var(--u)), 100vw) + var(--safe-left));
   top: calc(clamp(186px, calc(11.625 * var(--u)), 100vw) + var(--safe-top));
-  display: grid;
-  grid-template-columns: repeat(2, clamp(130px, calc(8.125 * var(--u)), 100vw));
-  grid-gap: clamp(20px, calc(1.25 * var(--u)), 100vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(20px, calc(1.25 * var(--u)), 100vw);
   height: auto;
   z-index: 2;
-  justify-items: center;
 }
 
 .contact {
@@ -50,8 +50,7 @@ const contacts = computed(() => {
   align-items: center;
   justify-content: flex-end;
   position: relative;
-  bottom: clamp(15px, calc(0.9375 * var(--u)), 100vw);
-  margin: 0 clamp(20px, calc(1.25 * var(--u)), 100vw);
+  margin: 0;
   transition: transform 0.05s;
 }
 
@@ -96,13 +95,11 @@ const contacts = computed(() => {
 @media screen and (max-width: 495px), screen and (max-height: 768px) {
   .contact-box {
     top: calc(clamp(148px, calc(11.625 * var(--u)), 100vw) + var(--safe-top));
-    grid-template-columns: repeat(2, clamp(80px, calc(8.125 * var(--u)), 100vw));
-    grid-gap: clamp(6px, calc(1.25 * var(--u)), 100vw);
+    gap: clamp(8px, calc(1.25 * var(--u)), 100vw);
   }
 
   .contact {
-    bottom: clamp(8px, calc(0.9375 * var(--u)), 100vw);
-    margin: 0 clamp(4px, calc(1.25 * var(--u)), 100vw);
+    margin: 0;
   }
 
   .contact span {

@@ -93,6 +93,31 @@ dock:
     href: 'https://www.netlify.com'
     imgSrc: /img/netlify.png
 
+  # 项目5 - Cloudflare
+  - name: cloudflare
+    href: 'https://www.cloudflare.com'
+    imgSrc: /img/cloudflare.svg
+
+  # 项目6 - QQ 邮箱
+  - name: qqmail
+    href: 'https://mail.qq.com'
+    imgSrc: /img/qqmail.svg
+
+  # 项目7 - bilibili 主站
+  - name: bilibili
+    href: 'https://www.bilibili.com'
+    imgSrc: /img/bilibili.webp
+
+  # 项目8 - Desmos 图形计算器
+  - name: desmos
+    href: 'https://www.desmos.com'
+    imgSrc: /img/desmos.webp
+
+  # 项目9 - Bing 搜索
+  - name: bing
+    href: 'https://www.bing.com'
+    imgSrc: /img/bing.webp
+
 # 左侧联系方式区域（娱乐类主站）
 contact:
   # 联系方式1 - 我的哔哩哔哩主页（苦力sensei）
@@ -229,8 +254,5 @@ bio:
       skel: 'CH0334_spr.skel'
       # 纹理图集文件
       atlas: 'CH0334_spr.atlas'
-  btn:
-    - name: 蔚蓝档案
-      path: /img/card/ba.webp
-    - name: 明日方舟
-      path: /img/card/arknight.webp
+  # 自我介绍按钮已移除（蔚蓝档案 / 明日方舟）
+  btn: []

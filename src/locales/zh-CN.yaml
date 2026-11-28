@@ -30,6 +30,11 @@ dock:
   - name: outlook
   - name: onenote
   - name: netlify
+  - name: cloudflare
+  - name: qqmail
+  - name: bilibili
+  - name: desmos
+  - name: bing
 
 # 左侧联系方式区域 - 联系方式名称翻译
 contact:
@@ -38,7 +43,7 @@ contact:
 
 # 任务按钮配置 - 任务按钮显示文本翻译
 task:
-  name: 个人博客
+  name: GitHub储存
 
 # ICP备案信息标题
 icp:
@@ -157,6 +162,4 @@ translate:
   guideStep11Desc: 点按角色会触发对话台词与语音；摸摸头试试，移动手指（或光标）时她还会一直看着你哦。
 
 bio:
-  btn:
-    - name: 蔚蓝档案
-    - name: 明日方舟
+  btn: []
