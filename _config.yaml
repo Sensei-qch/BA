@@ -88,7 +88,12 @@ dock:
     href: 'https://www.onenote.com'
     imgSrc: /img/onenote.webp
 
-  # 项目4 - Netlify
+  # 项目4 - OneNote
+  - name: bing
+    href: 'https://bing.com'
+    imgSrc: /img/bing.webp
+
+  # 项目5- Netlify
   - name: netlify
     href: 'https://www.netlify.com'
     imgSrc: /img/netlify.png
