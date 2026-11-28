@@ -14,6 +14,14 @@ import {
 } from '@/composables/musicSources'
 import type { MusicGroupConfig } from '@/types/config'
 
+/** 歌单列表条目（导出以支持 useMusicPlayer 返回类型推导） */
+export interface PlaylistEntry {
+  name: string
+  artist: string
+  cover: string
+  status: 'idle' | 'loading' | 'ready' | 'error'
+}
+
 /**
  * BGM 播放器状态机（MusicBanner 的逻辑半边）：
  * 多源随机池、抽签不放回、Howl 装载/播放、失败分级降级、自动播放补播、进度同步。
@@ -130,6 +138,8 @@ export function useMusicPlayer() {
 
   /** 每次 playSong 递增：组件据此重置封面加载失败态（同 URL 连续两首也要重建 img 重试） */
   const songSeq = ref(0)
+  /** 当前正在播放的曲目在随机池中的索引（歌单列表高亮用；-1 表示未知/尚未解析到具体池项） */
+  const currentPoolIndex = ref(-1)
 
   /** 装载并播放一首歌曲（静音时只装载不播放，恢复音量后续播） */
   const playSong = (song: SongInfo) => {
@@ -203,6 +213,8 @@ export function useMusicPlayer() {
 
   const rebuildPool = (music: MusicGroupConfig | undefined) => {
     pool = buildMusicPool(music)
+    // 歌单列表骨架跟随随机池重建（本函数在 onMounted/watch 时才被调用，届时 rebuildPlaylist 已定义）
+    rebuildPlaylist()
   }
 
   const expandPlaylists = async (music: MusicGroupConfig | undefined) => {
@@ -222,6 +234,8 @@ export function useMusicPlayer() {
     }
     if (resolved.length > 0) {
       pool = [...pool, ...resolved]
+      // 歌单展开后曲目并入池，列表骨架同步扩展（已解析项保留，避免重复请求）
+      rebuildPlaylist()
     }
   }
 
@@ -261,7 +275,9 @@ export function useMusicPlayer() {
         return
       }
 
-      const item = pool[drawRandomIndex(pool)]
+      const index = drawRandomIndex(pool)
+      currentPoolIndex.value = index
+      const item = pool[index]
       console.log('尝试加载曲目:', item)
 
       const songData = await resolveTrack(item)
@@ -305,6 +321,113 @@ export function useMusicPlayer() {
     retryCount = 0
     skipCount = 0
     void addRandomSong()
+  }
+
+  // ---- 可展开歌单列表：懒解析元信息 + 缓存 + 点选播放 ----
+
+  const playlist = ref<PlaylistEntry[]>([])
+  /** 已解析曲目的缓存（含可播放 url），点选时直接复用，避免重复请求 */
+  const resolvedCache = new Map<number, SongInfo>()
+  let metaLoadStarted = false
+
+  const t = () => translate.value
+
+  /** 生成条目的占位显示（有本地元信息的源直接用，否则等待解析） */
+  const placeholderFor = (item: PoolItem): PlaylistEntry => {
+    switch (item.kind) {
+      case 'resolved':
+        return {
+          name: item.song.name || t()?.musicUnknownSong || 'Unknown song',
+          artist: item.song.artist || t()?.musicUnknownArtist || 'Unknown artist',
+          cover: item.song.cover || '',
+          status: 'ready'
+        }
+      case 'kuwo':
+      case 'local':
+        return {
+          name: item.name || t()?.musicUnknownSong || 'Unknown song',
+          artist: item.artist || t()?.musicUnknownArtist || 'Unknown artist',
+          cover: item.cover || '',
+          status: item.name ? 'ready' : 'idle'
+        }
+      default:
+        return {
+          name: t()?.musicUnknownSong || 'Unknown song',
+          artist: t()?.musicUnknownArtist || 'Unknown artist',
+          cover: '',
+          status: 'idle'
+        }
+    }
+  }
+
+  /** 解析单个条目的元信息（写入缓存与列表）；resolved 歌单项不触发封面 HEAD 升级 */
+  const ensureMeta = async (index: number): Promise<SongInfo> => {
+    const cached = resolvedCache.get(index)
+    if (cached) return cached
+    const item = pool[index]
+    if (!item) throw new Error('曲目不存在')
+    if (playlist.value[index]) playlist.value[index]!.status = 'loading'
+    try {
+      let song: SongInfo
+      if (item.kind === 'resolved') {
+        song = item.song
+      } else {
+        song = await resolveTrack(item)
+      }
+      resolvedCache.set(index, song)
+      playlist.value[index] = {
+        name: song.name || t()?.musicUnknownSong || 'Unknown song',
+        artist: song.artist || t()?.musicUnknownArtist || 'Unknown artist',
+        cover: song.cover || '',
+        status: 'ready'
+      }
+      return song
+    } catch (error) {
+      if (playlist.value[index]) playlist.value[index]!.status = 'error'
+      throw error
+    }
+  }
+
+  /** 首次展开歌单时，后台并行解析所有条目元信息（一次性，失败项保留 idle 可重试） */
+  const loadAllMeta = () => {
+    if (metaLoadStarted) return
+    metaLoadStarted = true
+    for (let i = 0; i < pool.length; i++) {
+      if (playlist.value[i]?.status === 'ready') continue
+      void ensureMeta(i).catch(() => {})
+    }
+  }
+
+  /** 重建随机池时同步重建歌单列表骨架 */
+  const rebuildPlaylist = () => {
+    resolvedCache.clear()
+    metaLoadStarted = false
+    playlist.value = pool.map(placeholderFor)
+  }
+
+  /** 点选歌单某首播放：解析/复用曲目 → 播放，并把该索引设为当前、从抽签袋移除避免重复 */
+  const playByIndex = (index: number) => {
+    autoplayBlocked = false
+    if (retryTimer) {
+      clearTimeout(retryTimer)
+      retryTimer = null
+    }
+    retryCount = 0
+    skipCount = 0
+    void (async () => {
+      await poolReady
+      try {
+        const song = await ensureMeta(index)
+        currentPoolIndex.value = index
+        // 同步抽签袋：把选中的索引从袋中移除，避免紧接着又随机抽到同一首
+        if (songBagSource === pool) songBag = songBag.filter((i) => i !== index)
+        songBagCurrentIndex = index
+        playSong(song)
+      } catch (error) {
+        console.error('播放选定曲目失败:', error)
+        retryOrHide()
+      }
+    })()
   }
 
   /** 自动播放被拦时的补播：用户首次点击页面（任意处）时恢复播放 */
@@ -383,6 +506,10 @@ export function useMusicPlayer() {
     progress,
     seeking,
     percent,
+    currentPoolIndex,
+    playlist,
+    loadAllMeta,
+    playByIndex,
     togglePlay,
     nextSong,
     beginSeek,
