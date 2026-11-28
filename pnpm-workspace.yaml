@@ -10,7 +10,7 @@ overrides:
   '@esotericsoftware/spine-core': 4.2.120
   '@esotericsoftware/spine-pixi-v8': 4.2.120
 # 审批依赖的安装脚本（strictDepBuilds 默认开启，未列出即报错）；
-# cn-font-split 的 postinstall 下载字体子集必需的原生 DLL
+# 字体已改为预生成 woff2，无需 cn-font-split 原生 DLL
 allowBuilds:
   esbuild: true
   koffi: true
