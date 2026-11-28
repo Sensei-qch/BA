@@ -18,8 +18,11 @@ export function useLoading() {
   const resourceLoader = useResourceLoader()
   const { configs, waitForConfig } = useConfig()
 
-  // 加载看门狗：无论任何资源异常（网络慢 / 缓存错配 / PIXI 挂起），
-  // 到时强制进入大厅，避免永久卡在加载屏。正常情况 2~3 秒完成，不受影响。
+  // 加载看门狗：仅在极端卡死时兜底，避免永久停在加载屏。
+  // 超时必须远大于 Live2D 大模型（4.2MB skel）在慢网络下的加载时间，
+  // 否则会在角色尚未加载完成时就强制进大厅，出现「有 HUD 但没角色」。
+  // 正常网络 2~3 秒完成，慢网络（境外 CDN）实测 30~60 秒，120 秒足够。
+  const WATCHDOG_TIMEOUT = 120000
   let watchdogTimer: ReturnType<typeof setTimeout> | null = null
   const clearWatchdog = () => {
     if (watchdogTimer !== null) {
@@ -31,10 +34,10 @@ export function useLoading() {
     clearWatchdog()
     watchdogTimer = setTimeout(() => {
       if (loading.value) {
-        console.warn('加载超时（20s），强制进入大厅；部分角色可能降级为静态背景')
+        console.warn('加载超时（120s），强制进入大厅；部分角色可能降级为静态背景')
         finishLoading()
       }
-    }, 20000)
+    }, WATCHDOG_TIMEOUT)
   }
 
   // 平滑动画函数
