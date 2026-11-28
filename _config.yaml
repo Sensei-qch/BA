@@ -224,21 +224,6 @@ memorialLobbies:
       offsetX: 40
       offsetY: 40
 
-  # 角色3 - Hina
-  - name: Hina_swimsuit
-    # Live2D模型文件路径
-    path: '/l2d/hina_swimsuit/'
-    # 骨骼动画文件
-    skel: 'CH0063_home.skel'
-    # 纹理图集文件
-    atlas: 'CH0063_home.atlas'
-    # 角色在屏幕中的水平位置偏移（0-1之间）
-    offset: 0.68
-    dialogueDisplay:
-      mode: auto
-      side: left
-      offsetX: -100
-      offsetY: 40
 
 bio:
   student:

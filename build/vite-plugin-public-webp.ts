@@ -12,9 +12,8 @@ const WEBP_QUALITY = 85
  * 不参与转换的 public/ 相对路径：
  * - favicon*.png：PWA manifest 图标与 HTML 引用，保持 PNG 兼容性
  * - l2d/：Spine 图集页由 vite-plugin-l2d-webp 专属处理（改写 .atlas 引用）
- * - cursors/：.cur 光标，非光栅优化对象
  */
-const EXCLUDE = /^(?:favicon\d+\.png|l2d\/|cursors\/)/i
+const EXCLUDE = /^(?:favicon\d+\.png|l2d\/)/i
 
 /** 递归收集 public/ 下的 png/jpg/jpeg（返回 public 相对路径，正斜杠） */
 async function collectImages(dir: string, base = ''): Promise<string[]> {

@@ -12,7 +12,6 @@ interface SettingsPersistedState {
   introSeen?: boolean
   /** 首访功能引导已读（非 UI 标志；设置→演出可重看，不重置本标记） */
   guideSeen?: boolean
-  clickEffect?: boolean
   /** 大厅 HUD 展开时 ← / → 切换回忆大厅角色 */
   lobbyArrowKeys?: boolean
 }
@@ -29,7 +28,6 @@ const voiceVolume = ref(DEFAULT_VOICE_VOLUME)
 const bgmMuted = ref(false)
 const bgmVolume = ref(DEFAULT_BGM_VOLUME)
 const introMode = ref<IntroMode>('once')
-const clickEffect = ref(true)
 const lobbyArrowKeys = ref(true)
 
 // 「已看过开场」不是用户可调项，不进 UI，只用于 introMode === 'once' 的判断
@@ -64,7 +62,6 @@ const applyPersistedState = (state: SettingsPersistedState) => {
     bgmMuted.value = state.bgmMuted ?? false
     bgmVolume.value = readVolume(state.bgmVolume, DEFAULT_BGM_VOLUME)
     introMode.value = state.introMode === 'always' ? 'always' : 'once'
-    clickEffect.value = state.clickEffect ?? true
     lobbyArrowKeys.value = state.lobbyArrowKeys ?? true
     if (state.introSeen !== undefined) introSeen = state.introSeen
     if (state.guideSeen !== undefined) guideSeen = state.guideSeen
@@ -86,7 +83,6 @@ const saveState = () => {
         introMode: introMode.value,
         introSeen,
         guideSeen,
-        clickEffect: clickEffect.value,
         lobbyArrowKeys: lobbyArrowKeys.value
       })
     )
@@ -126,7 +122,7 @@ const ensureInit = () => {
 
   scope.run(() => {
     watch(
-      [voiceMuted, voiceVolume, bgmMuted, bgmVolume, introMode, clickEffect, lobbyArrowKeys],
+      [voiceMuted, voiceVolume, bgmMuted, bgmVolume, introMode, lobbyArrowKeys],
       saveState
     )
   })
@@ -174,7 +170,6 @@ export function useSettings() {
     bgmMuted,
     bgmVolume,
     introMode,
-    clickEffect,
     lobbyArrowKeys,
     effectiveVoiceVolume,
     effectiveBgmVolume,

@@ -51,14 +51,6 @@ declare module 'virtual:pwa-register' {
   export function registerSW(options?: RegisterSWOptions): (reloadPage?: boolean) => Promise<void>
 }
 
-declare module 'ba-click-fx' {
-  export class BAClickFX {
-    constructor(options?: Record<string, unknown>)
-    destroy(): void
-  }
-  export default BAClickFX
-}
-
 interface BatteryManager extends EventTarget {
   level: number
   charging: boolean

@@ -8,7 +8,7 @@ import SettingRadio from '@/components/SettingRadio.vue'
 
 const { configs } = useConfig()
 const { prefersReducedMotion } = useReducedMotion()
-const { introMode, clickEffect, lobbyArrowKeys } = useSettings()
+const { introMode, lobbyArrowKeys } = useSettings()
 const { requestStart } = useGuide()
 
 const t = computed(() => configs.value?.translate ?? {})
@@ -24,13 +24,6 @@ const introOptions = computed(() => [
 ])
 
 const boolToSwitch = (value: boolean) => (value ? 'on' : 'off')
-
-const clickEffectSwitch = computed({
-  get: () => boolToSwitch(clickEffect.value),
-  set: (value: string) => {
-    clickEffect.value = value === 'on'
-  }
-})
 
 const lobbyArrowKeysSwitch = computed({
   get: () => boolToSwitch(lobbyArrowKeys.value),
@@ -59,17 +52,6 @@ const introSwitch = computed({
       v-model="introSwitch"
       :options="introOptions"
       :label="t.settingsIntro"
-      :disabled="prefersReducedMotion"
-    />
-  </section>
-
-  <section class="row">
-    <h3 class="row-title">{{ t.settingsClickFx || 'Click effect' }}</h3>
-    <p class="row-desc">{{ t.settingsClickFxDesc }}</p>
-    <SettingRadio
-      v-model="clickEffectSwitch"
-      :options="onOffOptions"
-      :label="t.settingsClickFx"
       :disabled="prefersReducedMotion"
     />
   </section>

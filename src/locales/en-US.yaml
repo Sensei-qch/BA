@@ -1,27 +1,27 @@
 # English Translation File
 
 # Website title - Displayed in browser tab
-title: Fish Archive
+title: BA Archive
 
 # Website description - Used for SEO and social media sharing
 description: A personal homepage in Blue Archive style.
 
 # Website keywords - Used for SEO, comma-separated
-keywords: 'Blue Archive, yuzifu, Personal Homepage'
+keywords: 'Blue Archive, Personal Homepage'
 
 # PWA application name configuration
 manifest:
   # PWA application full name
-  name: Fish Archive
+  name: BA Archive
 
   # PWA application short name - Used for desktop display
-  short_name: Fish Archive
+  short_name: BA Archive
 
   # PWA application description
   description: A personal homepage in Blue Archive style.
 
 # Website author display name
-author: Yuzifu
+author: BA Archive
 
 # Bottom project display area - Project name translations
 dock:
@@ -48,7 +48,6 @@ icp:
 memorialLobbies:
   - name: Aris(Battle)
   - name: Kei
-  - name: Hina(Swimsuit)
 
 # Aris (Battle) voice dialogue
 memorialLobbies[0]:
@@ -76,19 +75,6 @@ memorialLobbies[1]:
     CH0335_MemorialLobby_5_1: I will only say this here... I—
     CH0335_MemorialLobby_5_2: Do not hate you, Sensei.
 
-# Hina (Swimsuit) voice dialogue
-memorialLobbies[2]:
-  voice:
-    CH0063_MemorialLobby_1_1: Honestly, I've never understood people's fascination with the ocean.
-    CH0063_MemorialLobby_1_2: While everyone's having a good time, I've never felt the same way.
-    CH0063_MemorialLobby_2_1: It's blurry underwater, and I get nervous when my feet can't touch the ground.
-    CH0063_MemorialLobby_2_2: Sensei, have you ever felt that way before?
-    CH0063_MemorialLobby_3_1: I find it eerie... The way the sea is just a bottomless well at night.
-    CH0063_MemorialLobby_3_2: I hate how it feels like I'll be sucked in just looking at it.
-    CH0063_MemorialLobby_4_1: But, you know, I think I'm beginning to understand. At least a little bit.
-    CH0063_MemorialLobby_4_2: The ocean can be so beautiful.
-    CH0063_MemorialLobby_5_1: It's a new feeling but it's interesting too.
-    CH0063_MemorialLobby_5_2: Thank you, Sensei...for being here with me. And for everything you've taught me.
 
 # Common interface translation strings
 translate:

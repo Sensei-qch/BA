@@ -50,11 +50,9 @@ export function usePixiStage(hooks: PixiStageHooks): PixiStage {
     width: 2560,
     height: 1440,
     backgroundAlpha: 0,
-    // Spine 边缘由图集 alpha 平滑（MSAA 只作用于几何边缘，此处收益极小），
-    // 关闭 MSAA 并把渲染倍率压到 1.5，显著降低低端 GPU 的每帧光栅开销
-    antialias: false,
-    resolution: Math.min(typeof window !== 'undefined' ? window.devicePixelRatio || 1 : 1, 1.5),
-    powerPreference: 'high-performance'
+    // Spine 边缘由图集 alpha 平滑（MSAA 只作用于几何边缘，此处收益极小），关闭 MSAA 降开销。
+    // resolution / powerPreference 交给 tryCreatePixiApp 按设备能力多档重试决定
+    antialias: false
   }).then((app) => {
     if (!app) {
       webglFailed.value = true

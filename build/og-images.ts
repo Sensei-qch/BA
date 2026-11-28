@@ -146,7 +146,7 @@ export async function writeOgBuildArtifacts(
   const indexPath = path.join(outDir, 'index.html')
   const html = await fs.promises.readFile(indexPath, 'utf8')
   const titleMatch = html.match(/<title>([^<]*)<\/title>/)
-  const homeTitle = titleMatch?.[1] ?? 'Fish Archive'
+  const homeTitle = titleMatch?.[1] ?? 'BA Archive'
   const bioTitle = `${readBioLabel(root)} - ${homeTitle}`
   const bioDir = path.join(outDir, 'bio')
   await fs.promises.mkdir(bioDir, { recursive: true })

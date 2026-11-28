@@ -198,7 +198,7 @@ const loadConfig = async () => {
       contact: [],
       memorialLobbies: [],
       banner: { musicID: [] },
-      title: 'Fish Archive',
+      title: 'BA Archive',
       translate: {
         info: 'Update',
         update: 'A new version is available. Refresh now?',

@@ -4,19 +4,19 @@ import { useAboutCopyright } from '@/composables/useAboutCopyright'
 import { useConfig } from '@/composables/useConfig'
 
 const { configs } = useConfig()
-const { isOriginalAuthor, copyrightYear, authorName, isReady: aboutReady } = useAboutCopyright()
+const { copyrightYear, authorName, isReady: aboutReady } = useAboutCopyright()
 
 const t = computed(() => configs.value?.translate ?? {})
 const buildInfo = __BUILD_INFO__
 
 const projectTitle = computed(
-  () => configs.value?.manifest?.name || configs.value?.title || 'Fish Archive'
+  () => configs.value?.manifest?.name || configs.value?.title || 'BA Archive'
 )
 const projectDescription = computed(
   () => configs.value?.manifest?.description || configs.value?.description || ''
 )
 const projectIcon = computed(() => configs.value?.favicon || '/favicon144.png')
-const repoUrl = 'https://github.com/sf-yuzifu/BA-style-homepage'
+const repoUrl = 'https://github.com/Sensei-qch/BA'
 </script>
 
 <template>
@@ -37,7 +37,6 @@ const repoUrl = 'https://github.com/sf-yuzifu/BA-style-homepage'
     </div>
     <footer class="about-footer">
       <p class="about-copyright">© {{ copyrightYear }} {{ authorName }}</p>
-      <p v-if="!isOriginalAuthor" class="about-made-by">Made by 小鱼yuzifu</p>
       <p class="about-build">
         {{ t.buildVersion || 'Build' }}
         <a
