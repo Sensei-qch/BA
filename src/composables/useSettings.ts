@@ -3,8 +3,8 @@ import { computed, effectScope, ref, watch } from 'vue'
 /** 开场演出播放策略：每次进入都播 / 仅首次访问播 */
 export type IntroMode = 'always' | 'once'
 
-/** 页面缩放比例（作用于根元素，影响整页布局与坐标） */
-export type PageZoom = 0.7 | 0.75 | 0.8 | 0.9 | 1
+/** 页面缩放比例（作用于 HUD 设计单位，不影响 100vw/fixed/坐标映射） */
+export type PageZoom = 0.5 | 0.55 | 0.6 | 0.65 | 0.7 | 0.75 | 0.8 | 0.9 | 1
 
 interface SettingsPersistedState {
   voiceMuted?: boolean
@@ -28,7 +28,7 @@ const DEFAULT_VOICE_VOLUME = 0.3
 const DEFAULT_BGM_VOLUME = 0.7
 /** 页面缩放默认值：80% */
 const DEFAULT_PAGE_ZOOM: PageZoom = 0.8
-const PAGE_ZOOM_VALUES: PageZoom[] = [0.7, 0.75, 0.8, 0.9, 1]
+const PAGE_ZOOM_VALUES: PageZoom[] = [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.9, 1]
 
 // 模块级单例：Toolbox（设置面板）与各播放器共享同一份偏好
 const voiceMuted = ref(false)
@@ -68,10 +68,12 @@ const readPageZoom = (value: unknown): PageZoom => {
   return PAGE_ZOOM_VALUES.find((v) => v === parsed) ?? DEFAULT_PAGE_ZOOM
 }
 
-/** 把缩放比例应用到根元素：影响整页布局，画布尺寸走 rect，坐标映射仍正确 */
+/** 把缩放比例写到根元素的 CSS 变量：只缩放 HUD 设计单位，100vw/fixed/媒体查询/坐标映射全部不变 */
 const applyPageZoom = (value: PageZoom) => {
   if (typeof document === 'undefined') return
-  document.documentElement.style.zoom = String(value)
+  // 清除旧版遗留的 zoom 内联样式，避免与新的 --u 缩放叠加
+  document.documentElement.style.zoom = ''
+  document.documentElement.style.setProperty('--page-scale', String(value))
 }
 
 const applyPersistedState = (state: SettingsPersistedState) => {

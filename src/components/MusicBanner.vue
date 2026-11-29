@@ -317,11 +317,11 @@ onBeforeUnmount(() => {
 <style scoped>
 .music-banner {
   position: absolute;
-  left: calc(clamp(50px, calc(3.125 * var(--u)), 100vw) + var(--safe-left));
-  bottom: calc(clamp(180px, calc(11.25 * var(--u)), 100vw) + var(--safe-bottom));
-  width: clamp(300px, calc(18.75 * var(--u)), 100vw);
+  left: calc(clamp(calc(50px * var(--page-scale, 1)), calc(3.125 * var(--u)), 100vw) + var(--safe-left));
+  bottom: calc(clamp(calc(180px * var(--page-scale, 1)), calc(11.25 * var(--u)), 100vw) + var(--safe-bottom));
+  width: clamp(calc(300px * var(--page-scale, 1)), calc(18.75 * var(--u)), 100vw);
   aspect-ratio: 446 / 158;
-  border-radius: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  border-radius: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
   /* 不用 overflow:hidden（角标要探出上边缘）；圆角裁剪由封面图 border-radius: inherit 承担 */
   /* 无封面（或封面加载失败）时的兜底：与弹窗同一底纹语言 */
   background: #f0f0f0 var(--deco1) no-repeat right;
@@ -329,7 +329,7 @@ onBeforeUnmount(() => {
   opacity: 0.9;
   z-index: 2;
   filter: drop-shadow(
-    0 clamp(3px, calc(0.1875 * var(--u)), 100vw) clamp(3px, calc(0.1875 * var(--u)), 100vw) #0003
+    0 clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw) clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw) #0003
   );
   transition: transform 0.3s;
   user-select: none;
@@ -377,40 +377,40 @@ onBeforeUnmount(() => {
 .music-banner__tag {
   position: absolute;
   top: 0;
-  left: clamp(16px, calc(1 * var(--u)), 100vw);
+  left: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   transform: translateY(-50%) skew(-10deg);
   color: #fff;
   /* 描边画在文字填充下层，保持白色字芯完整 */
-  -webkit-text-stroke: clamp(2px, calc(0.15 * var(--u)), 100vw) #e72264;
+  -webkit-text-stroke: clamp(calc(2px * var(--page-scale, 1)), calc(0.15 * var(--u)), 100vw) #e72264;
   paint-order: stroke fill;
   font-weight: bold;
-  font-size: clamp(20px, calc(1.25 * var(--u)), 100vw);
+  font-size: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   letter-spacing: 0.5px;
   line-height: 1.2;
   /* 底部一层深色实体偏移 = 立体厚度，再加一层柔和投影 */
-  filter: drop-shadow(0 clamp(1.5px, calc(0.1 * var(--u)), 100vw) 0 #b81a4e)
+  filter: drop-shadow(0 clamp(calc(1.5px * var(--page-scale, 1)), calc(0.1 * var(--u)), 100vw) 0 #b81a4e)
     drop-shadow(
-      0 clamp(2px, calc(0.125 * var(--u)), 100vw) clamp(3px, calc(0.1875 * var(--u)), 100vw)
+      0 clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw) clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw)
         rgba(0, 0, 0, 0.35)
     );
 }
 
 .music-banner__info {
   position: absolute;
-  left: clamp(12px, calc(0.75 * var(--u)), 100vw);
-  right: clamp(12px, calc(0.75 * var(--u)), 100vw);
+  left: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
+  right: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
   /* 给底边通栏进度条留位 */
-  bottom: clamp(16px, calc(1 * var(--u)), 100vw);
+  bottom: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   display: flex;
   flex-direction: column;
-  gap: clamp(2px, calc(0.125 * var(--u)), 100vw);
+  gap: clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw);
 }
 
 .music-banner__name {
   color: #fff;
   font-weight: bold;
-  font-size: clamp(20px, calc(1.25 * var(--u)), 100vw);
-  text-shadow: 0 1px clamp(3px, calc(0.1875 * var(--u)), 100vw) rgba(0, 0, 0, 0.55);
+  font-size: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
+  text-shadow: 0 1px clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw) rgba(0, 0, 0, 0.55);
   width: 100%;
   /* 行高给足字形空间（overflow:hidden 裁纵向边缘的修复），截断由跑马灯接管 */
   line-height: 1.3;
@@ -419,8 +419,8 @@ onBeforeUnmount(() => {
 
 .music-banner__artist {
   color: rgba(255, 255, 255, 0.85);
-  font-size: clamp(15px, calc(0.9375 * var(--u)), 100vw);
-  text-shadow: 0 1px clamp(2px, calc(0.125 * var(--u)), 100vw) rgba(0, 0, 0, 0.5);
+  font-size: clamp(calc(15px * var(--page-scale, 1)), calc(0.9375 * var(--u)), 100vw);
+  text-shadow: 0 1px clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw) rgba(0, 0, 0, 0.5);
   width: 100%;
   line-height: 1.2;
   overflow: hidden;
@@ -450,7 +450,7 @@ onBeforeUnmount(() => {
 /* 两份副本之间的间隔（宽度须与脚本里的 MARQUEE_GAP_PX 一致） */
 .music-banner__gap {
   flex-shrink: 0;
-  width: 48px;
+  width: calc(48px * var(--page-scale, 1));
 }
 
 @keyframes music-banner-marquee {
@@ -473,10 +473,10 @@ onBeforeUnmount(() => {
 /* 播放/暂停与下一首：半透黑底白图标圆钮（压在海报上） */
 .music-banner__actions {
   position: absolute;
-  top: clamp(10px, calc(0.625 * var(--u)), 100vw);
-  right: clamp(10px, calc(0.625 * var(--u)), 100vw);
+  top: clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw);
+  right: clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw);
   display: flex;
-  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  gap: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
 }
 
 .music-banner__btn {
@@ -484,8 +484,8 @@ onBeforeUnmount(() => {
   border: none;
   padding: 0;
   font: inherit;
-  width: clamp(30px, calc(1.875 * var(--u)), 100vw);
-  height: clamp(30px, calc(1.875 * var(--u)), 100vw);
+  width: clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw);
+  height: clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw);
   border-radius: 50%;
   background: rgba(0, 30, 60, 0.45);
   color: #fff;
@@ -534,10 +534,10 @@ onBeforeUnmount(() => {
    touch-action:none 让拖动不被浏览器滚动抢走 */
 .music-banner__bar {
   position: absolute;
-  left: clamp(6px, calc(0.375 * var(--u)), 100vw);
-  right: clamp(6px, calc(0.375 * var(--u)), 100vw);
+  left: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
+  right: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
   bottom: 0;
-  padding: clamp(6px, calc(0.375 * var(--u)), 100vw) 0;
+  padding: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw) 0;
   touch-action: none;
 }
 
@@ -548,7 +548,7 @@ onBeforeUnmount(() => {
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  height: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  height: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.35);
 }
@@ -558,7 +558,7 @@ onBeforeUnmount(() => {
   left: 0;
   top: 50%;
   transform: translateY(-50%);
-  height: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  height: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   border-radius: 999px;
   background: #89d5fd;
 }
@@ -581,9 +581,9 @@ onBeforeUnmount(() => {
 .music-banner.is-mini {
   left: unset;
   bottom: unset;
-  right: calc(clamp(20px, calc(1.25 * var(--u)), 100vw) + var(--safe-right));
-  top: calc(clamp(192px, calc(12 * var(--u)), 100vw) + var(--safe-top));
-  width: clamp(120px, calc(7.5 * var(--u)), 100vw);
+  right: calc(clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw) + var(--safe-right));
+  top: calc(clamp(calc(192px * var(--page-scale, 1)), calc(12 * var(--u)), 100vw) + var(--safe-top));
+  width: clamp(calc(120px * var(--page-scale, 1)), calc(7.5 * var(--u)), 100vw);
   aspect-ratio: 1;
   border-radius: 50%;
   border: 2px solid #fff;
@@ -598,32 +598,32 @@ onBeforeUnmount(() => {
 
 /* 圆盘下方的丝带标题条（仿游戏活动挂件：与圆盘同宽、底部与圆盘少量重叠） */
 .music-banner.is-mini .music-banner__info {
-  top: calc(100% - clamp(12px, calc(0.75 * var(--u)), 100vw));
+  top: calc(100% - clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw));
   left: 50%;
   right: auto;
   bottom: auto;
   transform: translateX(-50%);
   /* 100% = 跟随圆盘直径，任意断点（含 ≤375px 的 96px 盘）同宽不错位 */
   width: 100%;
-  padding: clamp(4px, calc(0.25 * var(--u)), 100vw) clamp(10px, calc(0.625 * var(--u)), 100vw);
+  padding: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw) clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw);
   background: rgba(0, 30, 60, 0.75);
   backdrop-filter: blur(4px);
-  border-radius: clamp(6px, calc(0.375 * var(--u)), 100vw);
+  border-radius: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
   text-align: center;
   gap: 0;
   filter: drop-shadow(
-    0 clamp(2px, calc(0.125 * var(--u)), 100vw) clamp(3px, calc(0.1875 * var(--u)), 100vw) #0004
+    0 clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw) clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw) #0004
   );
 }
 
 .music-banner.is-mini .music-banner__name {
-  font-size: clamp(16px, calc(1 * var(--u)), 100vw);
+  font-size: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   text-align: center;
 }
 
 /* mini 丝带只显示歌名（艺术家隐藏，把空间留给歌名跑马灯） */
 .music-banner.is-mini .music-banner__artist {
-  font-size: clamp(12px, calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
   text-align: center;
 }
 
@@ -659,14 +659,14 @@ onBeforeUnmount(() => {
 @media screen and (max-width: 495px), screen and (max-height: 768px) {
   /* 海报模式（无 ICP 且宽屏）：下移锚点收紧，给 Contact 让出中带 */
   .music-banner:not(.is-mini) {
-    bottom: calc(clamp(100px, calc(11.25 * var(--u)), 100vw) + var(--safe-bottom));
-    width: clamp(240px, calc(18.75 * var(--u)), 100vw);
+    bottom: calc(clamp(calc(100px * var(--page-scale, 1)), calc(11.25 * var(--u)), 100vw) + var(--safe-bottom));
+    width: clamp(calc(240px * var(--page-scale, 1)), calc(18.75 * var(--u)), 100vw);
   }
 
   /* mini 圆盘缩至 96px 量级 */
   .music-banner.is-mini {
-    top: calc(clamp(186px, calc(12 * var(--u)), 100vw) + var(--safe-top));
-    width: clamp(96px, calc(7.5 * var(--u)), 100vw);
+    top: calc(clamp(calc(186px * var(--page-scale, 1)), calc(12 * var(--u)), 100vw) + var(--safe-top));
+    width: clamp(calc(96px * var(--page-scale, 1)), calc(7.5 * var(--u)), 100vw);
   }
 }
 
@@ -690,16 +690,16 @@ onBeforeUnmount(() => {
 .music-banner__playlist {
   position: absolute;
   left: 0;
-  bottom: calc(100% + clamp(8px, calc(0.5 * var(--u)), 100vw));
-  width: clamp(280px, calc(20 * var(--u)), 100vw);
-  max-height: clamp(280px, calc(22 * var(--u)), 60vh);
+  bottom: calc(100% + clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw));
+  width: clamp(calc(280px * var(--page-scale, 1)), calc(20 * var(--u)), 100vw);
+  max-height: clamp(calc(280px * var(--page-scale, 1)), calc(22 * var(--u)), 60vh);
   display: flex;
   flex-direction: column;
   background: rgba(8, 26, 48, 0.94);
   border: 1px solid rgba(137, 213, 253, 0.35);
-  border-radius: clamp(10px, calc(0.625 * var(--u)), 100vw);
-  box-shadow: 0 clamp(6px, calc(0.375 * var(--u)), 100vw)
-    clamp(16px, calc(1 * var(--u)), 100vw) rgba(0, 0, 0, 0.45);
+  border-radius: clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw);
+  box-shadow: 0 clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw)
+    clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw) rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(8px);
   z-index: 30;
   overflow: hidden;
@@ -710,9 +710,9 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: clamp(8px, calc(0.5 * var(--u)), 100vw)
-    clamp(12px, calc(0.75 * var(--u)), 100vw);
-  font-size: clamp(15px, calc(0.9375 * var(--u)), 100vw);
+  padding: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw)
+    clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(calc(15px * var(--page-scale, 1)), calc(0.9375 * var(--u)), 100vw);
   font-weight: bold;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   flex-shrink: 0;
@@ -724,8 +724,8 @@ onBeforeUnmount(() => {
   background: none;
   color: rgba(255, 255, 255, 0.8);
   cursor: pointer;
-  width: clamp(22px, calc(1.375 * var(--u)), 100vw);
-  height: clamp(22px, calc(1.375 * var(--u)), 100vw);
+  width: clamp(calc(22px * var(--page-scale, 1)), calc(1.375 * var(--u)), 100vw);
+  height: clamp(calc(22px * var(--page-scale, 1)), calc(1.375 * var(--u)), 100vw);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -739,7 +739,7 @@ onBeforeUnmount(() => {
 .music-banner__playlist-items {
   list-style: none;
   margin: 0;
-  padding: clamp(4px, calc(0.25 * var(--u)), 100vw) 0;
+  padding: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw) 0;
   overflow-y: auto;
   overscroll-behavior: contain;
 }
@@ -757,9 +757,9 @@ onBeforeUnmount(() => {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
-  padding: clamp(6px, calc(0.375 * var(--u)), 100vw)
-    clamp(12px, calc(0.75 * var(--u)), 100vw);
+  gap: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
+  padding: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw)
+    clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
   text-align: left;
   font: inherit;
 }
@@ -771,9 +771,9 @@ onBeforeUnmount(() => {
 }
 
 .music-banner__playlist-no {
-  font-size: clamp(13px, calc(0.8125 * var(--u)), 100vw);
+  font-size: clamp(calc(13px * var(--page-scale, 1)), calc(0.8125 * var(--u)), 100vw);
   color: rgba(255, 255, 255, 0.55);
-  min-width: clamp(18px, calc(1.125 * var(--u)), 100vw);
+  min-width: clamp(calc(18px * var(--page-scale, 1)), calc(1.125 * var(--u)), 100vw);
   text-align: right;
   flex-shrink: 0;
 }
@@ -792,16 +792,16 @@ onBeforeUnmount(() => {
   white-space: nowrap;
 }
 .music-banner__playlist-name {
-  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  font-size: clamp(calc(14px * var(--page-scale, 1)), calc(0.875 * var(--u)), 100vw);
   font-weight: 600;
 }
 .music-banner__playlist-artist {
-  font-size: clamp(12px, calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
   color: rgba(255, 255, 255, 0.65);
 }
 .music-banner__playlist-now {
   color: #89d5fd;
-  font-size: clamp(16px, calc(1 * var(--u)), 100vw);
+  font-size: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   flex-shrink: 0;
 }
 
@@ -814,15 +814,15 @@ onBeforeUnmount(() => {
 .music-banner.is-mini .music-banner__playlist {
   left: 50%;
   bottom: auto;
-  top: calc(100% + clamp(20px, calc(1.25 * var(--u)), 100vw));
+  top: calc(100% + clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw));
   transform: translateX(-50%);
-  width: clamp(260px, calc(20 * var(--u)), 82vw);
+  width: clamp(calc(260px * var(--page-scale, 1)), calc(20 * var(--u)), 82vw);
 }
 
 /* 极窄屏：歌单尽量占满可用宽度 */
 @media screen and (max-width: 495px) {
   .music-banner__playlist {
-    width: clamp(240px, 78vw, 100vw);
+    width: clamp(calc(240px * var(--page-scale, 1)), 78vw, 100vw);
   }
 }
 </style>

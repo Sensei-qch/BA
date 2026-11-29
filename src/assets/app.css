@@ -19,7 +19,7 @@
    位移距离 = 元素自身尺寸(100%) + 边缘偏移补偿，保证不同尺寸的元素
    都能在相同时长内恰好完全移出视口（补偿值需覆盖对应组件的 top/left/right/bottom） */
 
-/* 向上离场：Level（top: clamp(40px, calc(2.5 * var(--u)))），补偿 max(48px, calc(3 * var(--u))) 覆盖该 top 值 */
+/* 向上离场：Level（top: clamp(calc(40px * var(--page-scale, 1)), calc(2.5 * var(--u)))），补偿 max(48px, calc(3 * var(--u))) 覆盖该 top 值 */
 .up-enter-active,
 .up-leave-active {
   transition: transform 0.3s ease-out;
@@ -35,8 +35,8 @@
   transform: translateY(0);
 }
 
-/* 向下离场：Footer（bottom: clamp(25px, calc(1.5625 * var(--u)))、移动端 50px）与
-   ICPBanner 移动端（bottom: clamp(180px, calc(11.25 * var(--u)))），补偿 max(190px, calc(12 * var(--u))) 覆盖最大 bottom 值 */
+/* 向下离场：Footer（bottom: clamp(calc(25px * var(--page-scale, 1)), calc(1.5625 * var(--u)))、移动端 50px）与
+   ICPBanner 移动端（bottom: clamp(calc(180px * var(--page-scale, 1)), calc(11.25 * var(--u)))），补偿 max(190px, calc(12 * var(--u))) 覆盖最大 bottom 值 */
 .down-enter-active,
 .down-leave-active {
   transition: transform 0.3s ease-out;
@@ -52,8 +52,8 @@
   transform: translateY(0) skew(-20deg);
 }
 
-/* 向左离场：Contact（left: clamp(20px, calc(1.25 * var(--u)))）与
-   ICPBanner 桌面端（left: clamp(50px, calc(3.125 * var(--u)))），补偿 max(56px, calc(3.5 * var(--u))) 覆盖最大 left 值 */
+/* 向左离场：Contact（left: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)))）与
+   ICPBanner 桌面端（left: clamp(calc(50px * var(--page-scale, 1)), calc(3.125 * var(--u)))），补偿 max(56px, calc(3.5 * var(--u))) 覆盖最大 left 值 */
 .left-enter-active,
 .left-leave-active {
   transition: transform 0.3s ease-out;
@@ -69,7 +69,7 @@
   transform: translateX(0);
 }
 
-/* 向右离场：MusicBanner（right: clamp(20px, calc(1.25 * var(--u)))），补偿 max(40px, calc(1.5 * var(--u))) 覆盖该 right 值 */
+/* 向右离场：MusicBanner（right: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)))），补偿 max(40px, calc(1.5 * var(--u))) 覆盖该 right 值 */
 .right-enter-active,
 .right-leave-active {
   transition: transform 0.3s ease-out;

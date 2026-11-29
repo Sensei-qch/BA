@@ -162,7 +162,7 @@ const skip = () => {
 }
 
 .curtain img {
-  width: clamp(500px, calc(31.25 * var(--u)), 100vw);
+  width: clamp(calc(500px * var(--page-scale, 1)), calc(31.25 * var(--u)), 100vw);
   height: auto;
 }
 
@@ -173,9 +173,9 @@ const skip = () => {
   padding: 0;
   font: inherit;
   position: absolute;
-  bottom: calc(clamp(40px, calc(2.5 * var(--u)), 100vw) + var(--safe-bottom));
-  right: calc(clamp(30px, calc(1.875 * var(--u)), 100vw) + var(--safe-right));
-  width: clamp(220px, calc(13.75 * var(--u)), 100vw);
+  bottom: calc(clamp(calc(40px * var(--page-scale, 1)), calc(2.5 * var(--u)), 100vw) + var(--safe-bottom));
+  right: calc(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw) + var(--safe-right));
+  width: clamp(calc(220px * var(--page-scale, 1)), calc(13.75 * var(--u)), 100vw);
   aspect-ratio: 329 / 232;
   background: url('/task.png') center;
   background-size: cover;
@@ -186,11 +186,11 @@ const skip = () => {
 .task:before {
   content: '';
   position: absolute;
-  left: clamp(30px, calc(1.875 * var(--u)), 100vw);
+  left: clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw);
   bottom: 0;
-  height: clamp(50px, calc(3.125 * var(--u)), 100vw);
-  width: calc(100% - clamp(30px, calc(1.875 * var(--u)), 100vw));
-  border-radius: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  height: clamp(calc(50px * var(--page-scale, 1)), calc(3.125 * var(--u)), 100vw);
+  width: calc(100% - clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
+  border-radius: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
   background: #003153;
   transform: skewX(-10deg);
 }
@@ -198,15 +198,15 @@ const skip = () => {
 .task:after {
   content: attr(name);
   position: absolute;
-  left: clamp(30px, calc(1.875 * var(--u)), 100vw);
+  left: clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw);
   bottom: 0;
-  height: clamp(50px, calc(3.125 * var(--u)), 100vw);
-  width: calc(100% - clamp(30px, calc(1.875 * var(--u)), 100vw));
+  height: clamp(calc(50px * var(--page-scale, 1)), calc(3.125 * var(--u)), 100vw);
+  width: calc(100% - clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
   display: flex;
   align-items: center;
   justify-content: center;
   color: #fff;
-  font-size: clamp(26px, calc(1.625 * var(--u)), 100vw);
+  font-size: clamp(calc(26px * var(--page-scale, 1)), calc(1.625 * var(--u)), 100vw);
   font-weight: bold;
 }
 
@@ -266,17 +266,17 @@ const skip = () => {
    空间再紧走 P7/P8 藏序而不是继续缩牌 */
 @media screen and (max-width: 495px), screen and (max-height: 768px) {
   .task {
-    width: clamp(150px, calc(13.75 * var(--u)), 100vw);
+    width: clamp(calc(150px * var(--page-scale, 1)), calc(13.75 * var(--u)), 100vw);
   }
 
   /* 板面装饰同步缩（覆盖 max-height:630px 档的定高 40px） */
   .task:before,
   .task:after {
-    height: clamp(36px, calc(3.125 * var(--u)), 100vw);
+    height: clamp(calc(36px * var(--page-scale, 1)), calc(3.125 * var(--u)), 100vw);
   }
 
   .task:after {
-    font-size: clamp(18px, calc(1.625 * var(--u)), 100vw);
+    font-size: clamp(calc(18px * var(--page-scale, 1)), calc(1.625 * var(--u)), 100vw);
   }
 }
 
@@ -284,7 +284,7 @@ const skip = () => {
    短宽窗保持 base bottom 让公告板照旧立在 Dock 上（设计重叠），故不并入本档 */
 @media screen and (max-width: 495px) {
   .task {
-    right: calc(clamp(16px, calc(1.875 * var(--u)), 100vw) + var(--safe-right));
+    right: calc(clamp(calc(16px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw) + var(--safe-right));
     /* ICP 底栏 50px + icp-mode Footer 60px + 8px 间隙；无 ICP 时 Footer(80+25=105px) 同被 118px 覆盖 */
     bottom: calc(50px + 60px + 8px + var(--safe-bottom));
   }

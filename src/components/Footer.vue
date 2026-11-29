@@ -53,17 +53,17 @@ onUnmounted(() => {
 
 <style scoped>
 .footer {
-  width: calc(100% - clamp(80px, calc(5 * var(--u)), 100vw));
-  height: clamp(60px, calc(3.75 * var(--u)), 100vw);
+  width: calc(100% - clamp(calc(80px * var(--page-scale, 1)), calc(5 * var(--u)), 100vw));
+  height: clamp(calc(60px * var(--page-scale, 1)), calc(3.75 * var(--u)), 100vw);
   background: #e8f3ffee;
   position: absolute;
-  bottom: calc(clamp(25px, calc(1.5625 * var(--u)), 100vw) + var(--safe-bottom));
+  bottom: calc(clamp(calc(25px * var(--page-scale, 1)), calc(1.5625 * var(--u)), 100vw) + var(--safe-bottom));
   transform: skew(-20deg);
   align-self: center;
-  border-radius: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  border-radius: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
   display: inline-flex;
   justify-content: center;
-  filter: drop-shadow(0px 0px clamp(6px, calc(0.375 * var(--u)), 100vw) #0003);
+  filter: drop-shadow(0px 0px clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw) #0003);
   transition: all 0.3s;
   align-items: flex-end;
   z-index: 2;
@@ -71,24 +71,24 @@ onUnmounted(() => {
 
 .footer::after {
   content: '';
-  width: calc(100% - clamp(360px, calc(22.5 * var(--u)), 100vw));
+  width: calc(100% - clamp(calc(360px * var(--page-scale, 1)), calc(22.5 * var(--u)), 100vw));
   height: 100%;
   background: #ffffffdd;
   position: absolute;
   transform: skew(50deg);
-  border-radius: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  border-radius: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   z-index: -1;
   transition: all 0.3s;
 }
 
 .project-box {
-  width: calc(100% - clamp(120px, calc(7.5 * var(--u)), 100vw));
+  width: calc(100% - clamp(calc(120px * var(--page-scale, 1)), calc(7.5 * var(--u)), 100vw));
   height: calc(
-    100% + clamp(20px, calc(1.25 * var(--u)), 100vw) + clamp(24px, calc(1.5 * var(--u)), 100vw)
+    100% + clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw) + clamp(calc(24px * var(--page-scale, 1)), calc(1.5 * var(--u)), 100vw)
   );
   transform: skew(20deg);
   position: absolute;
-  left: clamp(20px, calc(1.25 * var(--u)), 100vw);
+  left: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   display: inline-flex;
   align-items: flex-end;
   overflow: auto;
@@ -102,18 +102,18 @@ onUnmounted(() => {
   transform: skew(20deg);
   position: absolute;
   right: calc(
-    clamp(220px, calc(13.75 * var(--u)), 100vw) + clamp(20px, calc(1.25 * var(--u)), 100vw)
+    clamp(calc(220px * var(--page-scale, 1)), calc(13.75 * var(--u)), 100vw) + clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw)
   );
   height: 94%;
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  font-size: clamp(18px, calc(1.125 * var(--u)), 100vw);
+  font-size: clamp(calc(18px * var(--page-scale, 1)), calc(1.125 * var(--u)), 100vw);
   flex-direction: column;
 }
 
 .time img {
-  height: clamp(12px, calc(0.75 * var(--u)), 100vw);
+  height: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
   user-select: none;
   -webkit-user-drag: none;
 }
@@ -127,12 +127,12 @@ onUnmounted(() => {
 }
 
 .divide {
-  width: clamp(2px, calc(0.125 * var(--u)), 100vw);
+  width: clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw);
   height: 60%;
   background-color: #abb3c4;
   position: absolute;
   right: calc(
-    clamp(220px, calc(13.75 * var(--u)), 100vw) - clamp(1px, calc(0.0625 * var(--u)), 100vw)
+    clamp(calc(220px * var(--page-scale, 1)), calc(13.75 * var(--u)), 100vw) - clamp(calc(1px * var(--page-scale, 1)), calc(0.0625 * var(--u)), 100vw)
   );
   bottom: 20%;
   transform: skew(20deg);
@@ -146,7 +146,7 @@ onUnmounted(() => {
   align-items: center;
   justify-content: flex-end;
   position: relative;
-  bottom: clamp(15px, calc(0.9375 * var(--u)), 100vw);
+  bottom: clamp(calc(15px * var(--page-scale, 1)), calc(0.9375 * var(--u)), 100vw);
   margin: 0 0 0 5%;
   transition: transform 0.05s;
 }
@@ -160,19 +160,19 @@ onUnmounted(() => {
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;
-  margin: clamp(5px, calc(0.3125 * var(--u)), 100vw) 0 0;
+  margin: clamp(calc(5px * var(--page-scale, 1)), calc(0.3125 * var(--u)), 100vw) 0 0;
   color: #003153;
-  font-size: clamp(16px, calc(1 * var(--u)), 100vw);
+  font-size: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   word-break: keep-all;
 }
 
 .arco-icon {
-  font-size: clamp(64px, calc(4 * var(--u)), 100vw);
+  font-size: clamp(calc(64px * var(--page-scale, 1)), calc(4 * var(--u)), 100vw);
 }
 
 .project img {
-  width: clamp(64px, calc(4 * var(--u)), 100vw);
-  height: clamp(64px, calc(4 * var(--u)), 100vw);
+  width: clamp(calc(64px * var(--page-scale, 1)), calc(4 * var(--u)), 100vw);
+  height: clamp(calc(64px * var(--page-scale, 1)), calc(4 * var(--u)), 100vw);
   user-select: none;
   -webkit-user-drag: none;
 }
@@ -180,13 +180,13 @@ onUnmounted(() => {
 @media screen and (max-height: 630px) {
   .time {
     right: calc(
-      clamp(160px, calc(10 * var(--u)), 100vw) + clamp(20px, calc(1.25 * var(--u)), 100vw)
+      clamp(calc(160px * var(--page-scale, 1)), calc(10 * var(--u)), 100vw) + clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw)
     );
   }
 
   .divide {
     right: calc(
-      clamp(160px, calc(10 * var(--u)), 100vw) - clamp(1px, calc(0.0625 * var(--u)), 100vw)
+      clamp(calc(160px * var(--page-scale, 1)), calc(10 * var(--u)), 100vw) - clamp(calc(1px * var(--page-scale, 1)), calc(0.0625 * var(--u)), 100vw)
     );
   }
 }
@@ -223,12 +223,12 @@ onUnmounted(() => {
 
 @media screen and (max-width: 600px) {
   .project img {
-    width: 48px;
-    height: 48px;
+    width: calc(48px * var(--page-scale, 1));
+    height: calc(48px * var(--page-scale, 1));
   }
 
   .footer::after {
-    width: calc(100% - 120px);
+    width: calc(100% - 120px * var(--page-scale, 1));
   }
 }
 

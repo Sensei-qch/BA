@@ -32,12 +32,12 @@ const contacts = computed(() => {
 <style scoped>
 .contact-box {
   position: absolute;
-  left: calc(clamp(20px, calc(1.25 * var(--u)), 100vw) + var(--safe-left));
-  top: calc(clamp(186px, calc(11.625 * var(--u)), 100vw) + var(--safe-top));
+  left: calc(clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw) + var(--safe-left));
+  top: calc(clamp(calc(186px * var(--page-scale, 1)), calc(11.625 * var(--u)), 100vw) + var(--safe-top));
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(20px, calc(1.25 * var(--u)), 100vw);
+  gap: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   height: auto;
   z-index: 2;
 }
@@ -55,8 +55,8 @@ const contacts = computed(() => {
 }
 
 .contact span {
-  margin: clamp(5px, calc(0.3125 * var(--u)), 100vw) 0 0;
-  font-size: clamp(20px, calc(1.25 * var(--u)), 100vw);
+  margin: clamp(calc(5px * var(--page-scale, 1)), calc(0.3125 * var(--u)), 100vw) 0 0;
+  font-size: clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   color: #003153;
   font-weight: bold;
   position: relative;
@@ -71,18 +71,18 @@ const contacts = computed(() => {
   position: absolute;
   left: 0;
   color: transparent;
-  -webkit-text-stroke: clamp(2px, calc(0.125 * var(--u)), 100vw) #fff;
+  -webkit-text-stroke: clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw) #fff;
   z-index: -1;
 }
 
 .arco-icon {
-  font-size: clamp(48px, calc(3 * var(--u)), 100vw);
-  filter: drop-shadow(0px 0px clamp(4px, calc(0.25 * var(--u)), 100vw) #fff6);
+  font-size: clamp(calc(48px * var(--page-scale, 1)), calc(3 * var(--u)), 100vw);
+  filter: drop-shadow(0px 0px clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw) #fff6);
 }
 
 .contact img {
-  height: clamp(48px, calc(3 * var(--u)), 100vw);
-  filter: drop-shadow(0px 0px clamp(4px, calc(0.25 * var(--u)), 100vw) #fff6);
+  height: clamp(calc(48px * var(--page-scale, 1)), calc(3 * var(--u)), 100vw);
+  filter: drop-shadow(0px 0px clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw) #fff6);
 }
 
 .contact:active {
@@ -94,8 +94,8 @@ const contacts = computed(() => {
    而非把元素等比缩没。top 下限 148px = LevelCard 底缘（≈136px）+ 间隙 */
 @media screen and (max-width: 495px), screen and (max-height: 768px) {
   .contact-box {
-    top: calc(clamp(148px, calc(11.625 * var(--u)), 100vw) + var(--safe-top));
-    gap: clamp(8px, calc(1.25 * var(--u)), 100vw);
+    top: calc(clamp(calc(148px * var(--page-scale, 1)), calc(11.625 * var(--u)), 100vw) + var(--safe-top));
+    gap: clamp(calc(8px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   }
 
   .contact {
@@ -103,16 +103,16 @@ const contacts = computed(() => {
   }
 
   .contact span {
-    margin: clamp(3px, calc(0.3125 * var(--u)), 100vw) 0 0;
-    font-size: clamp(16px, calc(1.25 * var(--u)), 100vw);
+    margin: clamp(calc(3px * var(--page-scale, 1)), calc(0.3125 * var(--u)), 100vw) 0 0;
+    font-size: clamp(calc(16px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw);
   }
 
   .arco-icon {
-    font-size: clamp(42px, calc(3 * var(--u)), 100vw);
+    font-size: clamp(calc(42px * var(--page-scale, 1)), calc(3 * var(--u)), 100vw);
   }
 
   .contact img {
-    height: clamp(42px, calc(3 * var(--u)), 100vw);
+    height: clamp(calc(42px * var(--page-scale, 1)), calc(3 * var(--u)), 100vw);
   }
 }
 

@@ -53,24 +53,24 @@ const select = (index: number) => {
 <style scoped>
 .char-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(clamp(96px, calc(6 * var(--u)), 100vw), 1fr));
-  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  grid-template-columns: repeat(auto-fill, minmax(clamp(calc(96px * var(--page-scale, 1)), calc(6 * var(--u)), 100vw), 1fr));
+  gap: clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
 }
 
 .char-card {
   position: relative;
   appearance: none;
   font: inherit;
-  border: clamp(2px, calc(0.125 * var(--u)), 100vw) solid #c9d8e2;
+  border: clamp(calc(2px * var(--page-scale, 1)), calc(0.125 * var(--u)), 100vw) solid #c9d8e2;
   background: #f7fbfe;
-  border-radius: clamp(6px, calc(0.375 * var(--u)), 100vw);
-  padding: clamp(12px, calc(0.75 * var(--u)), 100vw) clamp(8px, calc(0.5 * var(--u)), 100vw);
-  min-height: clamp(64px, calc(4 * var(--u)), 100vw);
+  border-radius: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
+  padding: clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw) clamp(calc(8px * var(--page-scale, 1)), calc(0.5 * var(--u)), 100vw);
+  min-height: clamp(calc(64px * var(--page-scale, 1)), calc(4 * var(--u)), 100vw);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  gap: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   color: #003153;
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
@@ -90,7 +90,7 @@ const select = (index: number) => {
 }
 
 .char-card__name {
-  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  font-size: clamp(calc(14px * var(--page-scale, 1)), calc(0.875 * var(--u)), 100vw);
   font-weight: bold;
   word-break: break-word;
   text-align: center;
@@ -98,9 +98,9 @@ const select = (index: number) => {
 
 .char-card__check {
   position: absolute;
-  top: clamp(4px, calc(0.25 * var(--u)), 100vw);
-  right: clamp(6px, calc(0.375 * var(--u)), 100vw);
-  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  top: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
+  right: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
+  font-size: clamp(calc(14px * var(--page-scale, 1)), calc(0.875 * var(--u)), 100vw);
   color: #4ec3f5;
   opacity: 0;
 }
@@ -110,20 +110,20 @@ const select = (index: number) => {
 }
 
 .char-card__form {
-  font-size: clamp(11px, calc(0.6875 * var(--u)), 100vw);
+  font-size: clamp(calc(11px * var(--page-scale, 1)), calc(0.6875 * var(--u)), 100vw);
   color: #6b7f8d;
   background: #eef4f8;
-  border-radius: clamp(3px, calc(0.1875 * var(--u)), 100vw);
-  padding: clamp(1px, calc(0.0625 * var(--u)), 100vw) clamp(6px, calc(0.375 * var(--u)), 100vw);
+  border-radius: clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw);
+  padding: clamp(calc(1px * var(--page-scale, 1)), calc(0.0625 * var(--u)), 100vw) clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
 }
 
 .char-card__current {
-  font-size: clamp(11px, calc(0.6875 * var(--u)), 100vw);
+  font-size: clamp(calc(11px * var(--page-scale, 1)), calc(0.6875 * var(--u)), 100vw);
   color: #4ec3f5;
 }
 
 .char-empty {
-  font-size: clamp(13px, calc(0.8125 * var(--u)), 100vw);
+  font-size: clamp(calc(13px * var(--page-scale, 1)), calc(0.8125 * var(--u)), 100vw);
   color: #8a97a5;
   text-align: center;
 }

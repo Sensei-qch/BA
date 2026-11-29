@@ -131,8 +131,8 @@ onUnmounted(() => {
 <style scoped>
 .toolbox-box {
   position: absolute;
-  right: calc(clamp(20px, calc(1.25 * var(--u)), 100vw) + var(--safe-right));
-  top: calc(clamp(40px, calc(2.5 * var(--u)), 100vw) + var(--safe-top));
+  right: calc(clamp(calc(20px * var(--page-scale, 1)), calc(1.25 * var(--u)), 100vw) + var(--safe-right));
+  top: calc(clamp(calc(40px * var(--page-scale, 1)), calc(2.5 * var(--u)), 100vw) + var(--safe-top));
   display: inline-flex;
   z-index: 2;
 }
@@ -144,16 +144,16 @@ onUnmounted(() => {
   padding: 0;
   font: inherit;
   position: relative;
-  min-width: 220px;
-  min-height: 56px;
+  min-width: calc(220px * var(--page-scale, 1));
+  min-height: calc(56px * var(--page-scale, 1));
   width: calc(13.75 * var(--u));
   aspect-ratio: 220 / 56;
   background: #fffd;
   color: #003153;
-  margin: 0 clamp(10px, calc(0.625 * var(--u)), 100vw);
+  margin: 0 clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw);
   transform: translateY(0) skew(-10deg);
-  border-radius: clamp(6px, calc(0.375 * var(--u)), 100vw);
-  filter: drop-shadow(0px 0px clamp(3px, calc(0.1875 * var(--u)), 100vw) #0003);
+  border-radius: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw);
+  filter: drop-shadow(0px 0px clamp(calc(3px * var(--page-scale, 1)), calc(0.1875 * var(--u)), 100vw) #0003);
   transition:
     background-color 0.3s,
     transform 0.3s;
@@ -165,8 +165,8 @@ onUnmounted(() => {
 
 .toolbox-box .toolbox.settings,
 .toolbox-box .toolbox.l2d {
-  min-width: 80px;
-  min-height: 56px;
+  min-width: calc(80px * var(--page-scale, 1));
+  min-height: calc(56px * var(--page-scale, 1));
   width: calc(5 * var(--u));
   aspect-ratio: 80 / 56;
   display: inline-flex;
@@ -177,7 +177,7 @@ onUnmounted(() => {
 .toolbox-box .toolbox.l2d {
   position: absolute;
   right: 0;
-  top: clamp(76px, calc(4.75 * var(--u)), 100vw);
+  top: clamp(calc(76px * var(--page-scale, 1)), calc(4.75 * var(--u)), 100vw);
   overflow: hidden;
   transform: translateY(0) skew(-10deg);
 }
@@ -186,7 +186,7 @@ onUnmounted(() => {
   filter: drop-shadow(-100vw 0px 0px #003153);
   transform: translateX(100vw);
   height: calc(2 * var(--u));
-  min-height: 32px;
+  min-height: calc(32px * var(--page-scale, 1));
 }
 
 .toolbox-box .toolbox:hover {
@@ -201,7 +201,7 @@ onUnmounted(() => {
 }
 
 .arco-icon {
-  font-size: clamp(32px, calc(2 * var(--u)), 100vw);
+  font-size: clamp(calc(32px * var(--page-scale, 1)), calc(2 * var(--u)), 100vw);
   transform: skew(10deg);
 }
 

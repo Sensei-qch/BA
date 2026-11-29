@@ -30,7 +30,11 @@ const zoomOptions = [
   { value: '0.9', label: '90%' },
   { value: '0.8', label: '80%' },
   { value: '0.75', label: '75%' },
-  { value: '0.7', label: '70%' }
+  { value: '0.7', label: '70%' },
+  { value: '0.65', label: '65%' },
+  { value: '0.6', label: '60%' },
+  { value: '0.55', label: '55%' },
+  { value: '0.5', label: '50%' }
 ]
 
 const zoomSwitch = computed({
@@ -78,12 +82,12 @@ const zoomSwitch = computed({
 
 <style scoped>
 .notice {
-  margin-bottom: clamp(16px, calc(1 * var(--u)), 100vw);
-  padding: clamp(10px, calc(0.625 * var(--u)), 100vw) clamp(12px, calc(0.75 * var(--u)), 100vw);
-  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  margin-bottom: clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
+  padding: clamp(calc(10px * var(--page-scale, 1)), calc(0.625 * var(--u)), 100vw) clamp(calc(12px * var(--page-scale, 1)), calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(calc(14px * var(--page-scale, 1)), calc(0.875 * var(--u)), 100vw);
   color: #003153;
   background: #e8f6fd;
-  border-radius: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  border-radius: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   text-align: left;
   line-height: 1.6;
 }
@@ -91,13 +95,13 @@ const zoomSwitch = computed({
 .guide-replay {
   appearance: none;
   border: none;
-  padding: clamp(6px, calc(0.375 * var(--u)), 100vw) clamp(16px, calc(1 * var(--u)), 100vw);
+  padding: clamp(calc(6px * var(--page-scale, 1)), calc(0.375 * var(--u)), 100vw) clamp(calc(16px * var(--page-scale, 1)), calc(1 * var(--u)), 100vw);
   font: inherit;
-  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  font-size: clamp(calc(14px * var(--page-scale, 1)), calc(0.875 * var(--u)), 100vw);
   font-weight: bold;
   color: #003153;
   background: #e8f6fd;
-  border-radius: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  border-radius: clamp(calc(4px * var(--page-scale, 1)), calc(0.25 * var(--u)), 100vw);
   cursor: pointer;
 }
 
