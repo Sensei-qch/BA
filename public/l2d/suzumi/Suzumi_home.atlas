@@ -1,0 +1,640 @@
+Suzumi_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Backhair_00
+	bounds: 1238, 925, 130, 243
+	offsets: 1, 1, 133, 245
+	rotate: 270
+Backhair_01
+	bounds: 1638, 264, 143, 317
+	offsets: 7, 73, 161, 390
+	rotate: 90
+Backhair_02
+	bounds: 1706, 1883, 22, 119
+	offsets: 2, 65, 41, 227
+Backhair_03
+	bounds: 1453, 1650, 64, 134
+	offsets: 95, 48, 166, 225
+Backhair_04
+	bounds: 923, 374, 546, 538
+	offsets: 1, 18, 568, 803
+	rotate: 180
+Backhair_05
+	bounds: 669, 468, 113, 189
+	offsets: 59, 19, 172, 226
+Backhair_06
+	bounds: 576, 370, 353, 542
+	offsets: 1, 15, 356, 692
+	rotate: 90
+Backhair_07
+	bounds: 81, 76, 235, 496
+	offsets: 1, 26, 237, 524
+	rotate: 270
+Backhair_08
+	bounds: 845, 69, 554, 225
+	offsets: 0, 0, 635, 389
+Backhead
+	bounds: 1755, 1101, 291, 250
+	offsets: 0, 24, 305, 274
+	rotate: 180
+L_B_Eye_P_01
+	bounds: 183, 1992, 10, 9
+	offsets: 4, 4, 16, 17
+L_Calf
+	bounds: 2, 932, 203, 202
+	offsets: 7, 19, 213, 224
+L_Eye
+	bounds: 2013, 1942, 29, 60
+	offsets: 4, 3, 36, 68
+L_Eye_P_01
+	bounds: 1365, 1951, 13, 25
+	offsets: 4, 3, 20, 31
+L_Eye_white
+	bounds: 1095, 1961, 29, 40
+	offsets: 4, 2, 34, 46
+L_Eyebrows_01
+	bounds: 759, 399, 69, 68
+	offsets: 8, 1, 87, 72
+L_Eyebrows_03
+	bounds: 1047, 778, 49, 63
+	offsets: 4, 2, 55, 68
+L_Eyebrows__02
+	bounds: 1823, 391, 68, 65
+	offsets: 9, 5, 86, 73
+L_H_Eye_P_01
+	bounds: 1900, 1978, 15, 23
+	offsets: 2, 2, 20, 29
+L_T_Eye_P_01
+	bounds: 690, 1988, 9, 13
+	offsets: 1, 1, 11, 16
+L_T_Eye_P_02
+	bounds: 24, 1995, 7, 7
+	offsets: 1, 1, 9, 9
+L_T_Eyebrows_01
+	bounds: 699, 1985, 9, 16
+	offsets: 1, 1, 11, 18
+L_T_Eyebrows_03
+	bounds: 680, 1983, 10, 18
+	offsets: 1, 1, 12, 20
+L_Thumb_01
+	bounds: 1959, 1879, 21, 49
+	offsets: 1, 1, 23, 51
+L_Thumb_02
+	bounds: 1400, 1854, 46, 56
+	offsets: 1, 2, 47, 58
+L_forearm _01
+	bounds: 2, 665, 99, 189
+L_hand
+	bounds: 554, 843, 79, 68
+	offsets: 1, 4, 83, 75
+L_little finger1
+	bounds: 1921, 1346, 50, 46
+	offsets: 5, 4, 57, 53
+L_little finger2
+	bounds: 1218, 620, 51, 53
+	offsets: 3, 4, 56, 60
+L_little finger3
+	bounds: 660, 268, 52, 79
+	offsets: 4, 5, 58, 88
+L_middle finger1
+	bounds: 1111, 500, 42, 81
+	offsets: 3, 3, 48, 87
+L_middle finger2
+	bounds: 495, 413, 50, 92
+	offsets: 3, 2, 56, 98
+L_middle finger3
+	bounds: 621, 448, 50, 81
+	offsets: 4, 3, 57, 87
+L_poin finger 1
+	bounds: 1520, 466, 36, 64
+	offsets: 4, 3, 43, 72
+L_poin finger 2
+	bounds: 1378, 1909, 44, 93
+	offsets: 5, 3, 52, 99
+L_poin finger 3
+	bounds: 2, 600, 46, 78
+	offsets: 9, 3, 58, 85
+L_ring finge3
+	bounds: 999, 327, 54, 80
+	offsets: 4, 3, 60, 87
+L_ring finger1
+	bounds: 1801, 1205, 56, 57
+	offsets: 3, 3, 62, 64
+L_ring finger2
+	bounds: 196, 276, 54, 80
+	offsets: 3, 3, 60, 87
+L_sailor
+	bounds: 1539, 377, 197, 292
+	offsets: 25, 3, 224, 298
+	rotate: 90
+L_shirts collar
+	bounds: 1448, 472, 71, 84
+	offsets: 3, 12, 75, 99
+L_sidehair_01
+	bounds: 1869, 1317, 155, 684
+	offsets: 0, 0, 156, 699
+L_sidehair_02
+	bounds: 2005, 1296, 41, 461
+	offsets: 2, 1, 46, 465
+L_sleeve_01
+	bounds: 1003, 826, 100, 85
+	offsets: 1, 1, 101, 86
+L_sleeve_02
+	bounds: 468, 852, 86, 59
+	offsets: 1, 1, 88, 62
+L_tigh
+	bounds: 1378, 525, 283, 306
+	offsets: 6, 6, 289, 353
+	rotate: 90
+L_upperarm_01
+	bounds: 1114, 472, 124, 192
+	offsets: 1, 0, 125, 198
+	rotate: 270
+L_upperarm_02
+	bounds: 168, 1005, 30, 57
+	offsets: 1, 36, 117, 109
+L_upperarm_03
+	bounds: 1719, 1319, 213, 682
+	offsets: 40, 0, 253, 685
+L_upperarm_2
+	bounds: 1719, 1260, 44, 71
+	offsets: 73, 5, 117, 109
+L_wrist
+	bounds: 829, 1967, 51, 34
+	offsets: 1, 2, 55, 42
+R_B_Eye_P_01
+	bounds: 545, 1988, 13, 14
+	offsets: 3, 4, 18, 22
+R_Calf
+	bounds: 1527, 1637, 178, 191
+	offsets: 7, 19, 185, 214
+	rotate: 90
+R_Eye
+	bounds: 94, 746, 52, 95
+	offsets: 4, 5, 61, 104
+R_Eye_P_01
+	bounds: 1876, 1918, 17, 32
+	offsets: 4, 4, 25, 39
+R_Eye_white
+	bounds: 228, 488, 61, 74
+	offsets: 7, 6, 75, 88
+R_Eyebrows_01
+	bounds: 2, 21, 121, 138
+	offsets: 2, 4, 126, 144
+	rotate: 90
+R_Eyebrows_02
+	bounds: 677, 16, 127, 127
+	offsets: 3, 2, 133, 133
+R_Eyebrows_03
+	bounds: 322, 603, 119, 99
+	offsets: 3, 0, 126, 101
+R_H_Eye_P_01
+	bounds: 2, 1964, 22, 37
+	offsets: 2, 2, 27, 42
+R_TT_Eye_P_01
+	bounds: 230, 1994, 8, 8
+	offsets: 1, 1, 11, 10
+R_T_Eye_P_01
+	bounds: 559, 1988, 12, 13
+	offsets: 2, 2, 16, 17
+R_T_Eyebrows_01
+	bounds: 1512, 1609, 59, 32
+	offsets: 1, 1, 60, 34
+R_T_Eyebrows_03
+	bounds: 1672, 1800, 46, 26
+	offsets: 1, 1, 47, 28
+R__shirts collar
+	bounds: 1913, 774, 132, 114
+	offsets: 4, 2, 137, 120
+R_forearm_01
+	bounds: 1830, 146, 215, 259
+	rotate: 180
+R_little finger1
+	bounds: 445, 439, 41, 67
+	offsets: 1, 4, 44, 73
+R_little finger2
+	bounds: 1070, 416, 70, 73
+	offsets: 3, 4, 77, 81
+R_little finger3
+	bounds: 1479, 1614, 72, 48
+	offsets: 3, 4, 79, 56
+R_middle finger1
+	bounds: 1330, 673, 58, 68
+	offsets: 2, 4, 64, 75
+R_middle finger2
+	bounds: 651, 542, 59, 68
+	offsets: 3, 2, 66, 73
+R_middle finger3
+	bounds: 783, 596, 67, 85
+	offsets: 3, 2, 74, 91
+R_poin finger 1
+	bounds: 1971, 1045, 33, 62
+	offsets: 3, 3, 40, 68
+R_poin finger 2
+	bounds: 179, 454, 43, 69
+	offsets: 3, 3, 53, 74
+R_poin finger 3
+	bounds: 1869, 1355, 56, 83
+	offsets: 4, 4, 65, 91
+R_ring finger1
+	bounds: 3, 836, 49, 60
+	offsets: 3, 4, 56, 66
+R_ring finger2
+	bounds: 591, 620, 56, 66
+	offsets: 3, 2, 64, 72
+R_ring finger3
+	bounds: 1980, 419, 67, 74
+	offsets: 3, 3, 74, 82
+R_sailor_01
+	bounds: 2, 519, 400, 304
+	offsets: 3, 1, 407, 308
+	rotate: 180
+R_sailor_02
+	bounds: 903, 800, 37, 51
+	offsets: 11, 116, 93, 171
+R_sidehair_01
+	bounds: 1308, 24, 62, 328
+	offsets: 2, 1, 67, 331
+	rotate: 90
+R_sidehair_02
+	bounds: 169, 213, 184, 698
+	offsets: 11, 0, 197, 700
+	rotate: 270
+R_sleeve_01
+	bounds: 1526, 319, 117, 107
+	offsets: 1, 1, 120, 110
+R_sleeve_02
+	bounds: 878, 1962, 43, 39
+	offsets: 1, 2, 87, 73
+R_sleeve_02_2
+	bounds: 1193, 1959, 26, 33
+	offsets: 60, 37, 87, 73
+R_tigh
+	bounds: 1075, 671, 379, 272
+	offsets: 8, 2, 387, 296
+R_upperarm_01
+	bounds: 1241, 319, 151, 335
+	offsets: 2, 2, 159, 342
+	rotate: 90
+R_upperarm_02
+	bounds: 650, 1965, 37, 180
+	offsets: 1, 1, 38, 182
+	rotate: 90
+R_upperarm_03
+	bounds: 824, 346, 53, 149
+	offsets: 1, 1, 110, 155
+R_upperarm_04
+	bounds: 1719, 1158, 110, 158
+	offsets: 7, 133, 119, 293
+	rotate: 90
+R_upperarm_06
+	bounds: 640, 1126, 130, 66
+	offsets: 1, 1, 145, 184
+R_wrist
+	bounds: 392, 863, 76, 48
+	offsets: 2, 2, 79, 55
+badge
+	bounds: 1903, 1511, 31, 93
+	offsets: 0, 1, 32, 95
+chair
+	bounds: 1238, 1056, 945, 484
+	offsets: 70, 13, 1015, 519
+	rotate: 270
+corset
+	bounds: 1419, 1783, 286, 218
+	offsets: 1, 0, 288, 257
+dot
+	bounds: 143, 1994, 6, 7
+	offsets: 2, 2, 9, 10
+ear
+	bounds: 249, 432, 54, 77
+	offsets: 1, 1, 57, 79
+eyecover2_1
+	bounds: 1158, 1969, 51, 32
+	offsets: 1, 1, 53, 34
+eyecover2__2
+	bounds: 466, 1985, 27, 16
+	offsets: 2, 2, 30, 19
+eyecover3_1
+	bounds: 1041, 1966, 53, 34
+eyecover3_2
+	bounds: 1513, 1748, 28, 35
+	offsets: 1, 1, 30, 36
+eyecover_full1
+	bounds: 124, 920, 72, 75
+eyecover_full2
+	bounds: 1840, 1947, 36, 53
+face_01
+	bounds: 1443, 714, 399, 555
+	offsets: 62, 0, 461, 608
+	rotate: 270
+face_02
+	bounds: 632, 136, 120, 282
+	offsets: 34, 4, 157, 369
+	rotate: 90
+flush_01
+	bounds: 1796, 575, 65, 64
+	offsets: 0, 0, 79, 64
+flush_02
+	bounds: 2, 1121, 94, 70
+fronthair_01
+	bounds: 27, 210, 69, 102
+	offsets: 1, 3, 72, 107
+fronthair_02
+	bounds: 1606, 65, 104, 345
+	offsets: 2, 3, 108, 350
+	rotate: 270
+fronthair_03
+	bounds: 410, 108, 91, 256
+	offsets: 0, 0, 94, 259
+	rotate: 90
+fronthair_04
+	bounds: 1810, 453, 69, 236
+	offsets: 0, 1, 72, 238
+	rotate: 90
+fronthair_05
+	bounds: 919, 1113, 52, 316
+	offsets: 0, 0, 53, 316
+	rotate: 90
+fronthair_06
+	bounds: 946, 1139, 54, 291
+	offsets: 3, 2, 60, 295
+	rotate: 90
+fronthair_07
+	bounds: 1878, 3, 217, 169
+	offsets: 1, 0, 220, 170
+	rotate: 270
+fronthair_08
+	bounds: 1035, 212, 80, 189
+	offsets: 1, 0, 82, 190
+	rotate: 90
+fronthair_09
+	bounds: 1010, 606, 109, 98
+	offsets: 2, 0, 112, 99
+fronthair_10
+	bounds: 1689, 1836, 31, 62
+	offsets: 1, 1, 33, 64
+fronthair_11
+	bounds: 766, 62, 84, 455
+	offsets: 4, 4, 91, 463
+	rotate: 270
+fronthair_12
+	bounds: 2, 90, 215, 231
+	offsets: 7, 0, 224, 232
+fronthair_15
+	bounds: 317, 5, 156, 317
+	offsets: 1, 2, 158, 320
+	rotate: 90
+fronthair_16
+	bounds: 983, 7, 133, 255
+	offsets: 3, 1, 138, 257
+	rotate: 90
+gun_01
+	bounds: 2, 618, 320, 888
+	offsets: 12, 2, 332, 890
+	rotate: 90
+gun_02
+	bounds: 1718, 1109, 88, 76
+	offsets: 82, 20, 170, 166
+hand R
+	bounds: 1618, 121, 217, 146
+	offsets: 3, 2, 220, 152
+lense flare
+	bounds: 198, 912, 1040, 199
+	offsets: 36, 260, 1147, 733
+mouse04
+	bounds: 1124, 1966, 52, 36
+	offsets: 1, 2, 55, 40
+mouse_01
+	bounds: 79, 1137, 54, 36
+	offsets: 2, 2, 58, 39
+mouse_01 base
+	bounds: 912, 1962, 54, 39
+	offsets: 3, 4, 61, 46
+mouse_02
+	bounds: 650, 1983, 29, 19
+	offsets: 2, 3, 34, 25
+mouse_02 base
+	bounds: 233, 1985, 29, 16
+	offsets: 3, 2, 34, 21
+mouse_03
+	bounds: 1458, 1774, 46, 31
+	offsets: 2, 3, 51, 36
+mouse_03 base
+	bounds: 182, 1967, 49, 34
+	offsets: 3, 3, 55, 40
+nametag_01
+	bounds: 1808, 641, 56, 108
+	offsets: 2, 2, 59, 111
+nametag_02
+	bounds: 1688, 1975, 14, 26
+	offsets: 2, 5, 18, 33
+nametag_04
+	bounds: 50, 242, 48, 109
+	offsets: 1, 2, 54, 112
+neck
+	bounds: 2, 349, 190, 305
+	offsets: 41, 27, 244, 332
+	rotate: 270
+neck_shirts
+	bounds: 1389, 167, 253, 152
+	offsets: 1, 1, 256, 153
+	rotate: 180
+neck_shirts_02
+	bounds: 559, 1117, 102, 57
+	offsets: 1, 2, 103, 60
+necktie_01
+	bounds: 1837, 1116, 56, 47
+	offsets: 2, 1, 60, 49
+necktie_02
+	bounds: 1995, 901, 51, 240
+	offsets: 4, 0, 56, 240
+necktie_03
+	bounds: 1973, 1757, 58, 242
+	offsets: 2, 0, 60, 242
+necktie_04
+	bounds: 939, 1957, 55, 44
+	offsets: 65, 10, 131, 148
+necktie_5
+	bounds: 1211, 1970, 39, 31
+	offsets: 6, 6, 60, 116
+nose_02
+	bounds: 325, 412, 52, 80
+	offsets: 2, 3, 57, 87
+ribbon shadow_01
+	bounds: 496, 1979, 47, 22
+	offsets: 1, 1, 49, 25
+ribbon shadow_02
+	bounds: 2000, 511, 46, 90
+	offsets: 1, 0, 48, 92
+ribbon shadow_03
+	bounds: 995, 1979, 56, 23
+	offsets: 2, 1, 59, 31
+ribbon shadow_04
+	bounds: 2026, 850, 21, 85
+	offsets: 1, 1, 23, 92
+ribbon_01
+	bounds: 139, 1966, 44, 36
+	offsets: 3, 4, 52, 43
+ribbon_02
+	bounds: 20, 1957, 125, 44
+	offsets: 4, 4, 131, 51
+ribbon_03
+	bounds: 545, 1957, 104, 44
+	offsets: 3, 3, 110, 51
+ribbon_04
+	bounds: 1929, 70, 117, 200
+	offsets: 3, 2, 122, 205
+ribbon_05
+	bounds: 764, 1138, 54, 191
+	offsets: 4, 7, 61, 203
+	rotate: 90
+shirt_02
+	bounds: 1822, 480, 224, 288
+	offsets: 34, 47, 270, 335
+skirt_01_2
+	bounds: 1923, 1918, 43, 83
+	offsets: 1, 2, 46, 86
+skirt_01_3
+	bounds: 244, 290, 141, 191
+	offsets: 1, 1, 142, 193
+	rotate: 90
+skirt_01_4
+	bounds: 635, 819, 289, 93
+	offsets: 1, 1, 291, 96
+skirt_01_5
+	bounds: 321, 647, 136, 106
+	offsets: 1, 1, 138, 108
+skirt_01_6
+	bounds: 1632, 589, 175, 136
+	offsets: 1, 1, 177, 138
+skirt_03
+	bounds: 1284, 564, 135, 126
+	offsets: 1, 12, 140, 138
+skirt_04
+	bounds: 270, 475, 401, 155
+	offsets: 2, 14, 404, 220
+skirt_05
+	bounds: 907, 573, 62, 103
+	offsets: 85, 14, 148, 129
+skirt_button02
+	bounds: 1415, 1978, 25, 24
+	offsets: 2, 2, 28, 28
+skirt_button04
+	bounds: 1349, 1978, 27, 24
+	offsets: 1, 2, 29, 27
+top light
+	bounds: 2, 1109, 1236, 891
+	offsets: 113, 0, 1350, 891
+	rotate: 180
+top_02
+	bounds: 817, 101, 94, 271
+	offsets: 7, 2, 102, 297
+	rotate: 90
+top_03
+	bounds: 859, 280, 141, 277
+	offsets: 32, 0, 185, 308
+wing_001
+	bounds: 946, 270, 110, 536
+	offsets: 7, 0, 117, 536
+	rotate: 90
+wing_002
+	bounds: 703, 685, 149, 307
+	offsets: 5, 1, 156, 312
+	rotate: 90
+wing_003
+	bounds: 1218, 77, 217, 446
+	offsets: 2, 5, 220, 452
+	rotate: 270
+wing_004
+	bounds: 359, 267, 230, 469
+	offsets: 32, 0, 262, 470
+	rotate: 270
+
+Suzumi_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/bokeh_L
+	bounds: 172, 1761, 34, 34
+BG/bokeh_M_44
+	bounds: 208, 1787, 23, 24
+BG/bokeh_R
+	bounds: 2, 1791, 20, 20
+BG/buildings
+	bounds: 987, 235, 1578, 605
+	offsets: 70, 51, 1688, 856
+	rotate: 270
+BG/ferris wheel_01
+	bounds: 2, 625, 1000, 1187
+	offsets: 580, 0, 1620, 1203
+BG/ferris wheel_01_2
+	bounds: 2, 1555, 101, 257
+	offsets: 1161, 67, 1620, 1203
+BG/ferris wheel_01_3
+	bounds: 1646, 905, 226, 907
+	offsets: 229, 279, 1620, 1203
+	rotate: 180
+BG/ferris wheel_02
+	bounds: 104, 1585, 67, 227
+	offsets: 39, 184, 107, 472
+BG/glass light
+	bounds: 857, 1545, 45, 247
+	offsets: 684, 382, 775, 680
+BG/glass light_2
+	bounds: 1567, 367, 299, 545
+	offsets: 359, 85, 775, 680
+BG/glass light_3
+	bounds: 646, 1563, 40, 249
+	offsets: 218, 380, 775, 680
+BG/glass light_5
+	bounds: 2, 672, 35, 247
+	offsets: 259, 367, 775, 680
+BG/glass light_7
+	bounds: 232, 1718, 34, 93
+	offsets: 214, 280, 775, 680
+BG/glass light_8
+	bounds: 2, 1474, 32, 82
+	offsets: 254, 277, 775, 680
+BG/ground
+	bounds: 1808, 86, 819, 180
+	offsets: 45, 21, 885, 202
+	rotate: 90
+BG/halo_01
+	bounds: 158, 1486, 493, 326
+	offsets: 0, 0, 494, 327
+BG/halo_02
+	bounds: 856, 592, 310, 209
+	offsets: 1, 0, 312, 209
+BG/sea
+	bounds: 856, 797, 300, 109
+	offsets: 249, 5, 563, 146
+BG/sea_light
+	bounds: 226, 1446, 204, 101
+	offsets: 311, 29, 515, 215
+BG/sky
+	bounds: 93, 4, 630, 274
+	offsets: 29, 16, 675, 309
+BG/skyhalo_01
+	bounds: 857, 861, 14, 413
+	offsets: 2, 0, 18, 413
+BG/skyhalo_02_1
+	bounds: 1871, 775, 978, 119
+	offsets: 114, 3, 1145, 122
+	rotate: 270
+BG/skyhalo_02_2
+	bounds: 724, 15, 1053, 226
+	offsets: 141, 142, 1280, 369
+BG/star
+	bounds: 169, 1695, 65, 66
+	offsets: 2, 2, 70, 70
+BG/star_02
+	bounds: 2, 259, 920, 390
+	offsets: 811, 14, 1731, 404
+BG/star_02_2
+	bounds: 1375, 960, 710, 320
+	offsets: 78, 84, 1731, 404
+	rotate: 270

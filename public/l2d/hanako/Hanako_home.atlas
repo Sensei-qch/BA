@@ -1,0 +1,676 @@
+Hanako_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+1st_fountain_01
+	bounds: 2, 618, 1077, 815
+	offsets: 37, 47, 1114, 862
+B_hair_01
+	bounds: 1404, 134, 258, 314
+	offsets: 16, 0, 275, 358
+B_hair_02
+	bounds: 869, 594, 102, 85
+B_hair_03
+	bounds: 2, 402, 377, 356
+	offsets: 0, 0, 377, 360
+B_hair_04
+	bounds: 1656, 30, 390, 241
+	rotate: 180
+B_hair_05
+	bounds: 1252, 339, 415, 363
+	offsets: 0, 0, 415, 364
+B_hair_06
+	bounds: 1397, 346, 423, 346
+B_hair_07
+	bounds: 2, 541, 439, 693
+	offsets: 12, 0, 503, 714
+	rotate: 270
+B_hair_08
+	bounds: 904, 516, 239, 231
+	offsets: 0, 431, 493, 662
+FF_hair_01
+	bounds: 1081, 300, 120, 107
+	offsets: 1, 1, 121, 108
+FF_hair_02
+	bounds: 53, 116, 165, 64
+	offsets: 0, 0, 166, 73
+FF_hair_03
+	bounds: 134, 294, 242, 183
+	offsets: 0, 0, 242, 195
+FF_hair_04
+	bounds: 1390, 737, 144, 47
+	offsets: 0, 1, 145, 48
+F_hair_01
+	bounds: 2028, 1239, 17, 86
+F_hair_02
+	bounds: 1778, 129, 147, 141
+F_hair_03
+	bounds: 1078, 576, 69, 97
+F_hair_04
+	bounds: 277, 91, 90, 246
+	offsets: 1, 1, 92, 248
+	rotate: 90
+F_hair_05
+	bounds: 565, 201, 147, 287
+	offsets: 1, 2, 148, 290
+F_hair_06
+	bounds: 471, 348, 114, 245
+	offsets: 0, 0, 115, 245
+F_hair_07
+	bounds: 1144, 222, 112, 199
+	offsets: 0, 0, 113, 201
+F_hair_08
+	bounds: 1593, 171, 128, 193
+	offsets: 1, 1, 130, 195
+F_hair_09
+	bounds: 1262, 127, 204, 239
+	offsets: 2, 0, 207, 239
+F_hair_10
+	bounds: 54, 146, 183, 150
+	offsets: 0, 0, 184, 151
+F_hair_11
+	bounds: 1256, 1035, 248, 231
+	offsets: 2, 4, 251, 236
+F_hair_12
+	bounds: 877, 90, 272, 201
+	offsets: 2, 0, 275, 201
+F_hair_13
+	bounds: 953, 216, 82, 94
+	offsets: 0, 1, 83, 96
+F_kara
+	bounds: 1856, 1955, 148, 93
+F_water
+	bounds: 1373, 739, 673, 643
+	offsets: 50, 51, 738, 757
+F_wave_02
+	bounds: 431, 256, 699, 703
+	offsets: 43, 56, 866, 911
+	rotate: 180
+F_wave_04
+	bounds: 1063, 112, 646, 722
+	offsets: 41, 55, 737, 814
+	rotate: 90
+L_Eye_White
+	bounds: 1097, 693, 53, 57
+L_Eyebrows
+	bounds: 966, 2034, 54, 13
+	offsets: 1, 1, 55, 15
+L_Eyebrows_default
+	bounds: 1256, 168, 61, 71
+	offsets: 0, 0, 63, 71
+L_Eyebrows_eyeclose
+	bounds: 1754, 2016, 84, 31
+	offsets: 1, 1, 85, 32
+L_Eyebrows_full smile
+	bounds: 694, 1394, 61, 34
+	offsets: 0, 0, 61, 35
+L_Eyebrows_halfclose
+	bounds: 1365, 595, 48, 51
+	offsets: 0, 0, 49, 51
+L_Face_Eyelid_full
+	bounds: 2, 966, 53, 57
+L_Forearm
+	bounds: 255, 189, 198, 127
+L_Hand
+	bounds: 1054, 956, 94, 94
+L_Leg_01
+	bounds: 1781, 549, 249, 278
+	offsets: 122, 229, 371, 507
+L_Thumb_01
+	bounds: 2, 1233, 58, 54
+	offsets: 1, 0, 59, 54
+L_Thumb_02
+	bounds: 940, 2030, 30, 17
+	offsets: 0, 1, 30, 18
+L_bigtoe
+	bounds: 890, 1375, 35, 52
+	offsets: 0, 1, 36, 53
+L_calf
+	bounds: 2, 749, 484, 496
+	offsets: 1, 32, 524, 528
+	rotate: 90
+L_eye_01
+	bounds: 547, 1404, 22, 24
+L_eye_02
+	bounds: 2034, 2002, 12, 17
+	offsets: 0, 0, 13, 17
+L_eye_03
+	bounds: 2000, 1992, 41, 55
+	offsets: 0, 1, 41, 56
+L_foot
+	bounds: 1657, 351, 215, 277
+	offsets: 0, 0, 216, 277
+L_fourthtoe
+	bounds: 2034, 1804, 12, 35
+	offsets: 0, 0, 13, 35
+L_kara_01
+	bounds: 1859, 1864, 187, 134
+	offsets: 1, 38, 233, 173
+L_kara_02
+	bounds: 1196, 2020, 70, 27
+	offsets: 0, 0, 70, 28
+L_scattering
+	bounds: 1557, 198, 137, 208
+L_secondtoe
+	bounds: 2020, 1361, 24, 45
+	offsets: 0, 0, 25, 45
+L_sleeve_01
+	bounds: 1324, 815, 89, 72
+	offsets: 0, 5, 89, 77
+L_sleeve_03
+	bounds: 592, 470, 116, 88
+L_thirdtoe
+	bounds: 2031, 1576, 16, 43
+	offsets: 0, 0, 17, 43
+Lens_flare_01
+	bounds: 926, 1379, 880, 668
+	offsets: 34, 0, 914, 701
+R2_Hand
+	bounds: 436, 149, 110, 118
+	offsets: 1, 1, 112, 119
+R2_Index_01
+	bounds: 1872, 1356, 50, 40
+	offsets: 1, 0, 55, 44
+R2_Index_02
+	bounds: 1849, 1891, 39, 33
+	offsets: 1, 4, 41, 38
+R2_Index_03
+	bounds: 664, 1401, 30, 27
+	offsets: 0, 1, 31, 29
+R2_Middle_01
+	bounds: 1725, 1415, 55, 41
+	offsets: 0, 0, 56, 41
+R2_Middle_02
+	bounds: 1573, 1965, 48, 39
+	offsets: 0, 1, 48, 41
+R2_Middle_03
+	bounds: 1872, 1391, 35, 35
+	offsets: 0, 1, 36, 37
+R2_Pinky_01
+	bounds: 1262, 1342, 44, 38
+	offsets: 0, 1, 46, 41
+R2_Pinky_02
+	bounds: 634, 1398, 36, 30
+	offsets: 1, 1, 37, 31
+R2_Pinky_03
+	bounds: 1150, 1355, 25, 25
+	offsets: 1, 1, 27, 26
+R2_Ring_01
+	bounds: 2, 1356, 54, 43
+	offsets: 0, 0, 55, 44
+R2_Ring_02
+	bounds: 1755, 1579, 43, 39
+	offsets: 7, 1, 51, 46
+R2_Ring_03
+	bounds: 51, 1330, 31, 33
+	offsets: 1, 1, 33, 34
+R2_Thumb_01
+	bounds: 1076, 397, 66, 85
+	offsets: 0, 0, 67, 87
+R_Eye_White
+	bounds: 1307, 1313, 77, 68
+R_Eyebrows
+	bounds: 43, 1307, 68, 48
+	offsets: 1, 1, 71, 50
+R_Eyebrows_default
+	bounds: 164, 475, 86, 90
+	offsets: 0, 0, 87, 90
+R_Eyebrows_eyeclose
+	bounds: 800, 1386, 84, 41
+	offsets: 1, 1, 85, 42
+R_Eyebrows_full smile
+	bounds: 362, 938, 83, 46
+	offsets: 0, 2, 83, 48
+R_Eyebrows_halfclose
+	bounds: 478, 697, 66, 68
+	offsets: 0, 1, 66, 69
+R_Face_Eyelid_full
+	bounds: 1969, 1516, 77, 68
+R_Forearm
+	bounds: 1618, 1905, 320, 143
+	offsets: 3, 0, 323, 144
+R_Hand_01
+	bounds: 1684, 115, 92, 129
+	offsets: 0, 0, 92, 131
+R_Index_01
+	bounds: 1535, 2012, 67, 35
+	offsets: 1, 0, 69, 36
+R_Index_02
+	bounds: 1505, 1178, 29, 40
+	offsets: 1, 1, 31, 42
+R_Index_03
+	bounds: 786, 1395, 33, 28
+	offsets: 1, 0, 35, 29
+R_Leg_01
+	bounds: 1068, 1007, 328, 405
+	offsets: 23, 93, 351, 499
+	rotate: 90
+R_Middle_01
+	bounds: 926, 1926, 59, 32
+	offsets: 0, 2, 59, 34
+R_Middle_02
+	bounds: 1340, 1101, 32, 39
+	offsets: 0, 0, 32, 40
+R_Middle_03
+	bounds: 1834, 2024, 36, 23
+	offsets: 0, 1, 37, 37
+R_Pinky_01
+	bounds: 1834, 1850, 53, 34
+	offsets: 0, 9, 54, 44
+R_Pinky_02
+	bounds: 926, 1911, 21, 22
+	offsets: 1, 0, 22, 22
+R_Pinky_03
+	bounds: 1802, 2005, 24, 20
+	offsets: 0, 0, 25, 21
+R_Ring_01
+	bounds: 1761, 1913, 45, 28
+	offsets: 0, 3, 45, 31
+R_Ring_02
+	bounds: 1236, 1352, 25, 28
+R_Ring_03
+	bounds: 1503, 2025, 28, 22
+	offsets: 5, 0, 34, 23
+R_Thumb_01
+	bounds: 1739, 1362, 26, 24
+R_Thumb_02
+	bounds: 1829, 1988, 34, 39
+	offsets: 0, 0, 34, 40
+R_UpperArm
+	bounds: 1303, 208, 110, 148
+	offsets: 0, 0, 110, 149
+R_bigtoe
+	bounds: 1306, 1076, 36, 35
+R_calf
+	bounds: 1016, 731, 635, 387
+	offsets: 0, 10, 636, 397
+R_deco_01
+	bounds: 598, 1401, 33, 28
+	offsets: 1, 1, 35, 30
+R_deco_02
+	bounds: 1869, 2031, 21, 16
+R_deco_03
+	bounds: 1480, 1125, 48, 52
+R_deco_05
+	bounds: 1944, 1933, 58, 72
+R_eye_01
+	bounds: 756, 1395, 28, 33
+R_eye_02
+	bounds: 926, 2032, 13, 15
+	offsets: 0, 1, 13, 17
+R_eye_03
+	bounds: 1524, 723, 52, 61
+R_foot
+	bounds: 1118, 385, 263, 222
+R_fourthtoe
+	bounds: 971, 1336, 37, 42
+R_kara_01
+	bounds: 926, 1950, 296, 97
+	offsets: 1, 0, 297, 98
+R_kara_02
+	bounds: 926, 1969, 21, 45
+	offsets: 0, 1, 21, 47
+R_littletoe
+	bounds: 1717, 1372, 46, 46
+R_scattering
+	bounds: 1477, 596, 155, 138
+	offsets: 2, 0, 157, 138
+R_secondtoe
+	bounds: 1492, 929, 31, 37
+	offsets: 0, 1, 31, 38
+R_sidehair_011
+	bounds: 1153, 960, 121, 80
+	offsets: 0, 1, 121, 81
+R_sidehair_02
+	bounds: 229, 89, 173, 164
+	offsets: 0, 1, 174, 171
+R_sidehair_03
+	bounds: 1737, 180, 92, 238
+	offsets: 0, 0, 93, 245
+R_sidehair_04
+	bounds: 1826, 166, 221, 297
+	offsets: 0, 1, 222, 298
+R_sidehair_05
+	bounds: 362, 127, 242, 385
+	offsets: 22, 0, 264, 415
+	rotate: 90
+R_sidehair_055
+	bounds: 1530, 1097, 66, 62
+	offsets: 0, 1, 66, 63
+R_sleeve_01
+	bounds: 2, 1233, 144, 127
+	offsets: 0, 0, 144, 128
+R_sleeve_011
+	bounds: 1818, 390, 157, 211
+	offsets: 1, 0, 159, 212
+R_sleeve_03
+	bounds: 166, 877, 97, 70
+R_thirdtoe
+	bounds: 1649, 1028, 25, 43
+almost_closed_book_01
+	bounds: 627, 143, 164, 146
+almost_closed_book_02
+	bounds: 764, 256, 181, 220
+	offsets: 0, 0, 182, 221
+almost_closed_book_03
+	bounds: 450, 295, 65, 131
+	offsets: 8, 8, 73, 139
+almost_closed_book_05
+	bounds: 2, 758, 151, 102
+body_01
+	bounds: 1094, 492, 396, 366
+	offsets: 0, 0, 402, 369
+body_02
+	bounds: 2, 946, 191, 191
+body_03
+	bounds: 1184, 1293, 38, 48
+	offsets: 0, 0, 181, 174
+body_033
+	bounds: 1409, 818, 84, 107
+	offsets: 0, 60, 163, 182
+book_01
+	bounds: 758, 139, 258, 150
+book_02
+	bounds: 495, 660, 166, 121
+	offsets: 0, 0, 167, 121
+book_03
+	bounds: 1378, 2026, 33, 21
+book_04
+	bounds: 912, 1253, 131, 116
+book_05
+	bounds: 1176, 1313, 142, 67
+book_06
+	bounds: 621, 153, 258, 178
+	offsets: 0, 0, 259, 178
+breast
+	bounds: 1368, 702, 484, 315
+	offsets: 1, 0, 485, 319
+button_03
+	bounds: 571, 1403, 21, 27
+	offsets: 1, 0, 23, 28
+button_04
+	bounds: 2002, 1847, 17, 26
+	offsets: 1, 0, 18, 27
+cloth_book
+	bounds: 870, 352, 267, 197
+	offsets: 0, 0, 268, 197
+face
+	bounds: 1766, 1547, 279, 309
+flush_01
+	bounds: 1414, 1983, 161, 64
+flush_02
+	bounds: 1003, 1260, 180, 119
+	offsets: 7, 0, 187, 130
+hair_ribbon_01
+	bounds: 2, 699, 59, 99
+	offsets: 0, 0, 59, 100
+hair_ribbon_02
+	bounds: 1804, 1840, 45, 94
+	offsets: 0, 1, 45, 95
+hair_ribbon_03
+	bounds: 1856, 1487, 59, 60
+	offsets: 1, 0, 60, 71
+hair_ribbon_04
+	bounds: 1275, 628, 66, 60
+	offsets: 0, 7, 67, 68
+hairshadow_01
+	bounds: 1267, 2025, 56, 23
+hairshadow_02
+	bounds: 824, 525, 44, 119
+hairshadow_03
+	bounds: 2016, 1597, 30, 91
+hairshadow_04
+	bounds: 2021, 1327, 24, 34
+hairshadow_05
+	bounds: 1786, 1767, 12, 30
+	offsets: 0, 0, 12, 31
+hairshadow_06
+	bounds: 1073, 1148, 20, 38
+hairshadow_07
+	bounds: 2019, 1834, 27, 73
+	offsets: 0, 1, 27, 74
+hairshadow_08
+	bounds: 1373, 1131, 69, 74
+half_cloth_book_01
+	bounds: 1467, 110, 163, 146
+	offsets: 1, 0, 164, 146
+half_cloth_book_02
+	bounds: 122, 518, 211, 236
+	offsets: 0, 0, 212, 236
+half_cloth_book_03
+	bounds: 257, 494, 101, 145
+	offsets: 0, 0, 102, 145
+half_cloth_book_04
+	bounds: 751, 189, 258, 179
+	offsets: 0, 0, 259, 179
+magazine_01
+	bounds: 1045, 945, 26, 47
+	offsets: 0, 0, 26, 48
+magazine_02
+	bounds: 1924, 196, 121, 177
+	offsets: 0, 0, 121, 178
+magazine_03
+	bounds: 1601, 2003, 18, 44
+	offsets: 0, 0, 18, 45
+magazine_04
+	bounds: 1971, 404, 75, 166
+mouth_full_smile_01
+	bounds: 2003, 1484, 43, 31
+	offsets: 0, 1, 44, 32
+mouth_full_smile_02
+	bounds: 1557, 1965, 41, 17
+mouth_nomal_01
+	bounds: 993, 1932, 17, 17
+mouth_nomal_02
+	bounds: 1145, 2040, 12, 8
+	offsets: 0, 0, 13, 9
+mouth_smile_01
+	bounds: 1161, 2032, 24, 15
+mouth_smile_02
+	bounds: 1472, 2034, 25, 13
+mouth_smile_03
+	bounds: 1573, 2037, 25, 10
+neck_01
+	bounds: 1732, 1448, 137, 129
+	offsets: 0, 6, 139, 135
+neck_02
+	bounds: 2, 224, 148, 83
+nose
+	bounds: 1727, 2029, 25, 18
+	offsets: 0, 0, 25, 20
+ribbon_01
+	bounds: 128, 1231, 45, 35
+	offsets: 5, 0, 50, 35
+ribbon_02
+	bounds: 1749, 1358, 121, 94
+	offsets: 0, 0, 123, 95
+ribbon_03
+	bounds: 1044, 1188, 109, 83
+	offsets: 0, 10, 109, 98
+ribbon_04
+	bounds: 1146, 666, 98, 126
+	offsets: 0, 1, 98, 127
+ribbon_05
+	bounds: 1438, 1078, 124, 116
+	offsets: 1, 0, 125, 118
+ribbon_shadow_03
+	bounds: 988, 175, 96, 94
+ribbon_shadow_05
+	bounds: 1042, 449, 80, 102
+skirt_01
+	bounds: 594, 243, 188, 417
+skirt_02
+	bounds: 328, 348, 142, 342
+	offsets: 0, 0, 142, 355
+skirt_03
+	bounds: 1847, 1250, 199, 308
+skirt_06
+	bounds: 2, 261, 206, 208
+	offsets: 0, 0, 206, 209
+skirt_06_back
+	bounds: 336, 977, 91, 86
+	offsets: 29, 114, 149, 200
+toplight
+	bounds: 2, 1428, 924, 619
+	offsets: 41, 0, 1043, 647
+
+Hanako_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/2nd_fountain_02
+	bounds: 1143, 362, 945, 671
+	offsets: 26, 124, 971, 795
+	rotate: 90
+01/2nd_fountain_03
+	bounds: 2, 4, 1387, 996
+	offsets: 0, 140, 1387, 1136
+01/2nd_fountain_light_effect_01_01
+	bounds: 1241, 1722, 42, 46
+01/2nd_fountain_light_effect_01_02
+	bounds: 1423, 1975, 45, 40
+01/2nd_fountain_light_effect_01_03
+	bounds: 1418, 1928, 47, 40
+01/2nd_fountain_light_effect_01_04
+	bounds: 1387, 1930, 37, 49
+01/2nd_fountain_light_effect_01_05
+	bounds: 1188, 1610, 53, 40
+01/2nd_fountain_light_effect_01_06
+	bounds: 1033, 864, 33, 33
+01/2nd_fountain_light_effect_01_07
+	bounds: 1314, 1696, 38, 36
+01/2nd_fountain_light_effect_01_08
+	bounds: 1296, 1856, 30, 27
+	offsets: 1, 0, 31, 28
+01/2nd_fountain_light_effect_01_09
+	bounds: 1343, 1985, 52, 43
+01/2nd_fountain_light_effect_01_10
+	bounds: 1328, 1667, 52, 40
+01/2nd_fountain_light_effect_01_11
+	bounds: 1358, 1585, 24, 26
+01/2nd_fountain_light_effect_01_12
+	bounds: 1336, 1412, 38, 39
+01/2nd_fountain_light_effect_01_13
+	bounds: 1376, 1619, 44, 33
+01/2nd_fountain_light_effect_01_14
+	bounds: 1204, 1846, 39, 38
+01/2nd_fountain_light_effect_01_15
+	bounds: 1277, 1516, 79, 75
+01/2nd_fountain_light_effect_01_16
+	bounds: 1271, 1714, 50, 35
+01/2nd_fountain_light_effect_01_17
+	bounds: 1207, 1580, 51, 43
+01/2nd_fountain_light_effect_01_18
+	bounds: 1256, 1533, 118, 110
+	offsets: 1, 0, 119, 110
+01/2nd_fountain_light_effect_01_19
+	bounds: 1317, 1478, 45, 34
+	offsets: 0, 0, 45, 35
+01/2nd_fountain_light_effect_01_20
+	bounds: 1258, 1787, 162, 141
+	offsets: 1, 0, 164, 141
+01/2nd_fountain_light_effect_01_21
+	bounds: 1296, 1498, 85, 78
+	offsets: 0, 0, 85, 79
+01/2nd_fountain_light_effect_01_22
+	bounds: 1337, 1452, 40, 39
+01/2nd_fountain_light_effect_01_23
+	bounds: 1368, 1961, 72, 67
+01/2nd_fountain_light_effect_01_24
+	bounds: 1459, 1969, 38, 36
+01/2nd_fountain_light_effect_01_25
+	bounds: 828, 1933, 78, 95
+01/2nd_fountain_light_effect_01_26
+	bounds: 1114, 1615, 73, 84
+01/2nd_fountain_light_effect_01_27
+	bounds: 954, 2001, 26, 28
+01/2nd_fountain_light_effect_01_28
+	bounds: 929, 1797, 64, 69
+01/2nd_fountain_light_effect_01_29
+	bounds: 1315, 2004, 23, 24
+01/2nd_fountain_light_effect_01_30
+	bounds: 1025, 1922, 104, 106
+01/2nd_fountain_light_effect_01_31
+	bounds: 796, 2000, 28, 28
+01/2nd_fountain_light_effect_01_32
+	bounds: 888, 1875, 20, 20
+01/2nd_fountain_light_effect_01_33
+	bounds: 758, 1897, 141, 131
+01/2nd_fountain_light_effect_01_34
+	bounds: 1469, 2007, 22, 22
+01/2nd_fountain_light_effect_01_35
+	bounds: 934, 912, 170, 88
+01/2nd_fountain_light_effect_01_36
+	bounds: 1024, 726, 40, 23
+01/2nd_fountain_light_effect_01_37
+	bounds: 1002, 977, 42, 23
+01/2nd_fountain_scattering_effect
+	bounds: 1164, 54, 702, 710
+	offsets: 0, 4, 702, 714
+	rotate: 90
+01/3nd_fountain_01
+	bounds: 2, 97, 473, 641
+	offsets: 0, 3, 559, 644
+01/3nd_fountain_02
+	bounds: 1290, 1107, 684, 921
+	offsets: 0, 0, 690, 921
+	rotate: 180
+01/3nd_fountain_scattering_effect
+	bounds: 914, 1630, 413, 399
+	offsets: 0, 23, 417, 429
+01/3rd_fountain_light_effect_01_01
+	bounds: 1130, 1916, 39, 40
+01/3rd_fountain_light_effect_01_02
+	bounds: 865, 1991, 38, 37
+01/3rd_fountain_light_effect_01_03
+	bounds: 1114, 1961, 34, 30
+01/3rd_fountain_light_effect_01_04
+	bounds: 1085, 1992, 72, 37
+01/3rd_fountain_light_effect_01_05
+	bounds: 1015, 887, 40, 33
+01/3rd_fountain_light_effect_01_06
+	bounds: 1231, 1819, 56, 40
+01/3rd_fountain_light_effect_01_07
+	bounds: 1045, 974, 27, 25
+01/3rd_fountain_light_effect_01_08
+	bounds: 1229, 2003, 29, 26
+01/3rd_fountain_light_effect_01_09
+	bounds: 1155, 1661, 40, 34
+01/3rd_fountain_light_effect_01_10
+	bounds: 1352, 1513, 39, 31
+01/3rd_fountain_light_effect_01_11
+	bounds: 893, 1973, 18, 19
+01/3rd_fountain_light_effect_01_12
+	bounds: 1362, 1645, 36, 47
+01/3rd_fountain_light_effect_01_13
+	bounds: 1231, 1560, 130, 105
+01/L_shoes
+	bounds: 957, 746, 143, 165
+01/L_shoes_ribbon_01
+	bounds: 1169, 1756, 55, 40
+01/L_shoes_ribbon_03
+	bounds: 994, 1785, 21, 32
+	offsets: 1, 0, 22, 32
+01/L_shoes_ribbon_04
+	bounds: 1396, 1653, 31, 20
+	offsets: 0, 0, 32, 21
+01/R_shoes
+	bounds: 1151, 1861, 157, 168
+01/R_shoes_ribbon_01
+	bounds: 961, 1815, 65, 39
+01/R_shoes_ribbon_02
+	bounds: 1181, 1640, 29, 22
+	offsets: 0, 0, 29, 23
+01/R_shoes_ribbon_04
+	bounds: 985, 2016, 34, 14
+	offsets: 1, 0, 35, 14
+01/backgrund
+	bounds: 2, 1001, 1334, 1028
+	offsets: 0, 111, 1492, 1139
+01/halo
+	bounds: 1336, 1198, 416, 214
+	rotate: 90
+01/socks
+	bounds: 1261, 1892, 127, 136

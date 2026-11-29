@@ -1,0 +1,391 @@
+Tsurugi_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+L_ finger_01
+	bounds: 1598, 1795, 36, 67
+L_ finger_02
+	bounds: 730, 1341, 62, 19
+L_ finger_03
+	bounds: 1751, 1490, 69, 17
+L_ finger_04
+	bounds: 1558, 1696, 49, 29
+L_ finger_05
+	bounds: 1612, 1876, 39, 36
+L_Face_Eyelid_01
+	bounds: 1749, 1976, 38, 29
+L_Face_Eyelid_02
+	bounds: 1896, 1055, 40, 39
+L_Face_Eyelid_03
+	bounds: 1552, 1744, 57, 52
+L_Face_Eyelid_04
+	bounds: 1789, 1965, 34, 39
+L_arm_01
+	bounds: 1798, 889, 67, 49
+L_arm_02
+	bounds: 1581, 879, 117, 125
+L_arm_03
+	bounds: 246, 350, 196, 202
+	rotate: 270
+L_brow_01
+	bounds: 1597, 2037, 22, 9
+L_brow_02
+	bounds: 1678, 1995, 23, 8
+L_eye_02
+	bounds: 1552, 1936, 21, 28
+L_eye_02_S
+	bounds: 1909, 2010, 8, 9
+L_eye_02_highlight_01
+	bounds: 1940, 2041, 5, 5
+L_eye_02_highlight_02
+	bounds: 1818, 1997, 7, 8
+L_eyeshadow_01
+	bounds: 1552, 1590, 38, 52
+L_eyeshadow_02
+	bounds: 2007, 1828, 38, 52
+L_eyeshadow_03
+	bounds: 1196, 1204, 39, 51
+L_eyeshadow_04
+	bounds: 2005, 1142, 40, 49
+L_eyeshadow_05
+	bounds: 1245, 1012, 35, 52
+L_eyeshadow_06
+	bounds: 1552, 1999, 43, 48
+L_hair_01
+	bounds: 146, 190, 87, 213
+	rotate: 90
+L_hair_02
+	bounds: 910, 186, 102, 301
+	rotate: 90
+L_hand_01
+	bounds: 1828, 1947, 59, 58
+L_hand_02
+	bounds: 1996, 1549, 49, 52
+L_leg_01
+	bounds: 1703, 606, 342, 142
+L_leg_02
+	bounds: 1686, 319, 216, 196
+	rotate: 90
+L_white_01
+	bounds: 1990, 2003, 38, 44
+R_ finger_01
+	bounds: 2009, 1772, 29, 54
+R_ finger_02
+	bounds: 1898, 1358, 70, 25
+R_ finger_03
+	bounds: 1970, 1494, 75, 19
+R_ finger_04
+	bounds: 795, 1338, 61, 22
+R_ finger_05
+	bounds: 1552, 1711, 52, 31
+R_Face_Eyelid_01
+	bounds: 1413, 634, 75, 51
+R_Face_Eyelid_02
+	bounds: 854, 688, 75, 54
+R_Face_Eyelid_03
+	bounds: 643, 867, 90, 73
+R_Face_Eyelid_04
+	bounds: 1752, 1509, 69, 55
+R__eyeshadow_03
+	bounds: 1958, 716, 87, 57
+R_arm_01
+	bounds: 1550, 382, 189, 184
+	rotate: 180
+R_arm_02
+	bounds: 566, 406, 175, 210
+	rotate: 270
+R_arm_03
+	bounds: 1552, 1523, 58, 58
+R_brow_01
+	bounds: 2018, 1910, 28, 11
+R_brow_02
+	bounds: 1909, 2020, 15, 8
+R_eye_02
+	bounds: 1552, 1966, 29, 32
+	offsets: 0, 0, 29, 34
+R_eye_02_S
+	bounds: 1689, 2014, 10, 9
+R_eye_02_highlight_01
+	bounds: 1683, 2006, 7, 7
+R_eye_02_highlight_02
+	bounds: 1692, 2008, 6, 5
+R_eyeshadow_01
+	bounds: 1960, 548, 85, 59
+R_eyeshadow_02
+	bounds: 1020, 271, 85, 57
+R_eyeshadow_04
+	bounds: 250, 546, 87, 55
+R_eyeshadow_05
+	bounds: 1161, 378, 88, 62
+	offsets: 0, 0, 88, 66
+R_eyeshadow_06
+	bounds: 1206, 1315, 69, 44
+R_hair_01
+	bounds: 1841, 217, 123, 205
+	rotate: 90
+R_hair_02
+	bounds: 421, 336, 144, 402
+	rotate: 270
+R_hand_01
+	bounds: 513, 414, 88, 88
+R_leg_01
+	bounds: 1581, 935, 402, 195
+	rotate: 180
+R_leg_02
+	bounds: 750, 491, 204, 298
+	rotate: 270
+R_white_01
+	bounds: 1979, 1340, 57, 42
+R_wing_02
+	bounds: 1302, 664, 287, 712
+	offsets: 0, 0, 290, 712
+	rotate: 270
+Sailor_collar_01
+	bounds: 2, 249, 212, 149
+Sailor_collar_02
+	bounds: 104, 157, 181, 148
+	rotate: 90
+Spine_TEX_Star_Source_s
+	bounds: 2, 581, 251, 251
+Top_light_02
+	bounds: 2, 1361, 1548, 685
+Torso_02
+	bounds: 254, 609, 222, 274
+	rotate: 90
+candle_01
+	bounds: 1204, 470, 217, 345
+	rotate: 90
+choker_01
+	bounds: 1929, 828, 83, 61
+eye_01
+	bounds: 1728, 1986, 19, 19
+eye_02
+	bounds: 1597, 2023, 13, 13
+face_01
+	bounds: 339, 474, 180, 227
+	rotate: 90
+fire_01
+	bounds: 1893, 1997, 15, 50
+fire_fx_01
+	bounds: 1282, 844, 296, 296
+flower_01
+	bounds: 1013, 441, 176, 250
+	offsets: 0, 19, 176, 270
+	rotate: 90
+flush_01
+	bounds: 1884, 325, 141, 110
+	offsets: 0, 2, 147, 112
+food_01
+	bounds: 979, 1233, 245, 127
+food_01_s
+	bounds: 1701, 2006, 190, 41
+food_02
+	bounds: 1822, 436, 223, 99
+glass_01
+	bounds: 1311, 397, 91, 187
+	rotate: 90
+glass_02
+	bounds: 1552, 1368, 69, 24
+glass_03
+	bounds: 885, 798, 75, 108
+glass_04
+	bounds: 825, 421, 92, 186
+	rotate: 90
+hair_01
+	bounds: 1206, 858, 74, 134
+hair_02
+	bounds: 45, 147, 60, 143
+hair_03
+	bounds: 1792, 127, 48, 147
+hair_05
+	bounds: 580, 281, 138, 406
+	rotate: 90
+hair_06
+	bounds: 1817, 732, 228, 330
+	rotate: 180
+hair_07
+	bounds: 653, 244, 96, 429
+	rotate: 90
+hair_08
+	bounds: 1188, 177, 223, 315
+	rotate: 270
+hair_09
+	bounds: 1256, 296, 185, 534
+	rotate: 270
+hair_10
+	bounds: 1167, 543, 59, 74
+hair_11
+	bounds: 1255, 270, 123, 480
+	rotate: 270
+hair_12
+	bounds: 1236, 1095, 293, 778
+	rotate: 90
+hair_13
+	bounds: 317, 92, 261, 210
+hair_14
+	bounds: 692, 177, 89, 259
+	rotate: 90
+hair_15
+	bounds: 475, 253, 138, 540
+	rotate: 270
+hair_16
+	bounds: 433, 100, 172, 179
+	rotate: 90
+hair_17
+	bounds: 1231, 222, 148, 604
+	rotate: 270
+hair_18
+	bounds: 1552, 1798, 146, 248
+hair_19
+	bounds: 1937, 1050, 108, 77
+hair_20
+	bounds: 206, 271, 149, 372
+	rotate: 270
+hair_21
+	bounds: 1482, 537, 175, 405
+	rotate: 270
+hair_22
+	bounds: 1641, 166, 219, 141
+hair_23
+	bounds: 292, 158, 185, 200
+	rotate: 270
+hair_24
+	bounds: 1827, 116, 116, 160
+hair_25
+	bounds: 1517, 151, 180, 120
+hair_26
+	bounds: 1960, 137, 78, 148
+	offsets: 0, 1, 78, 149
+hair_27
+	bounds: 1586, 336, 74, 185
+	rotate: 90
+halo_01
+	bounds: 1013, 305, 179, 168
+halo_fx_00
+	bounds: 2037, 1987, 4, 8
+halo_fx_01
+	bounds: 1909, 1997, 5, 10
+jaw_01
+	bounds: 1133, 902, 88, 29
+menu_01
+	bounds: 943, 617, 342, 292
+mouse_01
+	bounds: 1952, 1031, 50, 27
+mouse_02
+	bounds: 1711, 1498, 38, 14
+mouse_03
+	bounds: 1576, 1804, 32, 11
+mouse_04
+	bounds: 1785, 1566, 36, 15
+mouse_05
+	bounds: 1586, 1490, 44, 41
+mouse_05_2
+	bounds: 2007, 1512, 38, 8
+mouse_06
+	bounds: 1702, 1984, 24, 20
+mouse_06_2
+	bounds: 1887, 1991, 24, 5
+mouse_07
+	bounds: 2011, 1886, 35, 14
+mouse_07_2
+	bounds: 1608, 1866, 34, 10
+mouse_08
+	bounds: 2030, 2029, 11, 17
+mouse_08_2
+	bounds: 1581, 1988, 9, 10
+mouse_09
+	bounds: 1909, 2030, 29, 16
+mouse_09_2
+	bounds: 1552, 1737, 29, 6
+mouse_10
+	bounds: 2023, 1997, 17, 5
+neck_01
+	bounds: 1937, 171, 85, 118
+steam_02
+	bounds: 186, 256, 104, 99
+sweat_01
+	bounds: 2030, 2003, 12, 25
+sweat_02
+	bounds: 2029, 1986, 5, 8
+sweat_03
+	bounds: 1597, 2005, 10, 17
+	offsets: 0, 0, 10, 18
+sweat_04
+	bounds: 2030, 2004, 4, 5
+sweat_05
+	bounds: 2040, 2008, 6, 19
+sweat_06
+	bounds: 1694, 2026, 5, 7
+sweat_07
+	bounds: 1982, 2043, 6, 5
+	offsets: 0, 4, 6, 9
+sweat_08
+	bounds: 2043, 2041, 2, 5
+table_01
+	bounds: 638, 731, 643, 629
+	rotate: 180
+table_light_01
+	bounds: 1552, 1487, 560, 492
+	offsets: 4, 1, 564, 493
+	rotate: 90
+table_light_02
+	bounds: 2, 833, 635, 526
+table_shadow_00
+	bounds: 1373, 354, 182, 42
+table_shadow_01
+	bounds: 2, 486, 242, 92
+table_shadow_02
+	bounds: 877, 1312, 92, 48
+table_shadow_03
+	bounds: 1552, 1393, 302, 92
+table_shadow_04
+	bounds: 2, 401, 202, 84
+table_shadow_05
+	bounds: 1699, 896, 97, 52
+table_shadow_06
+	bounds: 1866, 1385, 180, 104
+torso_01
+	bounds: 529, 568, 272, 311
+	rotate: 270
+
+Tsurugi_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+00/L_wing_01
+	bounds: 2, 477, 693, 564
+	rotate: 270
+00/L_wing_02
+	bounds: 161, 865, 97, 306
+00/R_wing_01
+	bounds: 1484, 551, 306, 515
+	rotate: 90
+00/chair_01
+	bounds: 421, 812, 1078, 833
+	rotate: 180
+00/ground_01
+	bounds: 1032, 1520, 980, 527
+00/ground_02
+	bounds: 2, 1403, 1029, 644
+00/hair_28
+	bounds: 1496, 1323, 479, 200
+00/hair_29
+	bounds: 2, 1172, 749, 271
+00/pillar_01
+	bounds: 188, 571, 1548, 274
+00/pillar_02
+	bounds: 1246, 853, 195, 799
+	rotate: 90
+00/pillar_03
+	bounds: 1381, 1080, 224, 665
+	rotate: 90
+
+Tsurugi_home3.png
+	size: 512, 512
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/nightscape_01
+	bounds: 2, 236, 490, 256

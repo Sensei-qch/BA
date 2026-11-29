@@ -3,6 +3,9 @@ import { computed, effectScope, ref, watch } from 'vue'
 /** 开场演出播放策略：每次进入都播 / 仅首次访问播 */
 export type IntroMode = 'always' | 'once'
 
+/** 页面缩放比例（作用于根元素，影响整页布局与坐标） */
+export type PageZoom = 0.7 | 0.75 | 0.8 | 0.9 | 1
+
 interface SettingsPersistedState {
   voiceMuted?: boolean
   voiceVolume?: number
@@ -14,6 +17,8 @@ interface SettingsPersistedState {
   guideSeen?: boolean
   /** 大厅 HUD 展开时 ← / → 切换回忆大厅角色 */
   lobbyArrowKeys?: boolean
+  /** 页面缩放比例，默认 80% */
+  pageZoom?: number
 }
 
 const STORAGE_KEY = 'fa-settings'
@@ -21,6 +26,9 @@ const STORAGE_KEY = 'fa-settings'
 const DEFAULT_VOICE_VOLUME = 0.3
 /** BGM 默认音量 */
 const DEFAULT_BGM_VOLUME = 0.7
+/** 页面缩放默认值：80% */
+const DEFAULT_PAGE_ZOOM: PageZoom = 0.8
+const PAGE_ZOOM_VALUES: PageZoom[] = [0.7, 0.75, 0.8, 0.9, 1]
 
 // 模块级单例：Toolbox（设置面板）与各播放器共享同一份偏好
 const voiceMuted = ref(false)
@@ -29,6 +37,7 @@ const bgmMuted = ref(false)
 const bgmVolume = ref(DEFAULT_BGM_VOLUME)
 const introMode = ref<IntroMode>('once')
 const lobbyArrowKeys = ref(true)
+const pageZoom = ref<PageZoom>(DEFAULT_PAGE_ZOOM)
 
 // 「已看过开场」不是用户可调项，不进 UI，只用于 introMode === 'once' 的判断
 let introSeen = false
@@ -54,6 +63,17 @@ const loadState = (): SettingsPersistedState => {
   }
 }
 
+const readPageZoom = (value: unknown): PageZoom => {
+  const parsed = Number(value)
+  return PAGE_ZOOM_VALUES.find((v) => v === parsed) ?? DEFAULT_PAGE_ZOOM
+}
+
+/** 把缩放比例应用到根元素：影响整页布局，画布尺寸走 rect，坐标映射仍正确 */
+const applyPageZoom = (value: PageZoom) => {
+  if (typeof document === 'undefined') return
+  document.documentElement.style.zoom = String(value)
+}
+
 const applyPersistedState = (state: SettingsPersistedState) => {
   applyingRemote = true
   try {
@@ -63,11 +83,13 @@ const applyPersistedState = (state: SettingsPersistedState) => {
     bgmVolume.value = readVolume(state.bgmVolume, DEFAULT_BGM_VOLUME)
     introMode.value = state.introMode === 'always' ? 'always' : 'once'
     lobbyArrowKeys.value = state.lobbyArrowKeys ?? true
+    pageZoom.value = readPageZoom(state.pageZoom)
     if (state.introSeen !== undefined) introSeen = state.introSeen
     if (state.guideSeen !== undefined) guideSeen = state.guideSeen
   } finally {
     applyingRemote = false
   }
+  applyPageZoom(pageZoom.value)
 }
 
 const saveState = () => {
@@ -83,7 +105,8 @@ const saveState = () => {
         introMode: introMode.value,
         introSeen,
         guideSeen,
-        lobbyArrowKeys: lobbyArrowKeys.value
+        lobbyArrowKeys: lobbyArrowKeys.value,
+        pageZoom: pageZoom.value
       })
     )
   } catch {
@@ -122,9 +145,10 @@ const ensureInit = () => {
 
   scope.run(() => {
     watch(
-      [voiceMuted, voiceVolume, bgmMuted, bgmVolume, introMode, lobbyArrowKeys],
+      [voiceMuted, voiceVolume, bgmMuted, bgmVolume, introMode, lobbyArrowKeys, pageZoom],
       saveState
     )
+    watch(pageZoom, (value) => applyPageZoom(value))
   })
 }
 
@@ -171,6 +195,7 @@ export function useSettings() {
     bgmVolume,
     introMode,
     lobbyArrowKeys,
+    pageZoom,
     effectiveVoiceVolume,
     effectiveBgmVolume,
     shouldPlayIntro,

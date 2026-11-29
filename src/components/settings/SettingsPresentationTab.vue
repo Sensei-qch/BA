@@ -8,7 +8,7 @@ import SettingRadio from '@/components/SettingRadio.vue'
 
 const { configs } = useConfig()
 const { prefersReducedMotion } = useReducedMotion()
-const { introMode } = useSettings()
+const { introMode, pageZoom } = useSettings()
 const { requestStart } = useGuide()
 
 const t = computed(() => configs.value?.translate ?? {})
@@ -22,6 +22,21 @@ const introSwitch = computed({
   get: () => introMode.value,
   set: (value: string) => {
     introMode.value = value === 'always' ? 'always' : 'once'
+  }
+})
+
+const zoomOptions = [
+  { value: '1', label: '100%' },
+  { value: '0.9', label: '90%' },
+  { value: '0.8', label: '80%' },
+  { value: '0.75', label: '75%' },
+  { value: '0.7', label: '70%' }
+]
+
+const zoomSwitch = computed({
+  get: () => String(pageZoom.value),
+  set: (value: string) => {
+    pageZoom.value = Number(value) as typeof pageZoom.value
   }
 })
 </script>
@@ -39,6 +54,16 @@ const introSwitch = computed({
       :options="introOptions"
       :label="t.settingsIntro"
       :disabled="prefersReducedMotion"
+    />
+  </section>
+
+  <section class="row">
+    <h3 class="row-title">{{ t.settingsPageZoom || '页面缩放' }}</h3>
+    <p class="row-desc">{{ t.settingsPageZoomDesc || '调整整个页面的显示比例。' }}</p>
+    <SettingRadio
+      v-model="zoomSwitch"
+      :options="zoomOptions"
+      :label="t.settingsPageZoom || '页面缩放'"
     />
   </section>
 

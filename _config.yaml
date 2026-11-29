@@ -317,6 +317,909 @@ memorialLobbies:
       offsetY: 40
 
 
+  # 爱理
+  - name: '爱理'
+    path: '/l2d/airi/'
+    skel: 'Airi_home.skel'
+    atlas: 'Airi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 茜
+  - name: '茜'
+    path: '/l2d/akane/'
+    skel: 'Akane_home.skel'
+    atlas: 'Akane_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 明里
+  - name: '明里'
+    path: '/l2d/akari/'
+    skel: 'akari_home.skel'
+    atlas: 'akari_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 亚子
+  - name: '亚子'
+    path: '/l2d/ako/'
+    skel: 'Ako_home.skel'
+    atlas: 'Ako_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 亚子(少女)
+  - name: '亚子(少女)'
+    path: '/l2d/ako_teen/'
+    skel: 'ako_home_Teen.skel'
+    atlas: 'ako_home_Teen.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 爱丽丝
+  - name: '爱丽丝'
+    path: '/l2d/aris/'
+    skel: 'Aris_home.skel'
+    atlas: 'Aris_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 阿鲁
+  - name: '阿鲁'
+    path: '/l2d/aru/'
+    skel: 'Aru_home.skel'
+    atlas: 'Aru_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 阿鲁(新年)
+  - name: '阿鲁(新年)'
+    path: '/l2d/aru_新年/'
+    skel: 'Aru_newyear_home.skel'
+    atlas: 'Aru_newyear_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 明日奈
+  - name: '明日奈'
+    path: '/l2d/asuna/'
+    skel: 'Asuna_home.skel'
+    atlas: 'Asuna_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 敦子
+  - name: '敦子'
+    path: '/l2d/atsuko/'
+    skel: 'Atsuko_home.skel'
+    atlas: 'Atsuko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 绫音
+  - name: '绫音'
+    path: '/l2d/ayane/'
+    skel: 'Ayane_home.skel'
+    atlas: 'Ayane_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 梓
+  - name: '梓'
+    path: '/l2d/azusa/'
+    skel: 'Azusa_home.skel'
+    atlas: 'Azusa_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 梓(泳装)
+  - name: '梓(泳装)'
+    path: '/l2d/azusa_泳装/'
+    skel: 'Azusa_swimsuit_home.skel'
+    atlas: 'Azusa_swimsuit_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 切里诺
+  - name: '切里诺'
+    path: '/l2d/cherino/'
+    skel: 'Cherino_home.skel'
+    atlas: 'Cherino_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 千夏
+  - name: '千夏'
+    path: '/l2d/chinatsu/'
+    skel: 'Chinatsu_home.skel'
+    atlas: 'Chinatsu_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 千世
+  - name: '千世'
+    path: '/l2d/chise/'
+    skel: 'Chise_home.skel'
+    atlas: 'Chise_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 永美
+  - name: '永美'
+    path: '/l2d/eimi/'
+    skel: 'Eimi_home.skel'
+    atlas: 'Eimi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 吹雪
+  - name: '吹雪'
+    path: '/l2d/fuuka/'
+    skel: 'Fuuka_home.skel'
+    atlas: 'Fuuka_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 花绘
+  - name: '花绘'
+    path: '/l2d/hanae/'
+    skel: 'Hanae_home.skel'
+    atlas: 'Hanae_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 花子
+  - name: '花子'
+    path: '/l2d/hanako/'
+    skel: 'Hanako_home.skel'
+    atlas: 'Hanako_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 晴
+  - name: '晴'
+    path: '/l2d/hare/'
+    skel: 'Hare_home.skel'
+    atlas: 'Hare_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 遥
+  - name: '遥'
+    path: '/l2d/haruka/'
+    skel: 'Haruka_home.skel'
+    atlas: 'Haruka_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 春香
+  - name: '春香'
+    path: '/l2d/haruna/'
+    skel: 'Haruna_home.skel'
+    atlas: 'Haruna_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 响
+  - name: '响'
+    path: '/l2d/hibiki/'
+    skel: 'Hibiki_home.skel'
+    atlas: 'Hibiki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # Hihumi
+  - name: 'Hihumi'
+    path: '/l2d/hihumi/'
+    skel: 'Hihumi_home.skel'
+    atlas: 'Hihumi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 日奈
+  - name: '日奈'
+    path: '/l2d/hina/'
+    skel: 'Hina_home.skel'
+    atlas: 'Hina_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 日向
+  - name: '日向'
+    path: '/l2d/hinata/'
+    skel: 'Hinata_home.skel'
+    atlas: 'Hinata_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 日和
+  - name: '日和'
+    path: '/l2d/hiyori/'
+    skel: 'Hiyori_home.skel'
+    atlas: 'Hiyori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 伊吹
+  - name: '伊吹'
+    path: '/l2d/ibuki/'
+    skel: 'Ibuki_home.skel'
+    atlas: 'Ibuki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 伊织
+  - name: '伊织'
+    path: '/l2d/iori/'
+    skel: 'Iori_home.skel'
+    atlas: 'Iori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 泉
+  - name: '泉'
+    path: '/l2d/izumi/'
+    skel: 'Izumi_home.skel'
+    atlas: 'Izumi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 泉(泳装)
+  - name: '泉(泳装)'
+    path: '/l2d/izumi_泳装/'
+    skel: 'Izumi_swimsuit_home_Teen.skel'
+    atlas: 'Izumi_swimsuit_home_Teen.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 泉奈
+  - name: '泉奈'
+    path: '/l2d/izuna/'
+    skel: 'Izuna_home.skel'
+    atlas: 'Izuna_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 枫
+  - name: '枫'
+    path: '/l2d/kaede/'
+    skel: 'Kaede_home.skel'
+    atlas: 'Kaede_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 花凛
+  - name: '花凛'
+    path: '/l2d/karin/'
+    skel: 'Karin_home.skel'
+    atlas: 'Karin_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 佳代子
+  - name: '佳代子'
+    path: '/l2d/kayoko/'
+    skel: 'Kayoko_home.skel'
+    atlas: 'Kayoko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 和纱
+  - name: '和纱'
+    path: '/l2d/kazusa/'
+    skel: 'kazusa_home.skel'
+    atlas: 'kazusa_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 绮良良
+  - name: '绮良良'
+    path: '/l2d/kirara/'
+    skel: 'Kirara_home.skel'
+    atlas: 'Kirara_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 桐乃
+  - name: '桐乃'
+    path: '/l2d/kirino/'
+    skel: 'kirino_home.skel'
+    atlas: 'kirino_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 小春
+  - name: '小春'
+    path: '/l2d/koharu/'
+    skel: 'Koharu_home.skel'
+    atlas: 'Koharu_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 小玉
+  - name: '小玉'
+    path: '/l2d/kotama/'
+    skel: 'Kotama_home.skel'
+    atlas: 'Kotama_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 小鸟
+  - name: '小鸟'
+    path: '/l2d/kotori/'
+    skel: 'Kotori_home.skel'
+    atlas: 'Kotori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 真纪
+  - name: '真纪'
+    path: '/l2d/maki/'
+    skel: 'Maki_home.skel'
+    atlas: 'Maki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 玛丽
+  - name: '玛丽'
+    path: '/l2d/mari/'
+    skel: 'mari_home.skel'
+    atlas: 'mari_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 玛丽娜
+  - name: '玛丽娜'
+    path: '/l2d/marina/'
+    skel: 'Marina_home.skel'
+    atlas: 'Marina_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 真白
+  - name: '真白'
+    path: '/l2d/mashiro/'
+    skel: 'Mashiro_home.skel'
+    atlas: 'Mashiro_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 真白(泳装)
+  - name: '真白(泳装)'
+    path: '/l2d/mashiro_泳装/'
+    skel: 'Mashiro_swimsuit_home.skel'
+    atlas: 'Mashiro_swimsuit_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 美森
+  - name: '美森'
+    path: '/l2d/mimori/'
+    skel: 'Mimori_home.skel'
+    atlas: 'Mimori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 美咲
+  - name: '美咲'
+    path: '/l2d/misaki/'
+    skel: 'Misaki_home.skel'
+    atlas: 'Misaki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 宫子
+  - name: '宫子'
+    path: '/l2d/miyako/'
+    skel: 'Miyako_home.skel'
+    atlas: 'Miyako_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 萌
+  - name: '萌'
+    path: '/l2d/moe/'
+    skel: 'Moe_home.skel'
+    atlas: 'Moe_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 红叶
+  - name: '红叶'
+    path: '/l2d/momiji/'
+    skel: 'momiji_home.skel'
+    atlas: 'momiji_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 睦月
+  - name: '睦月'
+    path: '/l2d/mutsuki/'
+    skel: 'Mutsuki_home.skel'
+    atlas: 'Mutsuki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 睦月(新年)
+  - name: '睦月(新年)'
+    path: '/l2d/mutsuki_新年/'
+    skel: 'mutsuki_newyear_home.skel'
+    atlas: 'mutsuki_newyear_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 凪咲
+  - name: '凪咲'
+    path: '/l2d/nagisa/'
+    skel: 'Nagisa_home.skel'
+    atlas: 'Nagisa_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 涅露
+  - name: '涅露'
+    path: '/l2d/neru/'
+    skel: 'Neru_home.skel'
+    atlas: 'Neru_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 和
+  - name: '和'
+    path: '/l2d/nodoka/'
+    skel: 'Nodoka_home.skel'
+    atlas: 'Nodoka_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 野乃美
+  - name: '野乃美'
+    path: '/l2d/nonomi/'
+    skel: 'Nonomi_home.skel'
+    atlas: 'Nonomi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 皮娜
+  - name: '皮娜'
+    path: '/l2d/pina/'
+    skel: 'Pina_home.skel'
+    atlas: 'Pina_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 樱子
+  - name: '樱子'
+    path: '/l2d/sakurako/'
+    skel: 'Sakurako_home.skel'
+    atlas: 'Sakurako_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 纱织
+  - name: '纱织'
+    path: '/l2d/saori/'
+    skel: 'Saori_home.skel'
+    atlas: 'Saori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 纱夜
+  - name: '纱夜'
+    path: '/l2d/saya/'
+    skel: 'Saya_home.skel'
+    atlas: 'Saya_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 纱夜(便服)
+  - name: '纱夜(便服)'
+    path: '/l2d/saya_便服/'
+    skel: 'Saya_casual_home.skel'
+    atlas: 'Saya_casual_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 芹香
+  - name: '芹香'
+    path: '/l2d/serika/'
+    skel: 'Serika_home.skel'
+    atlas: 'Serika_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 芹香(新年)
+  - name: '芹香(新年)'
+    path: '/l2d/serika_新年/'
+    skel: 'Serika_Newyear_home.skel'
+    atlas: 'Serika_Newyear_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 芹梨
+  - name: '芹梨'
+    path: '/l2d/serina/'
+    skel: 'serina_home.skel'
+    atlas: 'serina_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 时雨
+  - name: '时雨'
+    path: '/l2d/shigure/'
+    skel: 'Shigure_home.skel'
+    atlas: 'Shigure_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 志美子
+  - name: '志美子'
+    path: '/l2d/shimiko/'
+    skel: 'Shimiko_home.skel'
+    atlas: 'Shimiko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 白子
+  - name: '白子'
+    path: '/l2d/shiroko/'
+    skel: 'Shiroko_home.skel'
+    atlas: 'Shiroko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 白子(骑行服)
+  - name: '白子(骑行服)'
+    path: '/l2d/shiroko_骑行服/'
+    skel: 'Shiroko_ridingsuit_home.skel'
+    atlas: 'Shiroko_ridingsuit_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 静子
+  - name: '静子'
+    path: '/l2d/shizuko/'
+    skel: 'Shizuko_home.skel'
+    atlas: 'Shizuko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 旬
+  - name: '旬'
+    path: '/l2d/shun/'
+    skel: 'Shun_home.skel'
+    atlas: 'Shun_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 堇
+  - name: '堇'
+    path: '/l2d/sumire/'
+    skel: 'Sumire_home.skel'
+    atlas: 'Sumire_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 铃美
+  - name: '铃美'
+    path: '/l2d/suzumi/'
+    skel: 'Suzumi_home.skel'
+    atlas: 'Suzumi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 巴
+  - name: '巴'
+    path: '/l2d/tomoe/'
+    skel: 'Tomoe_home.skel'
+    atlas: 'Tomoe_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 椿
+  - name: '椿'
+    path: '/l2d/tsubaki/'
+    skel: 'Tsubaki_home.skel'
+    atlas: 'Tsubaki_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 剑崎
+  - name: '剑崎'
+    path: '/l2d/tsurugi/'
+    skel: 'Tsurugi_home.skel'
+    atlas: 'Tsurugi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 宇多春
+  - name: '宇多春'
+    path: '/l2d/utaha/'
+    skel: 'Utaha_home.skel'
+    atlas: 'Utaha_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 若藻
+  - name: '若藻'
+    path: '/l2d/wakamo/'
+    skel: 'Wakamo_home.skel'
+    atlas: 'Wakamo_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 芳美
+  - name: '芳美'
+    path: '/l2d/yoshimi/'
+    skel: 'Yoshimi_home.skel'
+    atlas: 'Yoshimi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 优香
+  - name: '优香'
+    path: '/l2d/yuuka/'
+    skel: 'Yuuka_home.skel'
+    atlas: 'Yuuka_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+  # 娘口
+  - name: '娘口'
+    path: '/l2d/zunko/'
+    skel: 'Zunko_home.skel'
+    atlas: 'Zunko_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
 bio:
   student:
     - name: CH0334_spr

@@ -59,6 +59,88 @@ memorialLobbies:
   - name: 绿
   - name: 星野(泳装)
   - name: 星野(对策委员会)
+  - name: 爱理
+  - name: 茜
+  - name: 明里
+  - name: 亚子
+  - name: 亚子(少女)
+  - name: 爱丽丝
+  - name: 阿鲁
+  - name: 阿鲁(新年)
+  - name: 明日奈
+  - name: 敦子
+  - name: 绫音
+  - name: 梓
+  - name: 梓(泳装)
+  - name: 切里诺
+  - name: 千夏
+  - name: 千世
+  - name: 永美
+  - name: 吹雪
+  - name: 花绘
+  - name: 花子
+  - name: 晴
+  - name: 遥
+  - name: 春香
+  - name: 响
+  - name: Hihumi
+  - name: 日奈
+  - name: 日向
+  - name: 日和
+  - name: 伊吹
+  - name: 伊织
+  - name: 泉
+  - name: 泉(泳装)
+  - name: 泉奈
+  - name: 枫
+  - name: 花凛
+  - name: 佳代子
+  - name: 和纱
+  - name: 绮良良
+  - name: 桐乃
+  - name: 小春
+  - name: 小玉
+  - name: 小鸟
+  - name: 真纪
+  - name: 玛丽
+  - name: 玛丽娜
+  - name: 真白
+  - name: 真白(泳装)
+  - name: 美森
+  - name: 美咲
+  - name: 宫子
+  - name: 萌
+  - name: 红叶
+  - name: 睦月
+  - name: 睦月(新年)
+  - name: 凪咲
+  - name: 涅露
+  - name: 和
+  - name: 野乃美
+  - name: 皮娜
+  - name: 樱子
+  - name: 纱织
+  - name: 纱夜
+  - name: 纱夜(便服)
+  - name: 芹香
+  - name: 芹香(新年)
+  - name: 芹梨
+  - name: 时雨
+  - name: 志美子
+  - name: 白子
+  - name: 白子(骑行服)
+  - name: 静子
+  - name: 旬
+  - name: 堇
+  - name: 铃美
+  - name: 巴
+  - name: 椿
+  - name: 剑崎
+  - name: 宇多春
+  - name: 若藻
+  - name: 芳美
+  - name: 优香
+  - name: 娘口
 
 # 爱丽丝(临战)角色的语音对话翻译
 memorialLobbies[0]:
@@ -193,6 +275,8 @@ translate:
   settingsLobbyArrowKeys: 方向键切换角色
   settingsLobbyArrowKeysDesc: 大厅界面展开时，按键盘 ← / → 切换回忆大厅角色（与底部箭头相同；全屏观赏或输入框聚焦时不响应）。
   settingsReducedMotion: 系统已开启「减少动效」，演出相关选项暂不生效。
+  settingsPageZoom: 页面缩放
+  settingsPageZoomDesc: 调整整个页面的显示比例，让内容更大或更紧凑。
   guidePrev: 上一步
   guideNext: 下一步
   guideSkip: 跳过

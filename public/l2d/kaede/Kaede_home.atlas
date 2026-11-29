@@ -1,0 +1,473 @@
+Kaede_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Deco_01
+	bounds: 940, 826, 67, 67
+	offsets: 1, 1, 69, 69
+Deco_02
+	bounds: 1195, 686, 83, 114
+	offsets: 1, 1, 85, 115
+Deco_03
+	bounds: 1217, 463, 68, 116
+	offsets: 1, 1, 70, 118
+F_kara
+	bounds: 1676, 62, 148, 151
+	offsets: 0, 4, 152, 155
+	rotate: 90
+L2_Hand
+	bounds: 1172, 370, 253, 108
+	offsets: 37, 15, 291, 124
+L2_Index
+	bounds: 1143, 938, 136, 46
+	offsets: 1, 3, 139, 49
+L2_Middle
+	bounds: 1408, 1318, 149, 58
+	offsets: 0, 2, 149, 60
+L2_Pinky
+	bounds: 78, 1018, 68, 64
+	offsets: 6, 0, 74, 65
+L2_Ring
+	bounds: 1231, 1550, 55, 80
+	offsets: 12, 0, 67, 81
+L2_Thumb
+	bounds: 1639, 635, 101, 49
+	offsets: 26, 5, 128, 59
+L_B_Eyebrows_default
+	bounds: 1646, 1559, 43, 29
+L_B_Eyebrows_normal
+	bounds: 1479, 1926, 39, 23
+	offsets: 1, 1, 41, 25
+L_Eye_White
+	bounds: 1263, 265, 131, 116
+	offsets: 0, 1, 132, 118
+L_Eyebrows_KAIJI
+	bounds: 1634, 997, 97, 93
+	offsets: 0, 0, 98, 93
+L_Eyebrows_default
+	bounds: 1099, 60, 108, 93
+	offsets: 0, 0, 109, 93
+L_Eyebrows_eyeclose
+	bounds: 950, 442, 97, 71
+L_Eyebrows_full smile
+	bounds: 1536, 398, 100, 71
+L_Eyebrows_normal
+	bounds: 1812, 77, 103, 93
+	offsets: 0, 0, 105, 94
+L_Face_Eyelid_full
+	bounds: 1533, 439, 133, 127
+L_Face_Eyelid_half
+	bounds: 629, 118, 133, 127
+L_Face_Eyelid_half_half
+	bounds: 1458, 97, 132, 121
+	offsets: 0, 3, 132, 127
+L_Forearm_01
+	bounds: 1163, 1038, 533, 284
+	offsets: 1, 3, 535, 292
+L_Forearm_02
+	bounds: 2, 130, 282, 115
+	offsets: 19, 29, 301, 146
+L_Forearm_03
+	bounds: 1781, 172, 265, 109
+	offsets: 1, 0, 327, 111
+L_Forearm_04
+	bounds: 562, 796, 384, 286
+	offsets: 0, 0, 460, 289
+L_Hand
+	bounds: 1253, 961, 136, 123
+	offsets: 0, 1, 136, 124
+L_Index_01
+	bounds: 1277, 1873, 22, 48
+	offsets: 1, 1, 24, 50
+L_Index_02
+	bounds: 1463, 1942, 60, 34
+	offsets: 1, 0, 62, 36
+L_Middle
+	bounds: 1952, 1406, 46, 45
+	offsets: 1, 7, 48, 52
+L_Pinky
+	bounds: 1661, 1181, 40, 33
+	offsets: 1, 1, 43, 40
+L_Ring
+	bounds: 1841, 1348, 45, 39
+	offsets: 1, 2, 47, 42
+L_T_Eyebrows_default
+	bounds: 1774, 1135, 42, 50
+	offsets: 1, 1, 44, 51
+L_T_Eyebrows_normal
+	bounds: 1555, 1877, 63, 30
+	offsets: 1, 1, 65, 32
+L_T_Eyebrows_smile
+	bounds: 1759, 1355, 66, 22
+	offsets: 1, 1, 68, 25
+L_T_Eyebrows_upset
+	bounds: 1804, 1126, 29, 59
+	offsets: 1, 1, 32, 60
+L_Thumb
+	bounds: 950, 1058, 46, 25
+	offsets: 1, 1, 48, 28
+L_UpperArm
+	bounds: 1674, 897, 372, 332
+	offsets: 2, 7, 388, 341
+L_ear_01
+	bounds: 1644, 1422, 68, 135
+	offsets: 11, 20, 80, 155
+L_ear_02
+	bounds: 1549, 158, 144, 196
+	offsets: 8, 17, 152, 213
+	rotate: 90
+L_eye_01
+	bounds: 1347, 1969, 8, 7
+	offsets: 1, 1, 9, 9
+L_eye_02
+	bounds: 1335, 1963, 14, 13
+	offsets: 1, 1, 15, 14
+L_eye_03
+	bounds: 1233, 1957, 18, 20
+	offsets: 0, 1, 19, 21
+L_eye_04
+	bounds: 1984, 1221, 63, 74
+	offsets: 0, 2, 64, 76
+L_flush_01
+	bounds: 1275, 1921, 39, 55
+L_flush_02
+	bounds: 1867, 1957, 15, 19
+L_kara
+	bounds: 1404, 230, 124, 257
+	offsets: 2, 0, 127, 257
+L_surprised_eyes
+	bounds: 1865, 1361, 91, 89
+	offsets: 0, 1, 91, 90
+R_Arm_Rinborn_01
+	bounds: 1100, 577, 72, 86
+	offsets: 1, 1, 74, 87
+R_Arm_Rinborn_02
+	bounds: 416, 795, 93, 72
+	offsets: 1, 1, 95, 73
+R_Arm_Rinborn_03
+	bounds: 1129, 320, 121, 108
+R_Arm_Rinborn_04
+	bounds: 1233, 23, 99, 138
+	offsets: 1, 1, 100, 140
+R_B_Eyebrows_default
+	bounds: 1840, 1945, 43, 31
+	offsets: 1, 1, 45, 32
+R_B_Eyebrows_normal
+	bounds: 1962, 1796, 37, 29
+	offsets: 1, 1, 39, 31
+R_Eye_White
+	bounds: 1686, 1081, 124, 108
+	offsets: 2, 1, 127, 111
+R_Eyebrows_KAIJI
+	bounds: 289, 995, 107, 86
+	offsets: 4, 1, 112, 87
+R_Eyebrows_KAIJI_02
+	bounds: 1372, 641, 117, 73
+	offsets: 0, 1, 117, 74
+R_Eyebrows_default
+	bounds: 882, 513, 129, 85
+R_Eyebrows_eyeclose
+	bounds: 341, 927, 97, 70
+	offsets: 0, 0, 98, 70
+R_Eyebrows_full smile
+	bounds: 1679, 213, 102, 73
+	offsets: 0, 1, 108, 74
+R_Eyebrows_normal
+	bounds: 1403, 67, 126, 89
+	offsets: 1, 5, 127, 94
+R_Face_Eyelid_full
+	bounds: 966, 117, 132, 127
+R_Face_Eyelid_half
+	bounds: 1099, 117, 132, 127
+R_Forearm_01
+	bounds: 1075, 582, 213, 353
+	offsets: 24, 0, 237, 353
+R_Forearm_02
+	bounds: 353, 758, 243, 324
+	offsets: 0, 0, 243, 327
+R_Forearm_03
+	bounds: 418, 131, 115, 211
+	offsets: 40, 78, 156, 290
+	rotate: 90
+R_Forearm_04
+	bounds: 1258, 752, 222, 353
+	offsets: 13, 0, 235, 354
+R_Hand
+	bounds: 1228, 1202, 80, 151
+	offsets: 0, 5, 82, 157
+R_Index_01
+	bounds: 1205, 981, 39, 60
+	offsets: 1, 0, 41, 61
+R_Index_02
+	bounds: 1832, 1162, 50, 30
+	offsets: 1, 1, 52, 32
+R_Middle_01
+	bounds: 1297, 1304, 65, 39
+	offsets: 1, 1, 67, 41
+R_Middle_02
+	bounds: 1643, 1451, 31, 48
+	offsets: 1, 1, 33, 50
+R_Pinky_01
+	bounds: 2000, 1932, 41, 45
+	offsets: 1, 1, 43, 47
+R_Pinky_02
+	bounds: 1301, 1268, 31, 48
+	offsets: 1, 1, 33, 50
+R_Ring_01
+	bounds: 1980, 1181, 58, 47
+	offsets: 1, 8, 60, 58
+R_Ring_02
+	bounds: 1690, 1750, 32, 48
+	offsets: 0, 1, 33, 50
+R_T_Eyebrows_default
+	bounds: 1710, 1354, 59, 27
+	offsets: 1, 1, 61, 29
+R_T_Eyebrows_normal
+	bounds: 1281, 1568, 56, 41
+	offsets: 1, 1, 59, 44
+R_T_Eyebrows_smile
+	bounds: 1702, 1499, 49, 50
+	offsets: 1, 1, 51, 53
+R_T_Eyebrows_upset
+	bounds: 690, 1064, 63, 18
+	offsets: 1, 2, 65, 20
+R_UpperArm
+	bounds: 1422, 697, 212, 413
+	offsets: 0, 22, 212, 435
+R_ear_01
+	bounds: 1604, 661, 161, 62
+	offsets: 0, 6, 161, 68
+R_ear_02
+	bounds: 1884, 1812, 164, 156
+	offsets: 0, 1, 176, 159
+	rotate: 90
+R_eye_01
+	bounds: 1262, 1969, 9, 8
+	offsets: 1, 1, 11, 10
+R_eye_02
+	bounds: 1446, 1963, 15, 13
+	offsets: 0, 0, 15, 14
+R_eye_03
+	bounds: 1316, 1958, 18, 19
+	offsets: 1, 1, 20, 21
+R_eye_04
+	bounds: 1520, 1904, 73, 72
+	offsets: 0, 0, 75, 72
+R_flush_01
+	bounds: 2004, 1762, 42, 53
+R_flush_02
+	bounds: 1984, 1957, 12, 19
+	offsets: 1, 0, 14, 19
+R_kara
+	bounds: 1773, 254, 272, 158
+	offsets: 0, 1, 273, 160
+	rotate: 180
+R_surprised_eyes
+	bounds: 602, 993, 87, 90
+	offsets: 2, 0, 90, 90
+backgrund_01
+	bounds: 2, 246, 1358, 838
+	offsets: 54, 37, 1424, 880
+	rotate: 180
+backgrund_card_01
+	bounds: 745, 124, 249, 122
+	offsets: 1, 1, 252, 124
+backgrund_card_02
+	bounds: 693, 715, 288, 189
+backgrund_shadow_01
+	bounds: 143, 864, 310, 218
+	offsets: 4, 2, 315, 222
+backgrund_shadow_02
+	bounds: 1586, 609, 459, 315
+breast
+	bounds: 1231, 1515, 460, 460
+	offsets: 15, 1, 475, 461
+card_01
+	bounds: 1409, 1368, 108, 160
+	offsets: 0, 0, 108, 161
+card_02
+	bounds: 1050, 428, 108, 160
+	offsets: 0, 0, 108, 161
+card_03
+	bounds: 1696, 1362, 143, 166
+	offsets: 0, 1, 144, 167
+	rotate: 90
+card_04
+	bounds: 1286, 94, 181, 177
+	offsets: 0, 0, 181, 178
+	rotate: 180
+card_05
+	bounds: 227, 96, 189, 149
+dice_01
+	bounds: 1995, 1453, 51, 49
+	offsets: 2, 1, 54, 52
+dice_02
+	bounds: 1839, 1844, 51, 44
+	offsets: 1, 2, 54, 48
+face
+	bounds: 1638, 1451, 407, 381
+hair_01
+	bounds: 663, 60, 45, 219
+	offsets: 1, 0, 46, 219
+	rotate: 90
+hair_02
+	bounds: 1669, 464, 87, 82
+	offsets: 1, 1, 88, 83
+hair_03
+	bounds: 1184, 616, 87, 130
+	offsets: 0, 1, 87, 131
+hair_04
+	bounds: 1770, 396, 92, 122
+hair_05
+	bounds: 492, 52, 110, 170
+	rotate: 90
+hair_06
+	bounds: 1638, 820, 214, 226
+	offsets: 0, 0, 214, 233
+	rotate: 90
+hair_07
+	bounds: 170, 47, 113, 294
+	offsets: 2, 0, 118, 294
+	rotate: 90
+hair_08
+	bounds: 1125, 633, 143, 177
+	offsets: 17, 0, 160, 226
+hair_09
+	bounds: 1161, 461, 266, 319
+hair_10
+	bounds: 1466, 337, 217, 444
+	offsets: 1, 17, 218, 462
+hair_11
+	bounds: 1225, 4, 241, 181
+	offsets: 4, 0, 245, 185
+	rotate: 270
+hair_12
+	bounds: 1674, 284, 350, 171
+	offsets: 0, 1, 350, 179
+hair_13
+	bounds: 796, 883, 420, 199
+	offsets: 2, 0, 423, 199
+hair_14
+	bounds: 1567, 541, 421, 145
+hair_15
+	bounds: 969, 518, 118, 405
+	offsets: 0, 0, 119, 405
+hair_16
+	bounds: 1994, 726, 52, 138
+	offsets: 0, 0, 57, 140
+hair_17
+	bounds: 1593, 939, 43, 108
+	offsets: 0, 2, 45, 112
+hair_18
+	bounds: 764, 81, 101, 227
+	rotate: 90
+hair_19
+	bounds: 735, 688, 69, 198
+	offsets: 0, 1, 69, 200
+	rotate: 90
+hair_20
+	bounds: 569, 588, 214, 394
+	offsets: 5, 0, 222, 413
+	rotate: 90
+hair_21
+	bounds: 1375, 772, 67, 134
+	offsets: 0, 0, 68, 134
+hair_22
+	bounds: 1527, 39, 181, 103
+hair_23
+	bounds: 1234, 1117, 66, 107
+	offsets: 0, 0, 66, 110
+hair_24
+	bounds: 1574, 298, 279, 262
+	offsets: 38, 0, 317, 313
+hair_25
+	bounds: 1287, 475, 180, 185
+hair_26
+	bounds: 1527, 1185, 513, 455
+hair_27
+	bounds: 1915, 55, 130, 131
+	offsets: 0, 11, 132, 142
+	rotate: 270
+hairshadow_01
+	bounds: 1780, 1817, 72, 33
+	offsets: 1, 2, 74, 36
+hairshadow_02
+	bounds: 1233, 1787, 44, 189
+	offsets: 1, 1, 46, 191
+hairshadow_03
+	bounds: 1571, 1900, 59, 38
+	offsets: 1, 2, 61, 41
+hairshadow_04
+	bounds: 1741, 642, 125, 56
+	offsets: 1, 2, 128, 59
+hairshadow_05
+	bounds: 859, 666, 109, 29
+	offsets: 1, 1, 111, 31
+hairshadow_06
+	bounds: 1250, 1757, 50, 104
+	offsets: 1, 2, 53, 107
+mouth_Evil_smile_01
+	bounds: 1545, 783, 75, 56
+	offsets: 1, 2, 77, 60
+mouth_Evil_smile_02
+	bounds: 1695, 1055, 65, 47
+	offsets: 1, 1, 68, 50
+mouth_full_smile_01
+	bounds: 1976, 1020, 70, 66
+	offsets: 1, 0, 72, 67
+mouth_full_smile_02
+	bounds: 1987, 1434, 53, 37
+	offsets: 1, 1, 56, 39
+mouth_nomal_01
+	bounds: 1593, 1939, 40, 37
+	offsets: 1, 1, 42, 40
+mouth_nomal_02
+	bounds: 1234, 1751, 32, 24
+	offsets: 2, 1, 36, 27
+mouth_smile
+	bounds: 232, 1028, 64, 54
+	offsets: 2, 2, 67, 57
+neck_01
+	bounds: 89, 52, 114, 90
+	offsets: 14, 1, 129, 112
+neck_02
+	bounds: 1838, 453, 208, 187
+	offsets: 5, 4, 219, 191
+sensei_card_01
+	bounds: 1595, 1782, 294, 194
+	offsets: 0, 17, 294, 211
+sensei_card_02
+	bounds: 1796, 790, 250, 237
+	offsets: 0, 17, 250, 254
+sensei_card_03
+	bounds: 1229, 1323, 182, 252
+	offsets: 0, 5, 182, 257
+sweat
+	bounds: 1632, 1957, 17, 20
+	offsets: 1, 0, 19, 20
+toplight
+	bounds: 2, 1083, 1231, 894
+	offsets: 21, 21, 1260, 935
+
+Kaede_home2.png
+	size: 2048, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/backgrund_02
+	bounds: 2, 3, 1313, 959
+	offsets: 23, 21, 1350, 1003
+BG/halo
+	bounds: 761, 553, 482, 408
+	offsets: 0, 0, 482, 468
+BG/halo1
+	bounds: 439, 853, 118, 109
+	offsets: 2, 2, 120, 111
+BG/halo2
+	bounds: 643, 757, 103, 45
+	offsets: 1, 0, 106, 46
+BG/halo3
+	bounds: 577, 863, 114, 99
+BG/halo5
+	bounds: 539, 784, 126, 96

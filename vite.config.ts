@@ -171,6 +171,9 @@ export default defineConfig(async ({ mode }): Promise<UserConfig> => {
       workbox: {
         clientsClaim: true,
         skipWaiting: true,
+        // 只预缓存壳资源（HTML/JS/CSS/图标），Live2D 模型体量大且按需加载，
+        // 交给下方 runtimeCaching 在前台切换角色时缓存，避免首装预缓存数百 MB
+        globPatterns: ['**/*.{html,js,css,webmanifest,svg}'],
         // SPA 导航回退（navigateFallback 默认为 index.html）不拦截静态资源直链：
         // URL 带文件扩展名时不返回 index.html，直接走网络，避免图片/媒体/CSS 直链被回退成首页
         navigateFallbackDenylist: [/\.[a-zA-Z0-9]{1,10}(\?.*)?$/],

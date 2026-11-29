@@ -1,0 +1,349 @@
+Hina_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Back_Hair_01
+	bounds: 1104, 1064, 738, 494
+	offsets: 0, 0, 738, 495
+	rotate: 180
+Back_Hair_02
+	bounds: 863, 1495, 1087, 552
+	rotate: 180
+Back_Hair_03
+	bounds: 1293, 927, 746, 359
+	offsets: 0, 0, 747, 359
+	rotate: 180
+Back_Head_F_01
+	bounds: 2, 319, 466, 277
+	rotate: 270
+Back_Head_L_02
+	bounds: 906, 1486, 184, 170
+	offsets: 0, 1, 185, 171
+	rotate: 90
+Back_Head_Ponytail_01
+	bounds: 1066, 792, 325, 156
+	offsets: 0, 0, 333, 156
+Eye_White_L
+	bounds: 1971, 1952, 67, 94
+Eye_White_R
+	bounds: 712, 1857, 64, 61
+F_Hair_01
+	bounds: 851, 984, 132, 169
+	offsets: 0, 0, 133, 169
+F_Hair_02
+	bounds: 833, 293, 352, 285
+	offsets: 0, 0, 353, 285
+F_Hair_03
+	bounds: 1528, 268, 499, 277
+	offsets: 1, 0, 500, 277
+F_Hair_04
+	bounds: 103, 633, 63, 111
+	offsets: 1, 2, 72, 124
+F_Hair_05
+	bounds: 2, 1046, 55, 107
+	offsets: 1, 0, 57, 108
+Face 01
+	bounds: 764, 442, 283, 299
+	offsets: 0, 0, 301, 299
+	rotate: 90
+Face_Eyelid 01
+	bounds: 371, 246, 53, 200
+	rotate: 90
+Face_Eyelid 02
+	bounds: 683, 256, 53, 200
+	rotate: 90
+Face_Eyelid 03
+	bounds: 356, 841, 53, 200
+	rotate: 90
+Face_Eyelid 04
+	bounds: 578, 607, 59, 189
+	rotate: 90
+Flush_01
+	bounds: 355, 1001, 23, 150
+Flush_02
+	bounds: 1852, 1391, 48, 215
+	offsets: 5, 0, 61, 215
+Flush_03
+	bounds: 1544, 2007, 39, 174
+	rotate: 90
+Flush_04
+	bounds: 1739, 930, 29, 188
+	rotate: 90
+Hair_Shadow_01
+	bounds: 1555, 389, 196, 73
+Hair_Shadow_02
+	bounds: 1222, 1360, 94, 149
+Hair_Shadow_03
+	bounds: 1202, 943, 86, 145
+	offsets: 0, 3, 87, 148
+Halo_01
+	bounds: 975, 1748, 24, 70
+Halo_01_Light
+	bounds: 1146, 1196, 43, 89
+Halo_02
+	bounds: 1370, 1539, 160, 74
+Halo_02_Light
+	bounds: 1072, 258, 185, 100
+Halo_03
+	bounds: 685, 1918, 290, 128
+Halo_03_Light
+	bounds: 1902, 1303, 305, 144
+	rotate: 90
+Halo_04
+	bounds: 1746, 769, 300, 147
+Halo_04_Light_00
+	bounds: 535, 302, 300, 89
+Halo_04_Light_01
+	bounds: 298, 460, 465, 133
+Halo_04_Light_02
+	bounds: 1562, 546, 484, 143
+Halo_05_L
+	bounds: 1641, 342, 152, 44
+Halo_05_L_add
+	bounds: 535, 402, 168, 56
+Halo_05_R
+	bounds: 604, 851, 151, 44
+Halo_05_R_add
+	bounds: 1413, 1130, 168, 57
+Head_Acc_Ribbon
+	bounds: 1461, 1188, 254, 140
+	offsets: 6, 0, 260, 140
+Head_Acc_horn
+	bounds: 246, 228, 166, 119
+Hip_01
+	bounds: 2, 741, 486, 411
+	offsets: 3, 0, 489, 411
+Hip_02_skirt_B
+	bounds: 280, 348, 253, 109
+Hip_02_skirt_F
+	bounds: 1807, 1244, 125, 128
+L_Eye_01_s
+	bounds: 757, 1819, 39, 47
+L_Eye_02_s
+	bounds: 1720, 2005, 41, 42
+	offsets: 0, 1, 41, 44
+L_Eye_p_01_s
+	bounds: 1081, 2033, 8, 13
+L_Eye_p_02_s
+	bounds: 1081, 2033, 8, 13
+L_Eyebrows_01
+	bounds: 1937, 1135, 98, 167
+	offsets: 0, 1, 98, 168
+L_Eyebrows_02
+	bounds: 1956, 1747, 89, 176
+	offsets: 0, 75, 89, 251
+L_Eyebrows_03
+	bounds: 266, 988, 87, 163
+	offsets: 5, 0, 92, 163
+L_Forearm_01
+	bounds: 1607, 692, 327, 76
+L_T_Eyebrows_01
+	bounds: 2031, 1905, 14, 59
+L_T_Eyebrows_02
+	bounds: 975, 1841, 17, 59
+L_T_Eyebrows_03
+	bounds: 2025, 1898, 19, 57
+	offsets: 1, 0, 20, 58
+L_T_Eyebrows_04
+	bounds: 2031, 1995, 13, 52
+L_Thigh_01
+	bounds: 206, 591, 483, 266
+	rotate: 180
+L_UpperArm_01
+	bounds: 1072, 1350, 265, 292
+	rotate: 270
+Medal_Light
+	bounds: 798, 1770, 175, 147
+Mouth_01
+	bounds: 977, 1907, 23, 43
+Mouth_01_1
+	bounds: 672, 2010, 11, 37
+	offsets: 1, 0, 14, 37
+Mouth_02
+	bounds: 1811, 1572, 19, 83
+	offsets: 0, 2, 20, 86
+Mouth_02_1
+	bounds: 632, 1960, 46, 86
+Mouth_03
+	bounds: 2022, 1645, 21, 101
+	offsets: 16, 23, 37, 124
+Mouth_03_1
+	bounds: 1934, 1795, 26, 80
+	offsets: 0, 0, 28, 81
+Mouth_04
+	bounds: 1949, 2007, 16, 40
+	offsets: 0, 1, 17, 41
+Mouth_04_1
+	bounds: 977, 2026, 22, 22
+	offsets: 0, 1, 23, 24
+Neck_01
+	bounds: 1776, 1868, 179, 198
+	rotate: 90
+Nose_01
+	bounds: 1150, 2034, 13, 12
+Nose_02
+	bounds: 1095, 2005, 44, 41
+Particle_01_A
+	bounds: 1146, 359, 180, 165
+Particle_s_01
+	bounds: 602, 2026, 27, 20
+Particle_s_02
+	bounds: 999, 2035, 18, 11
+R_Calf_01
+	bounds: 949, 522, 317, 486
+	offsets: 0, 0, 317, 487
+	rotate: 270
+R_Eye_01_s
+	bounds: 1970, 1918, 37, 37
+R_Eye_02_s
+	bounds: 1494, 2011, 39, 36
+R_Eye_p_01_s
+	bounds: 1164, 2037, 8, 10
+R_Eye_p_02_s
+	bounds: 1164, 2037, 8, 10
+R_Eyebrows_01
+	bounds: 1939, 1622, 90, 129
+	offsets: 0, 0, 90, 141
+R_Eyebrows_02
+	bounds: 1963, 276, 82, 145
+R_Eyebrows_03
+	bounds: 1259, 227, 73, 131
+	offsets: 7, 0, 106, 308
+R_Forearm_01
+	bounds: 2, 205, 249, 197
+	offsets: 0, 0, 250, 198
+	rotate: 180
+R_Hair_01
+	bounds: 1328, 256, 236, 237
+	rotate: 270
+R_Hair_02
+	bounds: 2, 383, 216, 149
+	offsets: 0, 0, 216, 150
+R_Hand_01
+	bounds: 977, 1952, 119, 94
+	offsets: 0, 0, 123, 94
+R_Hand_02
+	bounds: 1538, 1579, 70, 64
+	offsets: 0, 2, 70, 66
+R_T_Eyebrows_01
+	bounds: 1141, 2010, 9, 37
+R_T_Eyebrows_02
+	bounds: 1762, 2008, 9, 38
+R_T_Eyebrows_03
+	bounds: 1963, 2009, 11, 38
+	offsets: 1, 0, 12, 38
+R_T_Eyebrows_04
+	bounds: 776, 1872, 7, 45
+	offsets: 0, 4, 8, 49
+R_Thigh_01
+	bounds: 688, 697, 467, 566
+	offsets: 29, 0, 496, 566
+	rotate: 90
+R_UpperArm_01
+	bounds: 1409, 406, 495, 141
+	offsets: 0, 0, 496, 142
+Top light_00
+	bounds: 399, 967, 450, 184
+Top light_01
+	bounds: 489, 896, 300, 70
+Top light_03
+	bounds: 2, 1153, 1100, 893
+Torso_01
+	bounds: 1213, 655, 533, 360
+	offsets: 4, 0, 537, 360
+
+Hina_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+00/Armband_01
+	bounds: 1224, 578, 215, 54
+00/Armband_02
+	bounds: 1646, 632, 220, 125
+	rotate: 180
+00/BG
+	bounds: 926, 1362, 1000, 684
+00/BG_Shadow
+	bounds: 1789, 732, 400, 193
+	rotate: 90
+00/BG_Soft light_00
+	bounds: 347, 927, 225, 104
+00/BG_Soft light_01
+	bounds: 275, 402, 1043, 958
+00/Coats_01
+	bounds: 2, 1250, 922, 796
+00/Coats_Hair_01
+	bounds: 2, 504, 227, 179
+	offsets: 0, 0, 227, 180
+00/Coats_Hair_02
+	bounds: 186, 498, 180, 184
+	offsets: 0, 1, 180, 185
+00/Coats_Hair_03
+	bounds: 1945, 1495, 141, 85
+	rotate: 90
+00/Coats_Hair_04
+	bounds: 1867, 506, 168, 177
+00/Coats_Hair_05
+	bounds: 1965, 1783, 54, 29
+00/Coats_Hair_06
+	bounds: 1928, 1765, 103, 191
+	offsets: 1, 0, 105, 192
+00/Coats_Hair_07
+	bounds: 694, 1179, 120, 69
+00/Coats_Hair_08
+	bounds: 1928, 1622, 107, 148
+00/Coats_Hair_09
+	bounds: 1976, 1445, 69, 37
+00/Coats_Hair_10
+	bounds: 347, 711, 202, 215
+	offsets: 0, 0, 203, 215
+00/Coats_Hair_11
+	bounds: 1699, 564, 77, 185
+	offsets: 0, 0, 78, 187
+	rotate: 90
+00/Coats_Hair_12
+	bounds: 1932, 1467, 63, 102
+	rotate: 270
+00/Coats_Hair_13
+	bounds: 694, 1034, 78, 145
+	offsets: 0, 0, 79, 145
+	rotate: 180
+00/Coats_Hair_14
+	bounds: 1965, 1625, 71, 54
+	offsets: 0, 0, 72, 54
+00/Coats_Hair_15
+	bounds: 777, 1132, 61, 116
+00/Medal_01
+	bounds: 1030, 414, 279, 644
+	offsets: 0, 40, 279, 684
+	rotate: 90
+00/Window_00
+	bounds: 1278, 681, 288, 205
+00/Window_01
+	bounds: 2, 683, 344, 565
+00/Window_Light_01
+	bounds: 1568, 751, 148, 135
+00/Window_Light_01_1
+	bounds: 1882, 684, 153, 112
+00/Window_Light_02
+	bounds: 347, 1033, 345, 216
+00/Window_Light_03
+	bounds: 1789, 1134, 209, 227
+00/Window_Light_04
+	bounds: 1928, 1957, 89, 90
+00/Window_Light_05
+	bounds: 1993, 1814, 53, 53
+00/Window_Light_07
+	bounds: 2003, 1746, 35, 35
+00/Window_Light_09
+	bounds: 1320, 888, 468, 472
+
+Hina_home3.png
+	size: 512, 512
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+multiply/Down_Light_00
+	bounds: 2, 160, 500, 342

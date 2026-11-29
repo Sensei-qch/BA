@@ -1,0 +1,379 @@
+Asuna_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Breast_01
+	bounds: 69, 776, 300, 388
+	offsets: 50, 16, 353, 404
+	rotate: 270
+Breast_02
+	bounds: 502, 1104, 309, 440
+	offsets: 6, 1, 319, 446
+	rotate: 90
+Breast_03
+	bounds: 766, 262, 471, 294
+	offsets: 4, 5, 479, 365
+	rotate: 180
+Breast_04
+	bounds: 685, 108, 531, 262
+	offsets: 4, 4, 535, 272
+	rotate: 180
+Hair_Back_01
+	bounds: 1728, 285, 280, 318
+	offsets: 1, 1, 282, 322
+	rotate: 90
+Hair_Back_02
+	bounds: 1061, 880, 320, 805
+	offsets: 2, 2, 322, 811
+	rotate: 270
+Hair_Back_03
+	bounds: 246, 960, 212, 813
+	offsets: 2, 0, 214, 814
+	rotate: 270
+Hair_Back_04
+	bounds: 592, 577, 138, 779
+	offsets: 1, 2, 142, 784
+	rotate: 90
+Hair_Back_05
+	bounds: 2, 194, 382, 801
+	offsets: 3, 2, 387, 806
+	rotate: 270
+Hair_Back_06
+	bounds: 1271, 522, 169, 774
+	offsets: 0, 2, 172, 778
+	rotate: 90
+L_Eyebrows_01
+	bounds: 1151, 1948, 54, 26
+	offsets: 5, 5, 68, 35
+L_Eyebrows_02
+	bounds: 1726, 993, 113, 52
+	offsets: 5, 5, 119, 61
+L_Eyebrows_03
+	bounds: 1153, 1926, 103, 49
+	offsets: 8, 0, 114, 52
+L_Eyebrows_04
+	bounds: 860, 1131, 104, 56
+	offsets: 3, 0, 109, 61
+L_T_Eyebrows_01
+	bounds: 498, 1347, 92, 51
+	offsets: 4, 3, 99, 58
+L_T_Eyebrows_02
+	bounds: 1432, 1954, 102, 21
+	offsets: 3, 3, 108, 29
+L_arm_01
+	bounds: 484, 276, 211, 218
+	offsets: 3, 6, 219, 232
+L_arm_02
+	bounds: 1475, 600, 475, 340
+	offsets: 3, 1, 481, 344
+L_arm_03
+	bounds: 242, 384, 370, 261
+	offsets: 2, 0, 373, 263
+	rotate: 180
+L_arm_04
+	bounds: 117, 473, 107, 118
+	offsets: 2, 3, 111, 122
+L_arm_05
+	bounds: 435, 670, 309, 347
+	offsets: 4, 5, 328, 356
+	rotate: 270
+L_ear_01
+	bounds: 942, 1143, 72, 82
+	offsets: 5, 10, 81, 103
+L_eye_01
+	bounds: 1046, 1850, 46, 49
+	offsets: 4, 2, 55, 52
+L_eye_02
+	bounds: 1046, 1958, 14, 17
+	offsets: 5, 3, 23, 25
+L_eye_03
+	bounds: 1142, 1959, 14, 16
+	offsets: 5, 6, 25, 28
+L_eyewhite_01
+	bounds: 1046, 1897, 108, 79
+	offsets: 3, 3, 114, 86
+L_facecove_01
+	bounds: 1662, 1655, 114, 84
+	offsets: 4, 4, 119, 92
+Neckcollar_01
+	bounds: 750, 826, 134, 164
+	offsets: 5, 2, 142, 170
+	rotate: 90
+Neckcollar_02
+	bounds: 1845, 1924, 49, 51
+	offsets: 7, 7, 58, 61
+Neckcollar_03
+	bounds: 1580, 30, 112, 143
+	offsets: 2, 1, 118, 148
+Neckcollar_04
+	bounds: 1622, 996, 199, 203
+	offsets: 5, 1, 208, 209
+Neckcollar_05
+	bounds: 1872, 1835, 167, 139
+	offsets: 1, 4, 173, 148
+R_Eyebrows_01
+	bounds: 1986, 1883, 59, 19
+	offsets: 3, 4, 67, 28
+R_Eyebrows_02
+	bounds: 1913, 1841, 134, 49
+	offsets: 2, 3, 138, 55
+R_Eyebrows_03
+	bounds: 1544, 1141, 119, 45
+	offsets: 2, 4, 124, 53
+R_Eyebrows_04
+	bounds: 1687, 1014, 117, 56
+	offsets: 4, 4, 123, 61
+R_T_Eyebrows_01
+	bounds: 252, 1160, 114, 37
+	offsets: 3, 4, 121, 46
+R_T_Eyebrows_02
+	bounds: 1760, 1742, 99, 66
+	offsets: 4, 4, 106, 74
+R_arm_01
+	bounds: 252, 50, 199, 266
+	offsets: 4, 4, 206, 274
+R_arm_02
+	bounds: 49, 589, 478, 187
+	offsets: 2, 3, 482, 193
+R_arm_03
+	bounds: 842, 396, 327, 195
+	offsets: 3, 4, 334, 202
+R_arm_04
+	bounds: 205, 128, 146, 161
+	offsets: 2, 2, 150, 165
+R_arm_05
+	bounds: 891, 686, 322, 378
+	offsets: 0, 4, 323, 382
+	rotate: 270
+R_arm_06
+	bounds: 888, 1211, 202, 208
+	offsets: 2, 0, 205, 208
+	rotate: 90
+R_arm_07
+	bounds: 2, 100, 155, 130
+	offsets: 3, 3, 158, 136
+R_ear_01
+	bounds: 1995, 1412, 52, 101
+	offsets: 8, 5, 68, 109
+R_eye_01
+	bounds: 1680, 1601, 50, 53
+	offsets: 3, 1, 58, 55
+R_eye_02
+	bounds: 1257, 1959, 14, 17
+	offsets: 6, 4, 25, 25
+R_eyewhite_01
+	bounds: 1505, 1885, 121, 90
+	offsets: 0, 3, 125, 98
+R_facecove_01
+	bounds: 1498, 1038, 130, 101
+	offsets: 5, 0, 137, 104
+Ribbon_01
+	bounds: 1096, 1255, 48, 49
+	offsets: 3, 3, 58, 56
+Ribbon_02
+	bounds: 762, 720, 148, 124
+	offsets: 1, 1, 152, 130
+Ribbon_03
+	bounds: 1543, 400, 111, 130
+	offsets: 3, 5, 118, 139
+Ribbon_04
+	bounds: 152, 32, 117, 223
+	offsets: 4, 5, 124, 232
+Ribbon_05
+	bounds: 1048, 1705, 28, 144
+	offsets: 4, 5, 37, 152
+Ribbon_06
+	bounds: 5, 624, 47, 239
+	offsets: 4, 4, 55, 247
+Ribbon_07
+	bounds: 1060, 1287, 87, 127
+	offsets: 4, 3, 97, 134
+Ribbon_08
+	bounds: 810, 1353, 59, 60
+	offsets: 4, 4, 68, 68
+Ribbon_09
+	bounds: 1550, 1809, 39, 82
+	offsets: 4, 3, 47, 90
+Ribbon_Back_01
+	bounds: 1475, 1378, 116, 111
+	offsets: 3, 1, 121, 115
+Ribbon_Back_02
+	bounds: 1857, 54, 118, 189
+	offsets: 4, 4, 125, 196
+	rotate: 90
+Ribbon_Back_03
+	bounds: 1122, 3, 157, 156
+	offsets: 3, 4, 163, 163
+	rotate: 180
+Ribbon_Back_04
+	bounds: 1939, 1398, 107, 185
+	offsets: 5, 2, 116, 190
+faceshadow_01
+	bounds: 1251, 689, 216, 296
+	offsets: 5, 4, 221, 303
+	rotate: 90
+hair_01
+	bounds: 1693, 17, 84, 320
+	offsets: 2, 4, 90, 329
+	rotate: 90
+hair_02
+	bounds: 1314, 95, 94, 319
+	offsets: 5, 2, 102, 324
+	rotate: 90
+hair_03
+	bounds: 1651, 622, 57, 280
+	offsets: 5, 3, 67, 287
+	rotate: 90
+hair_04
+	bounds: 2, 863, 72, 303
+	offsets: 5, 3, 81, 311
+hair_05
+	bounds: 1351, 1020, 44, 273
+	offsets: 4, 3, 52, 281
+	rotate: 90
+hair_06
+	bounds: 1489, 759, 121, 288
+	offsets: 5, 2, 129, 293
+	rotate: 90
+hair_07
+	bounds: 382, 29, 169, 327
+	offsets: 3, 2, 175, 332
+	rotate: 90
+hair_08
+	bounds: 1680, 78, 212, 367
+	offsets: 4, 3, 217, 374
+	rotate: 270
+hair_09
+	bounds: 1266, 50, 190, 357
+	offsets: 4, 3, 196, 364
+	rotate: 90
+hair_10
+	bounds: 1597, 148, 244, 449
+	offsets: 6, 3, 250, 456
+	rotate: 270
+hair_11
+	bounds: 813, 33, 274, 413
+	offsets: 5, 6, 281, 423
+	rotate: 270
+hair_12
+	bounds: 926, 18, 292, 364
+	offsets: 5, 3, 301, 371
+	rotate: 270
+hair_13
+	bounds: 488, 1117, 33, 121
+	offsets: 3, 3, 40, 127
+hair_14
+	bounds: 693, 230, 91, 378
+	offsets: 5, 4, 101, 388
+	rotate: 90
+hair_15
+	bounds: 1885, 676, 161, 235
+	offsets: 4, 3, 168, 240
+hair_16
+	bounds: 1115, 650, 78, 332
+	offsets: 6, 3, 88, 337
+	rotate: 90
+hair_17
+	bounds: 542, 56, 104, 165
+	offsets: 4, 5, 112, 172
+	rotate: 90
+hair_18
+	bounds: 313, 1120, 107, 190
+	offsets: 5, 5, 116, 197
+	rotate: 90
+head_01
+	bounds: 1133, 1066, 370, 436
+	offsets: 28, 14, 401, 454
+	rotate: 270
+headdress_01
+	bounds: 1400, 251, 348, 283
+	offsets: 3, 1, 353, 285
+lens_flare
+	bounds: 1567, 1182, 479, 643
+	offsets: 0, 1, 483, 644
+	rotate: 180
+light
+	bounds: 2, 1414, 1042, 560
+mouth_01
+	bounds: 1923, 1360, 97, 59
+	offsets: 1, 4, 102, 65
+mouth_02
+	bounds: 1547, 1428, 86, 69
+	offsets: 3, 4, 92, 77
+mouth_03
+	bounds: 1035, 1184, 83, 38
+	offsets: 4, 4, 92, 46
+mouth_04
+	bounds: 1626, 1941, 68, 34
+	offsets: 3, 5, 75, 41
+mouth_05
+	bounds: 489, 1360, 71, 54
+	offsets: 3, 5, 77, 63
+neck_01
+	bounds: 1232, 223, 219, 301
+	offsets: 6, 5, 225, 308
+nose_01
+	bounds: 2021, 1945, 21, 29
+	offsets: 4, 4, 28, 37
+skirt_01
+	bounds: 2, 1064, 501, 349
+	offsets: 1, 4, 502, 356
+skirt_02
+	bounds: 1566, 1734, 307, 241
+	offsets: 2, 2, 313, 245
+skirt_03
+	bounds: 1812, 913, 474, 235
+	offsets: 2, 2, 477, 237
+	rotate: 90
+skirt_04
+	bounds: 594, 354, 288, 243
+	offsets: 1, 1, 290, 247
+	rotate: 180
+skirt_05
+	bounds: 2, 221, 273, 188
+	offsets: 3, 4, 277, 196
+torso_01
+	bounds: 1046, 1343, 636, 632
+	offsets: 4, 0, 641, 639
+
+Asuna_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/building_01
+	bounds: 2, 1044, 1335, 956
+	offsets: 1, 2, 1336, 958
+BG/building_02
+	bounds: 675, 14, 725, 625
+	offsets: 0, 15, 725, 640
+BG/cloud_01
+	bounds: 1023, 4, 462, 338
+	offsets: 10, 10, 475, 374
+	rotate: 180
+BG/cloud_03
+	bounds: 2, 579, 165, 121
+	offsets: 0, 1, 167, 122
+BG/cloud_04
+	bounds: 1335, 1672, 327, 190
+	offsets: 0, 13, 327, 203
+	rotate: 270
+BG/cloud_05
+	bounds: 2, 269, 474, 391
+	offsets: 4, 153, 926, 545
+BG/cloud_06
+	bounds: 250, 1334, 261, 60
+	offsets: 25, 43, 422, 105
+BG/cloud_07
+	bounds: 440, 410, 1030, 635
+	rotate: 180
+BG/halo_01
+	bounds: 298, 1404, 237, 215
+	offsets: 2, 3, 242, 221
+BG/halo_02
+	bounds: 498, 1334, 142, 125
+	offsets: 2, 4, 148, 131
+BG/sky
+	bounds: 82, 702, 1006, 632
+	offsets: 0, 143, 1007, 775

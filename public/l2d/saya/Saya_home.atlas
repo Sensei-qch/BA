@@ -1,0 +1,403 @@
+Saya_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG_ac1
+	bounds: 2, 274, 213, 263
+BG_chair
+	bounds: 2, 1251, 366, 283
+BG_grenade_02
+	bounds: 216, 218, 339, 183
+	offsets: 0, 0, 347, 183
+B_back_hair_01
+	bounds: 1023, 304, 219, 208
+B_back_hair_02
+	bounds: 502, 187, 372, 248
+	rotate: 180
+F_hair_01
+	bounds: 501, 627, 372, 562
+	rotate: 90
+F_hair_02
+	bounds: 801, 212, 376, 575
+	rotate: 90
+F_hair_03
+	bounds: 1843, 90, 140, 148
+	rotate: 90
+F_hair_04
+	bounds: 2, 162, 188, 504
+	offsets: 27, 0, 215, 540
+	rotate: 270
+F_hair_07
+	bounds: 1908, 1235, 108, 328
+F_hair_08
+	bounds: 1355, 919, 268, 622
+	rotate: 270
+F_hair_10
+	bounds: 1103, 90, 110, 343
+	rotate: 270
+F_hair_11
+	bounds: 1895, 1003, 115, 236
+	offsets: 0, 0, 116, 236
+	rotate: 180
+F_hair_middle
+	bounds: 1284, 789, 305, 170
+L_arm_01
+	bounds: 1231, 1114, 212, 668
+	rotate: 270
+L_arm_03
+	bounds: 1305, 1252, 382, 431
+	rotate: 180
+L_arm_04
+	bounds: 215, 969, 365, 301
+L_arm_05
+	bounds: 839, 750, 182, 67
+L_back_hair_01
+	bounds: 1370, 639, 312, 470
+	rotate: 90
+L_clothes_deco_01
+	bounds: 507, 97, 112, 119
+L_clothes_deco_02
+	bounds: 1276, 1794, 106, 106
+L_clothes_deco_03
+	bounds: 699, 1894, 95, 130
+L_eye_01
+	bounds: 369, 1404, 32, 38
+L_eye_02
+	bounds: 699, 1844, 48, 48
+L_eye_03
+	bounds: 755, 1379, 42, 52
+L_eye_white
+	bounds: 1065, 660, 103, 86
+L_eyebrow_01
+	bounds: 141, 503, 44, 34
+L_eyebrow_02
+	bounds: 542, 1166, 37, 41
+L_eyefat_default
+	bounds: 1022, 1159, 86, 30
+L_eyefat_eyesmile
+	bounds: 238, 695, 89, 23
+L_eyefat_surprise
+	bounds: 466, 967, 31, 9
+L_eyelid_close
+	bounds: 147, 1152, 108, 97
+L_eyelid_default
+	bounds: 683, 101, 136, 46
+L_eyelid_eyesmile
+	bounds: 365, 102, 113, 42
+L_eyelid_halfclose
+	bounds: 213, 259, 133, 54
+L_eyelid_halfclose2
+	bounds: 855, 609, 130, 58
+L_eyeoverlay_02
+	bounds: 785, 1090, 51, 24
+L_eyeshadow_close
+	bounds: 905, 1406, 162, 63
+L_eyeshadow_defalut
+	bounds: 1532, 1053, 193, 68
+L_eyeshadow_eyesmile
+	bounds: 986, 343, 129, 43
+L_eyeshadow_halfclose
+	bounds: 821, 118, 127, 45
+	offsets: 2, 0, 129, 45
+L_eyeshadow_halfclose2
+	bounds: 1539, 1984, 122, 39
+L_eyeshadow_surprise
+	bounds: 2, 1197, 130, 51
+L_highlight_01
+	bounds: 1244, 1329, 57, 47
+L_iris_01
+	bounds: 1073, 584, 65, 75
+L_iris_02
+	bounds: 1360, 1883, 65, 75
+L_iris_03
+	bounds: 1261, 1398, 97, 112
+L_ratear_01
+	bounds: 970, 748, 275, 314
+	rotate: 270
+L_ribbon_01
+	bounds: 1645, 1903, 140, 120
+L_ribbon_02
+	bounds: 236, 850, 122, 116
+L_ribbonshadow_01
+	bounds: 1194, 1891, 162, 133
+L_tears_01
+	bounds: 1122, 1471, 31, 21
+L_twintail_01
+	bounds: 719, 953, 439, 646
+	offsets: 0, 3, 439, 649
+	rotate: 270
+L_twintail_03
+	bounds: 1378, 188, 299, 161
+L_twintail_04
+	bounds: 951, 140, 183, 86
+Lshoulder_01
+	bounds: 289, 97, 97, 152
+	rotate: 90
+Lshoulder_02
+	bounds: 1186, 1220, 40, 60
+Lshoulder_03
+	bounds: 185, 1067, 69, 83
+R_arm_01
+	bounds: 2, 696, 272, 487
+	rotate: 90
+R_arm_02
+	bounds: 1682, 1495, 340, 529
+R_back_hair_01
+	bounds: 1289, 369, 185, 400
+	rotate: 270
+R_ear
+	bounds: 1666, 1807, 76, 92
+R_eye_01
+	bounds: 616, 872, 30, 39
+R_eye_02
+	bounds: 1688, 1581, 48, 48
+R_eye_03
+	bounds: 755, 481, 42, 51
+R_eye_white
+	bounds: 1120, 1130, 104, 87
+R_eyebrow_01
+	bounds: 365, 941, 25, 26
+R_eyebrow_02
+	bounds: 773, 1918, 28, 24
+R_eyefat_default
+	bounds: 1684, 1367, 84, 32
+R_eyefat_surprise
+	bounds: 699, 2017, 28, 7
+R_eyelid_close
+	bounds: 1684, 1266, 104, 98
+R_eyelid_default
+	bounds: 285, 391, 134, 36
+R_eyelid_eyesmile
+	bounds: 171, 176, 115, 36
+R_eyelid_halfclose
+	bounds: 1041, 395, 119, 47
+R_eyelid_halfclose2
+	bounds: 2, 92, 133, 42
+R_eyeshadow_close
+	bounds: 442, 394, 147, 50
+R_eyeshadow_defalut
+	bounds: 2, 136, 168, 74
+R_eyeshadow_eyesmile
+	bounds: 1108, 1978, 111, 45
+R_eyeshadow_halfclose
+	bounds: 970, 1029, 112, 48
+R_eyeshadow_halfclose2
+	bounds: 322, 543, 111, 38
+R_eyeshadow_surprise
+	bounds: 919, 388, 119, 53
+R_eyfat_eyesmile
+	bounds: 791, 1997, 87, 26
+R_highlight_01
+	bounds: 613, 408, 48, 43
+R_iris_01
+	bounds: 738, 1433, 61, 69
+R_iris_02
+	bounds: 1070, 1405, 61, 69
+R_iris_03
+	bounds: 1266, 132, 89, 103
+	rotate: 90
+R_ratear_01
+	bounds: 329, 568, 226, 320
+	rotate: 270
+R_ribbon_01
+	bounds: 617, 168, 127, 123
+R_ribbon_02
+	bounds: 738, 153, 111, 126
+	rotate: 90
+R_tears_01
+	bounds: 369, 1274, 29, 21
+R_twintail_01
+	bounds: 1404, 532, 178, 569
+	rotate: 90
+R_twintail_02
+	bounds: 1684, 1190, 262, 252
+	offsets: 5, 0, 267, 252
+R_twintail_03
+	bounds: 1679, 164, 201, 131
+R_twintail_04
+	bounds: 132, 435, 311, 102
+T_back_hair_01
+	bounds: 800, 1191, 487, 387
+T_hair_01
+	bounds: 348, 247, 68, 50
+T_hair_02
+	bounds: 1595, 291, 256, 295
+	rotate: 90
+T_ribbon_01
+	bounds: 479, 797, 50, 54
+T_ribbonshadow_01
+	bounds: 1686, 1443, 135, 138
+bg_effect
+	bounds: 2, 1535, 695, 488
+clothes_tailcover
+	bounds: 1346, 906, 124, 52
+eartag_01
+	bounds: 864, 185, 114, 122
+face
+	bounds: 699, 1471, 599, 552
+flush
+	bounds: 656, 819, 288, 93
+flush_plus
+	bounds: 850, 443, 305, 155
+hairshadow_1
+	bounds: 187, 404, 71, 228
+	rotate: 90
+hairshadow_3
+	bounds: 627, 1473, 60, 110
+	offsets: 0, 1, 61, 111
+	rotate: 90
+hairshadow_4
+	bounds: 1400, 1027, 97, 227
+	rotate: 90
+halo_01
+	bounds: 582, 914, 386, 174
+halo_02
+	bounds: 2, 539, 318, 154
+hand
+	bounds: 603, 93, 79, 82
+indexfinger_01
+	bounds: 1023, 1377, 44, 28
+indexfinger_02
+	bounds: 2, 1111, 26, 24
+indexfinger_03
+	bounds: 881, 2004, 30, 20
+	offsets: 1, 0, 31, 20
+leg
+	bounds: 531, 453, 239, 322
+	rotate: 90
+middlefinger_01
+	bounds: 946, 812, 45, 52
+middlefinger_02
+	bounds: 122, 1170, 23, 25
+middlefinger_03
+	bounds: 230, 922, 28, 19
+mouth_01
+	bounds: 1143, 1956, 57, 21
+mouth_02
+	bounds: 1161, 1941, 26, 14
+mouth_03
+	bounds: 2, 803, 60, 23
+mouth_04
+	bounds: 1116, 343, 86, 51
+mouth_05
+	bounds: 222, 942, 56, 25
+mouth_06
+	bounds: 1071, 1999, 31, 25
+mouth_07
+	bounds: 2, 1182, 18, 13
+mouth_08
+	bounds: 62, 1181, 58, 14
+mouth_09
+	bounds: 575, 1522, 39, 11
+mouth_10
+	bounds: 923, 1396, 46, 8
+mouth_11
+	bounds: 369, 1398, 25, 4
+pinky_01
+	bounds: 794, 1944, 30, 41
+pinky_02
+	bounds: 822, 1980, 20, 16
+pinky_03
+	bounds: 749, 1874, 19, 21
+rat1_L_arm_01
+	bounds: 1219, 1654, 39, 46
+rat1_L_arm_02_1
+	bounds: 338, 907, 45, 61
+rat1_L_arm_02_2
+	bounds: 699, 1535, 12, 48
+rat1_L_ear
+	bounds: 257, 1172, 61, 76
+rat1_L_leg
+	bounds: 430, 1503, 46, 31
+rat1_R_arm_01
+	bounds: 700, 1098, 83, 49
+rat1_R_arm_02_1
+	bounds: 2, 1137, 59, 58
+rat1_R_arm_02_2
+	bounds: 556, 977, 21, 52
+rat1_R_ear
+	bounds: 369, 1443, 69, 90
+rat1_R_leg
+	bounds: 1290, 1517, 31, 45
+rat1_body
+	bounds: 2, 813, 235, 364
+	rotate: 180
+rat1_emotion
+	bounds: 1285, 799, 31, 64
+rat1_eyes_01
+	bounds: 445, 456, 110, 71
+	rotate: 90
+rat1_eyes_02
+	bounds: 171, 116, 119, 54
+rat1_eyes_03
+	bounds: 1378, 159, 110, 71
+rat1_mouth_01
+	bounds: 2, 358, 36, 56
+rat1_mouth_02
+	bounds: 1360, 1469, 29, 37
+rat1_tail_01
+	bounds: 1490, 95, 89, 156
+	rotate: 90
+rat1_tail_02
+	bounds: 1490, 129, 79, 177
+	rotate: 90
+rat2_L_arm
+	bounds: 864, 1433, 38, 50
+rat2_L_ear
+	bounds: 1508, 1554, 63, 39
+rat2_L_eye
+	bounds: 700, 1157, 23, 23
+rat2_L_leg
+	bounds: 774, 1318, 36, 59
+rat2_R_arm
+	bounds: 1337, 1988, 81, 35
+rat2_R_ear
+	bounds: 1212, 1579, 62, 79
+rat2_R_eye
+	bounds: 320, 1225, 23, 23
+rat2_R_leg
+	bounds: 699, 1783, 35, 59
+rat2_body
+	bounds: 1144, 501, 277, 276
+rat2_nosemouse
+	bounds: 518, 535, 25, 50
+ringfinger_01
+	bounds: 404, 1422, 34, 30
+ringfinger_02
+	bounds: 257, 1150, 24, 21
+ringfinger_03
+	bounds: 2, 833, 25, 21
+	offsets: 0, 0, 39, 21
+saliva_01
+	bounds: 422, 1518, 12, 15
+saya_tail_shadow_01
+	bounds: 1851, 165, 356, 154
+	offsets: 0, 0, 360, 154
+	rotate: 90
+shoes
+	bounds: 681, 355, 140, 158
+smoke_01
+	bounds: 582, 1096, 117, 112
+sweat
+	bounds: 739, 1394, 14, 24
+tail
+	bounds: 1761, 459, 532, 252
+	rotate: 270
+thumb_01
+	bounds: 533, 1209, 68, 34
+thumb_02
+	bounds: 979, 1382, 40, 23
+torso_01
+	bounds: 369, 1209, 369, 325
+torso_02
+	bounds: 1277, 1504, 499, 403
+	rotate: 270
+
+Saya_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/BG
+	bounds: 2, 519, 1738, 1221

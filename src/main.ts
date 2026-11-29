@@ -12,6 +12,10 @@ import { initLinkHandler } from '@/init/links'
 import { initSiteSeo } from '@/init/seo'
 import { useConfig } from '@/composables/useConfig'
 import { useWallet } from '@/composables/useWallet'
+import { useSettings } from '@/composables/useSettings'
+
+// 尽早应用页面缩放偏好，避免首屏闪烁
+useSettings()
 
 // 初始化应用
 initApp()

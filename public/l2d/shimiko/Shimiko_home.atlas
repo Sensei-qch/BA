@@ -1,0 +1,518 @@
+Shimiko_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+B_Hair
+	bounds: 373, 329, 412, 349
+	offsets: 0, 33, 416, 383
+	rotate: 180
+Back_neck cape
+	bounds: 468, 127, 95, 85
+	offsets: 1, 0, 96, 86
+Eye_Cover_01_L
+	bounds: 1118, 1024, 107, 75
+Eye_Cover_01_R
+	bounds: 329, 600, 121, 111
+	offsets: 0, 9, 136, 120
+Eye_Cover_02_L
+	bounds: 931, 1234, 84, 70
+Eye_Cover_02_R
+	bounds: 1604, 1502, 84, 80
+	offsets: 1, 0, 85, 80
+Eye_White1
+	bounds: 2, 371, 90, 83
+Eye_White2
+	bounds: 519, 1619, 79, 66
+	offsets: 0, 0, 80, 66
+Front_bookshelf
+	bounds: 2, 712, 515, 1285
+	offsets: 0, 59, 515, 1344
+Front_neck cape_1
+	bounds: 1787, 44, 90, 194
+	offsets: 1, 0, 100, 196
+	rotate: 180
+Front_neck cape_2
+	bounds: 257, 29, 116, 103
+	offsets: 0, 1, 117, 111
+	rotate: 90
+Front_neck cape_3
+	bounds: 1569, 48, 89, 122
+	rotate: 90
+Hair shadow_01
+	bounds: 545, 398, 114, 111
+	offsets: 0, 1, 114, 112
+Hair shadow_02
+	bounds: 519, 1305, 83, 172
+	offsets: 12, 1, 96, 243
+Hair shadow_03
+	bounds: 1687, 69, 131, 243
+	offsets: 0, 1, 132, 246
+Halo
+	bounds: 1136, 132, 337, 202
+	offsets: 0, 1, 338, 203
+L_B_Eye_p_01
+	bounds: 519, 1882, 12, 10
+	offsets: 1, 1, 14, 12
+L_Eye
+	bounds: 657, 1512, 59, 50
+	offsets: 1, 1, 60, 51
+L_Eye_p_01
+	bounds: 814, 1380, 30, 25
+	offsets: 1, 1, 31, 26
+L_Eye_p_02
+	bounds: 961, 1977, 22, 20
+	offsets: 1, 0, 24, 21
+L_Eyebrows_01
+	bounds: 1000, 591, 95, 70
+	offsets: 0, 0, 96, 70
+L_Eyebrows_02
+	bounds: 861, 851, 67, 53
+L_Eyebrows_03
+	bounds: 812, 620, 68, 60
+	offsets: 0, 0, 69, 61
+L_Eyebrows_04
+	bounds: 593, 6, 85, 63
+L_Ribborn_01
+	bounds: 519, 1935, 50, 62
+	offsets: 1, 1, 51, 63
+L_Ribborn_02
+	bounds: 1720, 1708, 104, 113
+	rotate: 90
+L_Ribborn_03
+	bounds: 933, 859, 100, 106
+	offsets: 0, 0, 100, 107
+	rotate: 180
+L_Ribborn_04
+	bounds: 305, 146, 84, 72
+	offsets: 8, 1, 92, 73
+L_Sleeve_01
+	bounds: 984, 1734, 263, 240
+	offsets: 0, 0, 274, 240
+	rotate: 90
+L_T_Eye_p_01
+	bounds: 519, 1892, 19, 16
+	offsets: 0, 0, 23, 17
+L_T_Eye_p_02
+	bounds: 771, 1980, 18, 17
+	offsets: 0, 0, 22, 17
+L_T_Eyebrows_01
+	bounds: 1200, 1896, 54, 27
+	offsets: 2, 1, 57, 30
+L_T_Eyebrows_02
+	bounds: 972, 1184, 31, 53
+	offsets: 1, 1, 33, 56
+L_T_Eyebrows_03
+	bounds: 482, 692, 48, 44
+	offsets: 1, 2, 50, 46
+L_T_Eyebrows_05
+	bounds: 1224, 1878, 48, 47
+	offsets: 1, 1, 50, 49
+L_Thumb_01
+	bounds: 790, 1972, 36, 26
+	offsets: 1, 0, 37, 27
+L_Thumb_02
+	bounds: 450, 638, 74, 55
+	offsets: 4, 1, 80, 57
+L_hair_01
+	bounds: 1671, 980, 171, 773
+	offsets: 0, 0, 172, 773
+L_hair_02
+	bounds: 1638, 811, 120, 749
+	offsets: 1, 1, 152, 901
+L_hair_03
+	bounds: 1389, 761, 292, 765
+	offsets: 0, 0, 359, 937
+L_hand
+	bounds: 853, 1882, 115, 133
+	offsets: 1, 0, 116, 134
+	rotate: 90
+L_sailor
+	bounds: 926, 522, 100, 131
+	offsets: 158, 243, 259, 374
+	rotate: 270
+L_sailor_2
+	bounds: 2, 594, 76, 116
+	offsets: 0, 5, 92, 121
+L_upperarm
+	bounds: 760, 184, 196, 442
+	rotate: 90
+R_B_Eye_p_01
+	bounds: 519, 1746, 12, 12
+	offsets: 1, 1, 14, 14
+R_Eye
+	bounds: 519, 827, 58, 64
+	offsets: 1, 0, 59, 65
+R_Eye_p_01
+	bounds: 519, 1907, 30, 29
+	offsets: 1, 0, 32, 30
+R_Eye_p_02
+	bounds: 519, 1167, 23, 20
+	offsets: 1, 1, 26, 22
+R_Eyebrows_01
+	bounds: 1039, 31, 117, 90
+	offsets: 0, 0, 118, 91
+R_Eyebrows_02
+	bounds: 587, 1334, 102, 63
+R_Eyebrows_03
+	bounds: 1294, 1929, 86, 60
+	offsets: 0, 1, 86, 62
+R_Eyebrows_04
+	bounds: 333, 11, 115, 74
+R_Forearm
+	bounds: 1016, 872, 412, 171
+R_Ribborn_01
+	bounds: 1314, 732, 127, 115
+	offsets: 0, 5, 127, 121
+R_Ribborn_02
+	bounds: 259, 653, 59, 59
+	offsets: 1, 0, 62, 59
+R_Ribborn_03
+	bounds: 681, 1375, 138, 99
+	offsets: 0, 1, 138, 101
+R_Ribborn_04
+	bounds: 1615, 1773, 112, 143
+	offsets: 0, 0, 113, 143
+	rotate: 180
+R_Ribborn_04_shadow
+	bounds: 1781, 1174, 85, 120
+R_Sleeve_01
+	bounds: 984, 1061, 150, 167
+	offsets: 1, 0, 152, 168
+R_Sleeve_02
+	bounds: 1141, 1922, 75, 164
+	offsets: 1, 0, 76, 165
+	rotate: 90
+R_T_Eye_p_01
+	bounds: 828, 1980, 17, 16
+	offsets: 0, 1, 18, 18
+R_T_Eye_p_02
+	bounds: 572, 1314, 20, 21
+R_T_Eyebrows_01
+	bounds: 353, 591, 94, 45
+	offsets: 2, 1, 96, 47
+R_T_Eyebrows_02
+	bounds: 560, 821, 93, 27
+	offsets: 2, 12, 99, 40
+R_T_Eyebrows_03
+	bounds: 1452, 1527, 105, 34
+	offsets: 1, 0, 106, 34
+R_T_Eyebrows_05
+	bounds: 8, 361, 106, 34
+R_Thumb_01
+	bounds: 1190, 838, 128, 62
+	offsets: 1, 0, 131, 63
+R_hair_01
+	bounds: 354, 63, 173, 425
+	offsets: 1, 1, 175, 426
+	rotate: 270
+R_hair_02
+	bounds: 543, 135, 131, 70
+	offsets: 2, 1, 135, 73
+R_hair_03
+	bounds: 719, 609, 98, 63
+	offsets: 5, 42, 105, 106
+R_hair_04
+	bounds: 793, 362, 400, 767
+	offsets: 1, 203, 402, 971
+	rotate: 270
+R_hair_05
+	bounds: 2, 237, 191, 377
+	offsets: 14, 155, 210, 532
+	rotate: 270
+R_middle finger_01
+	bounds: 519, 1559, 25, 31
+	offsets: 2, 1, 29, 34
+R_middle finger_02
+	bounds: 833, 1931, 32, 32
+	offsets: 0, 0, 33, 33
+R_middle finger_03
+	bounds: 522, 1681, 33, 23
+	offsets: 0, 1, 34, 25
+R_point finger
+	bounds: 440, 377, 177, 100
+	offsets: 1, 1, 179, 103
+R_ring finger
+	bounds: 519, 1705, 28, 32
+	offsets: 1, 1, 31, 35
+R_sailor
+	bounds: 2, 88, 157, 306
+	offsets: 0, 184, 157, 491
+	rotate: 270
+R_upperarm
+	bounds: 301, 191, 205, 497
+	offsets: 1, 0, 206, 497
+	rotate: 90
+book shadow
+	bounds: 2, 45, 169, 101
+	offsets: 0, 0, 170, 101
+book_01
+	bounds: 1270, 1526, 423, 472
+	offsets: 0, 0, 424, 472
+	rotate: 180
+face
+	bounds: 2, 377, 376, 335
+	offsets: 0, 10, 385, 345
+flush_01
+	bounds: 102, 3, 157, 110
+flush_02_L
+	bounds: 704, 1470, 48, 39
+flush_02_R
+	bounds: 1166, 1709, 49, 38
+glasses_01
+	bounds: 768, 526, 230, 144
+	offsets: 0, 0, 231, 144
+glasses_03
+	bounds: 519, 1114, 31, 51
+	offsets: 1, 1, 33, 52
+glasses_04
+	bounds: 335, 286, 49, 77
+	offsets: 1, 0, 51, 77
+glasses_044
+	bounds: 519, 1094, 28, 41
+	offsets: 0, 2, 28, 43
+glasses_light
+	bounds: 941, 1850, 76, 46
+hair pin
+	bounds: 1061, 80, 295, 643
+	offsets: 0, 2, 297, 646
+	rotate: 270
+hair_01
+	bounds: 1443, 1163, 39, 287
+	offsets: 0, 0, 40, 339
+hair_03
+	bounds: 1225, 1616, 89, 251
+	offsets: 1, 1, 91, 253
+hair_03_1
+	bounds: 1434, 836, 59, 300
+	offsets: 1, 2, 63, 302
+	rotate: 180
+hair_05
+	bounds: 1650, 1232, 77, 276
+	offsets: 1, 1, 78, 279
+hair_06
+	bounds: 519, 855, 125, 234
+	offsets: 1, 2, 127, 237
+hair_07
+	bounds: 1791, 670, 78, 311
+	offsets: 1, 1, 80, 314
+hair_08
+	bounds: 762, 70, 80, 331
+	offsets: 0, 0, 80, 332
+	rotate: 90
+hair_09
+	bounds: 1717, 1417, 91, 276
+	offsets: 1, 1, 93, 280
+hair_10
+	bounds: 1568, 596, 409, 237
+	offsets: 2, 1, 412, 239
+	rotate: 270
+hair_11
+	bounds: 786, 446, 140, 134
+	offsets: 1, 2, 254, 199
+	rotate: 90
+hair_12
+	bounds: 1594, 1810, 238, 187
+	offsets: 1, 1, 239, 188
+hair_13
+	bounds: 1613, 462, 274, 180
+	offsets: 1, 1, 276, 182
+	rotate: 90
+hair_14
+	bounds: 1753, 982, 123, 203
+	offsets: 2, 1, 126, 262
+hair_15
+	bounds: 1750, 291, 108, 360
+	offsets: 30, 1, 138, 361
+hair_16
+	bounds: 1389, 832, 91, 620
+	offsets: 1, 1, 93, 622
+hair_17
+	bounds: 1787, 1334, 89, 663
+	offsets: 1, 1, 92, 665
+mouse_01
+	bounds: 569, 1956, 44, 34
+	offsets: 1, 0, 45, 34
+mouse_01_base(defualt)
+	bounds: 696, 1491, 38, 27
+	offsets: 0, 1, 40, 29
+mouse_02
+	bounds: 519, 1589, 43, 29
+	offsets: 1, 1, 44, 30
+mouse_03
+	bounds: 816, 1954, 36, 26
+mouse_03_base
+	bounds: 596, 1356, 32, 21
+	offsets: 0, 0, 33, 21
+mouse_04
+	bounds: 519, 1283, 27, 22
+	offsets: 1, 0, 28, 24
+mouse_04_base
+	bounds: 565, 1983, 20, 14
+	offsets: 1, 1, 23, 16
+neck_01
+	bounds: 519, 1376, 187, 259
+	offsets: 0, 0, 187, 264
+nose
+	bounds: 606, 1983, 11, 14
+	offsets: 0, 0, 12, 15
+skirt
+	bounds: 1201, 336, 464, 277
+	offsets: 0, 0, 464, 352
+	rotate: 180
+toplight_01
+	bounds: 531, 603, 296, 823
+	offsets: 1, 132, 408, 955
+	rotate: 270
+toplight_03
+	bounds: 519, 979, 872, 1019
+	offsets: 11, 13, 1173, 1073
+torso_2
+	bounds: 519, 848, 496, 531
+	offsets: 0, 0, 496, 532
+
+Shimiko_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/Ground
+	bounds: 2, 224, 1196, 418
+	rotate: 180
+01/Ground_light
+	bounds: 2, 3, 377, 219
+01/Wall
+	bounds: 991, 986, 840, 1001
+01/Wall_light cover
+	bounds: 1742, 109, 372, 256
+	offsets: 8, 9, 388, 275
+	rotate: 270
+01/back_bookshelf_01
+	bounds: 2, 643, 988, 1344
+01/back_bookshelf_02
+	bounds: 991, 404, 581, 1011
+	offsets: 0, 53, 581, 1064
+	rotate: 90
+01/back_bookshelf_03
+	bounds: 1200, 144, 259, 543
+	rotate: 90
+
+Shimiko_home3.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+02/cut1_BG
+	bounds: 2, 67, 280, 388
+	offsets: 604, 156, 1142, 672
+	rotate: 270
+02/cut1_Back_neck cape
+	bounds: 266, 216, 113, 113
+	offsets: 0, 61, 168, 174
+02/cut1_Base hair
+	bounds: 184, 4, 314, 386
+	offsets: 22, 19, 488, 405
+	rotate: 270
+02/cut1_Bookshelf_02
+	bounds: 90, 706, 1294, 197
+	offsets: 280, 56, 1598, 253
+02/cut1_Bookshelf_03
+	bounds: 2, 477, 1179, 229
+	offsets: 330, 34, 1598, 263
+02/cut1_Eye
+	bounds: 809, 1103, 78, 96
+	offsets: 0, 1, 78, 97
+02/cut1_Eye_White
+	bounds: 974, 904, 149, 127
+02/cut1_Eye_d
+	bounds: 314, 941, 27, 34
+	offsets: 1, 1, 30, 36
+02/cut1_Eye_p
+	bounds: 295, 977, 31, 22
+	offsets: 0, 0, 32, 22
+02/cut1_Eyebrows_01
+	bounds: 1708, 6, 163, 126
+	offsets: 0, 1, 163, 127
+02/cut1_Eyebrows_02
+	bounds: 1773, 48, 163, 125
+	offsets: 0, 2, 163, 127
+	rotate: 180
+02/cut1_Eyebrows_03
+	bounds: 160, 904, 154, 78
+02/cut1_Front_neck cape
+	bounds: 134, 182, 124, 165
+	offsets: 0, 70, 254, 235
+	rotate: 90
+02/cut1_L_book_01
+	bounds: 2, 899, 848, 994
+	offsets: 439, 4, 1287, 998
+02/cut1_L_book_04
+	bounds: 2, 314, 160, 665
+	rotate: 90
+02/cut1_R_book_01
+	bounds: 851, 903, 658, 989
+02/cut1_T_Eye_p
+	bounds: 298, 903, 25, 28
+02/cut1_Torso
+	bounds: 764, 288, 328, 187
+	offsets: 234, 282, 854, 471
+02/cut1_book_move_samle
+	bounds: 1511, 475, 369, 733
+	offsets: 3, 1, 373, 734
+	rotate: 180
+02/cut1_ear
+	bounds: 1077, 303, 114, 173
+	offsets: 0, 0, 117, 173
+02/cut1_ex
+	bounds: 2, 800, 77, 97
+02/cut1_eyeb_01
+	bounds: 2, 678, 146, 60
+02/cut1_eyeb_02
+	bounds: 311, 904, 150, 41
+	offsets: 1, 0, 152, 41
+02/cut1_eyecover_01
+	bounds: 1340, 506, 192, 171
+	offsets: 61, 20, 287, 247
+02/cut1_face
+	bounds: 1511, 1207, 418, 686
+	offsets: 0, 0, 533, 686
+02/cut1_flush_01
+	bounds: 128, 904, 71, 43
+02/cut1_flush_02
+	bounds: 1385, 682, 186, 156
+	rotate: 90
+02/cut1_glasses_01
+	bounds: 1066, 578, 328, 127
+	offsets: 0, 2, 450, 129
+02/cut1_hair pin
+	bounds: 1174, 74, 344, 780
+	offsets: 0, 275, 345, 1055
+	rotate: 270
+02/cut1_hair_01
+	bounds: 1392, 13, 117, 316
+	offsets: 0, 0, 119, 316
+	rotate: 90
+02/cut1_hair_03
+	bounds: 668, 62, 508, 414
+	offsets: 121, 646, 921, 1060
+02/cut1_hair_04
+	bounds: 1202, 330, 221, 725
+	offsets: 262, 318, 521, 1043
+	rotate: 270
+02/cut1_hair_05
+	bounds: 654, 904, 199, 318
+	offsets: 0, 0, 200, 318
+	rotate: 90
+02/cut1_mouse_01
+	bounds: 194, 908, 38, 44
+	offsets: 0, 1, 39, 46
+02/cut1_mouse_01_base
+	bounds: 180, 981, 41, 10
+	offsets: 0, 0, 42, 10
+02/cut1_mouse_02
+	bounds: 2, 731, 55, 68
+	offsets: 1, 1, 57, 70
+02/cut1_nose
+	bounds: 2, 995, 12, 27
+02/cut1_rb_01
+	bounds: 571, 29, 323, 278

@@ -1,0 +1,502 @@
+Wakamo_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Brooch_01
+	bounds: 1896, 1736, 32, 36
+	offsets: 0, 1, 32, 38
+Brooch_02
+	bounds: 236, 2017, 33, 30
+	offsets: 1, 1, 34, 32
+Brooch_03
+	bounds: 2004, 1994, 17, 19
+	offsets: 0, 0, 18, 19
+Brooch_04
+	bounds: 299, 1059, 58, 62
+Brooch_05
+	bounds: 2003, 1965, 15, 16
+Brooch_06
+	bounds: 887, 1991, 57, 56
+	offsets: 0, 1, 58, 58
+Brooch_07
+	bounds: 167, 2028, 20, 19
+Brooch_08
+	bounds: 937, 2029, 19, 18
+	offsets: 0, 1, 20, 20
+Brooch_09
+	bounds: 1481, 1354, 88, 71
+Brooch_10
+	bounds: 1671, 1944, 15, 18
+	offsets: 1, 0, 16, 19
+Brooch_11
+	bounds: 1266, 2004, 57, 43
+	offsets: 0, 0, 57, 44
+Brooch_12
+	bounds: 1445, 1364, 47, 52
+	offsets: 1, 0, 48, 53
+Brooch_13
+	bounds: 1689, 1925, 57, 51
+L_Blush_01
+	bounds: 849, 1965, 41, 41
+L_D_eyebrow_01
+	bounds: 1136, 1947, 35, 13
+	offsets: 1, 1, 36, 15
+L_D_eyebrow_02
+	bounds: 1602, 1999, 35, 15
+	offsets: 1, 0, 36, 15
+L_T_eyebrow_01
+	bounds: 270, 2036, 57, 12
+L_T_eyebrow_02
+	bounds: 1346, 2039, 52, 8
+	offsets: 1, 0, 53, 8
+L_arm_01
+	bounds: 1084, 1304, 719, 743
+L_eye_01
+	bounds: 1960, 1683, 28, 36
+L_eye_02
+	bounds: 1269, 1998, 10, 18
+L_eyebrow_01
+	bounds: 311, 1025, 68, 40
+	offsets: 0, 0, 68, 48
+L_eyebrow_02
+	bounds: 1409, 1687, 68, 38
+	offsets: 0, 0, 68, 48
+L_eyebrow_03
+	bounds: 766, 1962, 59, 33
+	offsets: 0, 0, 59, 34
+L_eyelight_01
+	bounds: 78, 2034, 17, 13
+	offsets: 0, 1, 17, 16
+L_eyelight_02
+	bounds: 33, 2038, 7, 9
+	offsets: 2, 1, 16, 12
+L_eyelight_03
+	bounds: 7, 2040, 7, 8
+	offsets: 1, 2, 8, 11
+L_eyelight_04
+	bounds: 180, 1993, 16, 12
+	offsets: 1, 2, 18, 15
+L_eyeline_01
+	bounds: 2021, 2025, 24, 22
+	offsets: 0, 0, 25, 24
+L_eyeline_02
+	bounds: 2008, 1969, 19, 24
+	offsets: 1, 0, 21, 26
+L_eyeline_03
+	bounds: 1743, 1975, 18, 24
+	offsets: 2, 1, 21, 26
+L_eyewhite_01
+	bounds: 1926, 1718, 59, 61
+	offsets: 1, 1, 61, 63
+L_facecover_01
+	bounds: 1346, 1693, 62, 73
+	offsets: 2, 2, 65, 77
+L_facecover_02
+	bounds: 2, 1259, 63, 73
+	offsets: 1, 1, 66, 76
+R_Blush_01
+	bounds: 177, 2003, 60, 43
+R_D_eyebrow_01
+	bounds: 1596, 2031, 40, 15
+R_D_eyebrow_02
+	bounds: 1653, 1962, 39, 14
+	offsets: 0, 0, 40, 14
+R_T_eyebrow_01
+	bounds: 1848, 1720, 83, 43
+R_T_eyebrow_02
+	bounds: 1738, 1261, 78, 44
+R_arm_01
+	bounds: 1732, 717, 306, 314
+	offsets: 0, 1, 306, 315
+	rotate: 90
+R_arm_02
+	bounds: 2, 815, 435, 355
+	offsets: 0, 6, 436, 361
+	rotate: 270
+R_arm_05
+	bounds: 708, 838, 401, 354
+	offsets: 0, 0, 402, 354
+	rotate: 180
+R_eye_01
+	bounds: 89, 1952, 38, 34
+	offsets: 1, 0, 39, 35
+R_eye_02
+	bounds: 22, 2003, 12, 19
+R_eyebrow_01
+	bounds: 1756, 1266, 98, 52
+	offsets: 0, 0, 98, 56
+R_eyebrow_02
+	bounds: 206, 1100, 98, 51
+	offsets: 0, 0, 98, 52
+R_eyebrow_03
+	bounds: 1533, 2012, 99, 34
+R_eyelight_01
+	bounds: 865, 2009, 17, 14
+	offsets: 0, 1, 17, 16
+R_eyelight_02
+	bounds: 877, 2035, 11, 11
+R_eyelight_03
+	bounds: 131, 1964, 13, 12
+R_eyelight_04
+	bounds: 1809, 2031, 18, 15
+R_eyeline_01
+	bounds: 826, 1962, 37, 19
+R_eyeline_02
+	bounds: 1322, 2028, 32, 19
+	offsets: 0, 0, 32, 20
+R_eyeline_03
+	bounds: 982, 2030, 33, 17
+	offsets: 0, 0, 34, 17
+R_eyewhite_01
+	bounds: 92, 1977, 87, 71
+	offsets: 1, 1, 89, 72
+R_facecover_01
+	bounds: 1638, 1973, 104, 74
+	offsets: 2, 1, 107, 77
+R_facecover_02
+	bounds: 1011, 1908, 123, 69
+	offsets: 0, 1, 124, 73
+R_finger_001
+	bounds: 1194, 1689, 51, 108
+	offsets: 0, 2, 53, 111
+R_finger_002
+	bounds: 1573, 1500, 50, 110
+	offsets: 0, 0, 51, 111
+R_finger_06
+	bounds: 2003, 1958, 39, 89
+	offsets: 0, 0, 40, 89
+R_hand_01
+	bounds: 1612, 891, 99, 108
+	offsets: 0, 0, 99, 109
+R_hand_02
+	bounds: 113, 547, 70, 115
+Ribbon_01
+	bounds: 950, 1913, 63, 57
+	offsets: 0, 0, 64, 58
+Ribbon_02
+	bounds: 1741, 1992, 66, 55
+	offsets: 0, 0, 66, 56
+Ribbon_03
+	bounds: 2001, 1930, 43, 29
+Ribbon_04
+	bounds: 1495, 1380, 171, 151
+	offsets: 0, 0, 171, 152
+Ribbon_05
+	bounds: 519, 957, 205, 142
+Skirt_01
+	bounds: 993, 610, 369, 297
+	offsets: 0, 0, 370, 299
+Skirt_02
+	bounds: 138, 424, 302, 128
+	offsets: 0, 0, 302, 129
+Skirt_03
+	bounds: 1985, 1668, 61, 237
+	offsets: 4, 0, 65, 237
+Skirt_04
+	bounds: 1270, 756, 426, 292
+	offsets: 1, 0, 427, 292
+Skirt_05
+	bounds: 601, 894, 110, 93
+	offsets: 1, 0, 111, 94
+Skirt_06
+	bounds: 423, 511, 197, 143
+	offsets: 0, 1, 197, 145
+Skirt_07
+	bounds: 1981, 1440, 63, 228
+Top_Light
+	bounds: 2, 1095, 1250, 952
+backhead_01
+	bounds: 1050, 881, 301, 310
+	offsets: 0, 0, 302, 314
+	rotate: 90
+collar_01
+	bounds: 1423, 297, 151, 97
+	offsets: 0, 0, 152, 98
+collar_02
+	bounds: 1286, 602, 335, 219
+	offsets: 0, 0, 335, 220
+ear_01
+	bounds: 688, 1100, 58, 63
+	offsets: 1, 1, 60, 64
+faceshadow_01
+	bounds: 1791, 570, 219, 189
+	offsets: 0, 29, 219, 218
+hair_01
+	bounds: 781, 177, 106, 185
+	offsets: 0, 0, 107, 185
+hair_02
+	bounds: 1356, 992, 35, 87
+hair_03
+	bounds: 466, 252, 79, 263
+	offsets: 1, 0, 80, 264
+	rotate: 90
+hair_04
+	bounds: 53, 247, 80, 201
+	offsets: 0, 2, 81, 204
+hair_05
+	bounds: 1797, 1305, 51, 206
+	offsets: 1, 0, 52, 206
+hair_06
+	bounds: 2, 203, 35, 211
+	offsets: 2, 0, 38, 213
+hair_07
+	bounds: 271, 704, 109, 170
+	offsets: 0, 1, 110, 171
+hair_08
+	bounds: 602, 276, 65, 226
+	offsets: 1, 0, 67, 228
+	rotate: 90
+hair_09
+	bounds: 1672, 881, 62, 116
+	offsets: 0, 1, 63, 117
+hair_10
+	bounds: 1952, 1229, 46, 72
+	offsets: 0, 1, 47, 74
+hair_11
+	bounds: 1013, 268, 78, 182
+	offsets: 0, 1, 79, 184
+	rotate: 90
+hair_12
+	bounds: 902, 1916, 131, 368
+	offsets: 1, 4, 132, 373
+	rotate: 90
+hair_13
+	bounds: 1557, 217, 139, 181
+	offsets: 0, 1, 139, 182
+hair_14
+	bounds: 2, 361, 95, 207
+	offsets: 1, 1, 96, 209
+hair_15
+	bounds: 1010, 865, 43, 132
+	offsets: 1, 0, 44, 133
+hair_16
+	bounds: 917, 287, 79, 250
+	offsets: 0, 0, 81, 250
+	rotate: 90
+hair_17
+	bounds: 1855, 328, 191, 201
+	offsets: 1, 50, 206, 252
+hair_18
+	bounds: 1334, 504, 85, 135
+hair_19
+	bounds: 695, 348, 184, 194
+	offsets: 0, 0, 191, 195
+hair_20
+	bounds: 1576, 350, 96, 244
+	offsets: 1, 0, 97, 244
+	rotate: 90
+hair_21
+	bounds: 575, 1989, 58, 289
+	offsets: 1, 3, 62, 293
+	rotate: 90
+hair_22
+	bounds: 1246, 1629, 100, 155
+	offsets: 1, 1, 101, 157
+hair_23
+	bounds: 1036, 1874, 49, 34
+hair_24
+	bounds: 2, 1827, 92, 221
+	offsets: 0, 1, 93, 222
+hair_25
+	bounds: 1491, 408, 103, 213
+	offsets: 3, 0, 107, 214
+	rotate: 90
+hair_26
+	bounds: 1967, 1028, 79, 172
+	offsets: 0, 1, 80, 173
+hair_27
+	bounds: 944, 2009, 42, 38
+	offsets: 0, 0, 42, 39
+hair_28
+	bounds: 1968, 1198, 78, 230
+	offsets: 0, 1, 79, 232
+hair_29
+	bounds: 401, 327, 508, 628
+	offsets: 0, 0, 509, 628
+	rotate: 90
+hair_31
+	bounds: 1065, 306, 173, 259
+	offsets: 0, 0, 175, 261
+hair_32
+	bounds: 1229, 314, 96, 329
+	offsets: 0, 0, 97, 330
+	rotate: 90
+hair_33
+	bounds: 1151, 191, 160, 277
+	offsets: 0, 0, 160, 278
+	rotate: 90
+hair_34
+	bounds: 1592, 510, 78, 210
+	rotate: 90
+hair_35
+	bounds: 503, 942, 78, 150
+	offsets: 2, 0, 80, 150
+hair_36
+	bounds: 1111, 256, 283, 250
+	rotate: 270
+hair_37
+	bounds: 1191, 173, 153, 231
+	offsets: 0, 0, 153, 232
+	rotate: 90
+hair_38
+	bounds: 1804, 167, 177, 241
+	offsets: 0, 0, 177, 243
+	rotate: 270
+hair_39
+	bounds: 1763, 1625, 35, 98
+	offsets: 0, 0, 35, 100
+hair_40
+	bounds: 2, 1925, 23, 122
+	offsets: 0, 0, 24, 122
+hair_41
+	bounds: 1151, 1275, 71, 117
+	offsets: 0, 56, 71, 173
+hair_42
+	bounds: 802, 208, 63, 185
+hair_43
+	bounds: 859, 348, 129, 289
+	offsets: 1, 1, 130, 291
+	rotate: 90
+hair_44
+	bounds: 660, 1942, 78, 242
+	offsets: 0, 1, 79, 244
+	rotate: 90
+hair_45
+	bounds: 1866, 976, 99, 108
+	offsets: 0, 47, 100, 203
+hair_47
+	bounds: 815, 205, 118, 195
+	offsets: 0, 1, 119, 196
+hair_48
+	bounds: 907, 491, 157, 247
+hair_49
+	bounds: 522, 213, 140, 114
+hair_50
+	bounds: 2016, 983, 30, 109
+	offsets: 1, 0, 32, 109
+hair_51
+	bounds: 855, 325, 329, 332
+hair_53
+	bounds: 2, 187, 229, 313
+	offsets: 0, 0, 229, 314
+	rotate: 270
+hair_54
+	bounds: 1606, 297, 195, 378
+	offsets: 1, 0, 197, 379
+	rotate: 270
+hair_56
+	bounds: 1372, 405, 128, 407
+	offsets: 1, 3, 130, 410
+	rotate: 90
+hair_58
+	bounds: 114, 297, 152, 275
+	rotate: 90
+hair_59
+	bounds: 111, 190, 217, 258
+	offsets: 0, 0, 217, 259
+	rotate: 90
+hair_60
+	bounds: 1460, 495, 139, 423
+	offsets: 1, 1, 141, 425
+	rotate: 90
+hair_61
+	bounds: 1257, 1591, 44, 79
+	offsets: 0, 0, 45, 80
+hair_63
+	bounds: 1261, 382, 232, 370
+	offsets: 0, 0, 233, 371
+	rotate: 90
+hair_64
+	bounds: 2, 364, 180, 419
+	offsets: 1, 0, 182, 419
+hair_65
+	bounds: 1757, 1392, 240, 385
+	offsets: 0, 0, 241, 386
+hair_66
+	bounds: 1693, 198, 188, 293
+	offsets: 1, 0, 189, 293
+	rotate: 270
+hair_67
+	bounds: 853, 302, 141, 249
+	offsets: 2, 0, 157, 249
+	rotate: 90
+hair_67_0
+	bounds: 1982, 319, 64, 155
+	offsets: 1, 1, 66, 157
+hair_68
+	bounds: 344, 418, 162, 287
+	offsets: 0, 1, 162, 288
+	rotate: 90
+halo_01
+	bounds: 2, 512, 332, 475
+	offsets: 0, 1, 335, 476
+	rotate: 180
+head_01
+	bounds: 604, 582, 220, 254
+	offsets: 0, 1, 221, 256
+leg_01
+	bounds: 1749, 1763, 283, 253
+	rotate: 90
+mask_01
+	bounds: 1847, 1055, 135, 366
+	offsets: 1, 0, 136, 366
+mask_02
+	bounds: 283, 211, 53, 166
+	offsets: 0, 0, 54, 167
+mask_03
+	bounds: 1141, 346, 60, 140
+mask_04
+	bounds: 1217, 1326, 54, 97
+	offsets: 0, 0, 54, 98
+mask_05
+	bounds: 1613, 1330, 64, 52
+	offsets: 0, 0, 64, 53
+mask_06
+	bounds: 1703, 269, 201, 262
+	offsets: 1, 1, 203, 264
+	rotate: 270
+mask_08
+	bounds: 311, 229, 221, 156
+mouse_01
+	bounds: 714, 1985, 39, 17
+	offsets: 1, 0, 40, 17
+mouse_02
+	bounds: 869, 1921, 36, 25
+	offsets: 0, 1, 36, 27
+mouse_03
+	bounds: 634, 2009, 23, 13
+mouse_04
+	bounds: 856, 2023, 21, 24
+	offsets: 0, 0, 21, 26
+neck_01
+	bounds: 586, 453, 114, 149
+nose_01
+	bounds: 17, 2023, 15, 23
+tail_01
+	bounds: 1027, 975, 919, 388
+	rotate: 180
+tail_02
+	bounds: 357, 761, 343, 335
+tail_03
+	bounds: 309, 534, 237, 246
+torso_01
+	bounds: 1253, 1373, 319, 316
+	offsets: 6, 1, 325, 320
+torso_02
+	bounds: 1538, 635, 253, 185
+	offsets: 0, 0, 255, 186
+torso_03
+	bounds: 1780, 474, 266, 149
+	offsets: 0, 0, 267, 150
+torso_04
+	bounds: 1065, 537, 318, 88
+	offsets: 0, 0, 318, 89
+
+Wakamo_home2.png
+	size: 1024, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/Background
+	bounds: 2, 260, 1000, 742

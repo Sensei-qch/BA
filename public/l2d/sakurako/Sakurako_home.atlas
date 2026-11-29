@@ -1,0 +1,517 @@
+Sakurako_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+F hair_23
+	bounds: 1275, 1383, 218, 362
+	offsets: 5, 9, 225, 377
+F_hair_01
+	bounds: 57, 175, 165, 323
+	offsets: 0, 4, 169, 329
+	rotate: 90
+F_hair_02
+	bounds: 844, 212, 175, 285
+	offsets: 3, 3, 182, 291
+	rotate: 90
+F_hair_03
+	bounds: 864, 46, 167, 257
+	offsets: 0, 2, 170, 259
+	rotate: 90
+F_hair_04
+	bounds: 438, 80, 177, 234
+	offsets: 6, 5, 187, 243
+F_hair_05
+	bounds: 1690, 1026, 89, 211
+	offsets: 0, 1, 94, 212
+	rotate: 90
+F_hair_06
+	bounds: 2, 4, 152, 317
+	offsets: 4, 3, 160, 324
+	rotate: 90
+F_hair_07
+	bounds: 604, 94, 132, 269
+	offsets: 4, 4, 140, 277
+	rotate: 90
+F_hair_08
+	bounds: 585, 45, 132, 338
+	offsets: 0, 2, 136, 340
+	rotate: 90
+F_hair_09
+	bounds: 714, 380, 268, 534
+	offsets: 0, 3, 272, 537
+	rotate: 90
+F_hair_10
+	bounds: 887, 345, 83, 411
+	offsets: 2, 2, 89, 414
+	rotate: 90
+F_hair_12
+	bounds: 2, 368, 376, 795
+	offsets: 0, 1, 381, 799
+	rotate: 90
+F_hair_13
+	bounds: 2, 314, 363, 854
+	offsets: 0, 0, 366, 859
+	rotate: 90
+F_hair_14
+	bounds: 789, 273, 213, 612
+	offsets: 1, 1, 218, 613
+	rotate: 90
+F_hair_15
+	bounds: 1899, 629, 112, 161
+	offsets: 3, 2, 117, 166
+F_hair_16
+	bounds: 1227, 177, 97, 406
+	offsets: 3, 0, 104, 406
+	rotate: 90
+F_hair_17
+	bounds: 2, 372, 223, 275
+	offsets: 4, 3, 231, 279
+	rotate: 270
+F_hair_18
+	bounds: 1217, 556, 114, 258
+	offsets: 4, 2, 121, 265
+	rotate: 270
+F_hair_19
+	bounds: 1153, 66, 134, 242
+	offsets: 3, 3, 142, 247
+	rotate: 270
+F_hair_20
+	bounds: 465, 1167, 132, 156
+	offsets: 3, 4, 139, 163
+F_hair_21
+	bounds: 560, 1014, 165, 166
+	offsets: 4, 5, 177, 176
+F_hair_22
+	bounds: 1523, 1273, 141, 148
+	offsets: 3, 4, 146, 155
+L_T_eyebrows_01
+	bounds: 366, 839, 117, 70
+	offsets: 1, 4, 122, 77
+L_T_eyebrows_02
+	bounds: 469, 1012, 88, 84
+	offsets: 2, 4, 93, 91
+L_T_eyebrows_03
+	bounds: 296, 845, 121, 63
+	offsets: 1, 0, 124, 64
+L_b_eye_p
+	bounds: 934, 1728, 18, 16
+	offsets: 2, 3, 23, 22
+L_b_eye_p_side
+	bounds: 1371, 1728, 17, 17
+	offsets: 3, 2, 23, 22
+L_eye
+	bounds: 1277, 1354, 56, 56
+	offsets: 4, 4, 65, 65
+L_eye cover
+	bounds: 1201, 983, 103, 104
+	offsets: 13, 15, 130, 119
+L_eye highlight
+	bounds: 227, 1729, 18, 17
+	offsets: 3, 3, 24, 23
+L_eye highlight_glow
+	bounds: 392, 1719, 28, 26
+	offsets: 0, 0, 28, 28
+L_eye highlight_glow_side
+	bounds: 128, 1722, 26, 24
+	offsets: 1, 1, 28, 27
+L_eye highlight_side
+	bounds: 869, 1726, 20, 19
+	offsets: 2, 2, 24, 23
+L_eye_p
+	bounds: 1322, 1699, 22, 22
+	offsets: 2, 1, 26, 25
+L_eye_p_side
+	bounds: 519, 1722, 23, 22
+	offsets: 1, 1, 25, 25
+L_eye_side
+	bounds: 938, 1502, 52, 46
+	offsets: 5, 5, 63, 56
+L_eyebrows_01
+	bounds: 1878, 64, 99, 102
+	offsets: 4, 4, 107, 110
+L_eyebrows_02
+	bounds: 2, 991, 99, 88
+	offsets: 3, 3, 106, 95
+L_eyebrows_03
+	bounds: 1921, 166, 107, 97
+	offsets: 4, 2, 115, 104
+L_eyebrows_04
+	bounds: 99, 951, 112, 71
+	offsets: 4, 3, 121, 78
+L_eyewhite
+	bounds: 411, 1635, 124, 111
+	offsets: 0, 0, 124, 112
+L_forearm
+	bounds: 2, 891, 409, 505
+	rotate: 270
+L_upperarm
+	bounds: 1367, 891, 382, 515
+	offsets: 2, 0, 387, 515
+R_T_eyebrows_01
+	bounds: 5, 1287, 53, 23
+	offsets: 4, 4, 61, 32
+R_T_eyebrows_02
+	bounds: 700, 1210, 60, 16
+	offsets: 5, 3, 68, 24
+R_T_eyebrows_03
+	bounds: 2, 1579, 47, 40
+	offsets: 4, 3, 54, 47
+R_b_eye_p
+	bounds: 416, 1734, 14, 11
+	offsets: 3, 4, 20, 19
+R_b_eye_p_side
+	bounds: 812, 1734, 14, 11
+	offsets: 3, 4, 20, 19
+R_eye
+	bounds: 610, 1715, 46, 31
+	offsets: 5, 4, 56, 40
+R_eye cover
+	bounds: 1916, 1687, 88, 58
+	offsets: 0, 3, 90, 63
+R_eye highlight
+	bounds: 1555, 1732, 15, 12
+	offsets: 3, 4, 22, 19
+R_eye highlight_glow
+	bounds: 69, 1728, 21, 17
+	offsets: 3, 3, 26, 23
+R_eye highlight_glow_side
+	bounds: 993, 1731, 20, 15
+	offsets: 3, 4, 25, 23
+R_eye highlight_side
+	bounds: 539, 1733, 16, 12
+	offsets: 3, 3, 22, 19
+R_eye_p
+	bounds: 2, 1731, 18, 15
+	offsets: 2, 3, 23, 21
+R_eye_p_side
+	bounds: 605, 1731, 18, 15
+	offsets: 2, 3, 22, 20
+R_eye_side
+	bounds: 946, 1717, 46, 28
+	offsets: 5, 5, 56, 38
+R_eyebrows_01
+	bounds: 1498, 861, 78, 52
+	offsets: 3, 4, 85, 61
+R_eyebrows_02
+	bounds: 1674, 1125, 60, 37
+	offsets: 3, 5, 67, 47
+R_eyebrows_03
+	bounds: 1288, 1090, 73, 52
+	offsets: 5, 5, 82, 61
+R_eyebrows_04
+	bounds: 1275, 1059, 58, 40
+	offsets: 4, 4, 67, 52
+R_eyewhite
+	bounds: 523, 1681, 87, 64
+	offsets: 2, 3, 90, 70
+R_forearm
+	bounds: 1372, 239, 210, 121
+	offsets: 3, 5, 214, 128
+R_forearm frill_01
+	bounds: 1767, 66, 110, 158
+	offsets: 4, 4, 118, 165
+R_forearm frill_02
+	bounds: 1948, 1009, 99, 157
+	offsets: 4, 4, 107, 164
+R_side hair_01
+	bounds: 2, 78, 189, 229
+	offsets: 5, 3, 197, 236
+	rotate: 270
+R_side hair_02
+	bounds: 320, 515, 121, 184
+	offsets: 3, 5, 127, 194
+R_side hair_03
+	bounds: 1719, 84, 201, 292
+	offsets: 4, 1, 207, 296
+	rotate: 90
+R_side hair_04
+	bounds: 860, 66, 228, 335
+	offsets: 3, 3, 235, 342
+	rotate: 270
+R_side hair_05
+	bounds: 2, 78, 271, 415
+	offsets: 3, 0, 274, 417
+	rotate: 270
+R_side hair_06
+	bounds: 1368, 1440, 116, 295
+	offsets: 4, 0, 121, 298
+R_side hair_07
+	bounds: 2, 250, 132, 570
+	offsets: 2, 1, 136, 572
+	rotate: 90
+R_side hair_08
+	bounds: 1733, 1061, 313, 631
+R_upperarm
+	bounds: 1654, 484, 249, 309
+	offsets: 2, 0, 251, 313
+back hair_01
+	bounds: 981, 422, 317, 545
+	rotate: 270
+back hair_02
+	bounds: 487, 853, 539, 668
+	rotate: 180
+breast
+	bounds: 480, 1270, 460, 476
+	offsets: 3, 3, 465, 483
+button_01
+	bounds: 1757, 1469, 66, 91
+	offsets: 1, 0, 67, 91
+button_02
+	bounds: 1459, 1656, 63, 89
+	offsets: 2, 1, 67, 91
+button_03
+	bounds: 1859, 1654, 62, 90
+	offsets: 2, 0, 67, 91
+button_04
+	bounds: 125, 1657, 63, 88
+	offsets: 1, 1, 66, 91
+candle
+	bounds: 420, 1226, 133, 211
+	offsets: 2, 2, 137, 215
+candle fire_01
+	bounds: 446, 1571, 35, 75
+	offsets: 8, 6, 50, 86
+candle fire_02
+	bounds: 287, 553, 55, 163
+	offsets: 38, 8, 100, 178
+candle fire_glow
+	bounds: 1679, 91, 131, 136
+	offsets: 0, 6, 131, 147
+candle holder_01
+	bounds: 1687, 1031, 79, 44
+	offsets: 5, 3, 87, 52
+candle holder_02
+	bounds: 655, 773, 90, 79
+	offsets: 0, 4, 94, 85
+candle holder_02_glow
+	bounds: 503, 773, 90, 79
+	offsets: 0, 4, 94, 85
+candle holder_03
+	bounds: 1494, 370, 248, 184
+	offsets: 1, 2, 253, 188
+	rotate: 90
+candle_glow
+	bounds: 1127, 137, 133, 211
+	offsets: 2, 2, 137, 215
+	rotate: 90
+eye makeup_close
+	bounds: 2011, 1618, 34, 33
+	offsets: 4, 4, 42, 57
+eye makeup_open
+	bounds: 2, 1641, 15, 44
+	offsets: 4, 3, 23, 50
+face
+	bounds: 2, 1199, 495, 547
+	offsets: 0, 3, 498, 552
+flush_01
+	bounds: 2, 1024, 154, 115
+flush_02
+	bounds: 56, 558, 236, 187
+	offsets: 3, 0, 239, 187
+gold button_01
+	bounds: 1982, 1648, 64, 72
+	offsets: 3, 3, 68, 77
+gold button_02
+	bounds: 715, 1221, 55, 60
+	offsets: 2, 2, 57, 63
+hair acc
+	bounds: 2, 1598, 136, 147
+	offsets: 2, 2, 139, 152
+hair shadow
+	bounds: 907, 1649, 20, 42
+	offsets: 3, 5, 27, 52
+hair shaodw_01
+	bounds: 622, 190, 143, 267
+	offsets: 4, 2, 152, 270
+	rotate: 90
+halo
+	bounds: 1222, 598, 440, 251
+	offsets: 8, 0, 451, 251
+	rotate: 180
+hand
+	bounds: 807, 562, 175, 166
+	offsets: 0, 0, 178, 170
+middle finger_01
+	bounds: 743, 1244, 56, 47
+	offsets: 3, 4, 62, 54
+middle finger_02
+	bounds: 376, 1210, 57, 37
+	offsets: 3, 5, 64, 46
+middle finger_03
+	bounds: 186, 1717, 42, 29
+	offsets: 3, 4, 49, 37
+mouse_01
+	bounds: 1695, 1359, 49, 31
+	offsets: 3, 4, 56, 38
+mouse_01_Open
+	bounds: 1714, 1452, 48, 32
+	offsets: 4, 5, 56, 41
+mouse_02
+	bounds: 783, 1724, 33, 21
+	offsets: 5, 4, 42, 29
+mouse_02_Open
+	bounds: 1521, 1724, 38, 21
+	offsets: 4, 5, 46, 31
+mouse_03
+	bounds: 2, 1295, 49, 31
+	offsets: 4, 4, 56, 38
+mouse_03_Open
+	bounds: 471, 1710, 49, 35
+	offsets: 4, 4, 57, 42
+neck
+	bounds: 465, 1057, 242, 225
+	offsets: 2, 3, 244, 231
+nose
+	bounds: 245, 1734, 17, 11
+	offsets: 3, 3, 23, 16
+nose shadow
+	bounds: 1859, 1715, 23, 30
+	offsets: 4, 4, 34, 37
+pinky_01
+	bounds: 2007, 1702, 38, 44
+	offsets: 3, 4, 44, 52
+pinky_02
+	bounds: 1277, 1322, 62, 33
+	offsets: 5, 3, 71, 40
+pinky_03
+	bounds: 1472, 1645, 28, 19
+	offsets: 4, 4, 36, 28
+point finger_01
+	bounds: 1281, 1287, 57, 35
+	offsets: 4, 5, 65, 44
+point finger_02
+	bounds: 1445, 1611, 38, 45
+	offsets: 4, 3, 47, 52
+ribbon shadow_01
+	bounds: 883, 951, 74, 126
+	offsets: 4, 12, 80, 140
+ribbon shadow_02
+	bounds: 1336, 1704, 41, 41
+	offsets: 4, 2, 47, 44
+ribbon shadow_03
+	bounds: 253, 197, 81, 231
+	offsets: 2, 2, 86, 235
+	rotate: 90
+ribbon shadow_04
+	bounds: 1278, 1661, 60, 84
+	offsets: 3, 4, 67, 91
+ribbon shadow_05
+	bounds: 755, 507, 212, 167
+	offsets: 4, 3, 218, 172
+	rotate: 180
+ribbon_01
+	bounds: 1689, 231, 130, 357
+	offsets: 5, 2, 138, 362
+	rotate: 90
+ribbon_02
+	bounds: 1312, 884, 96, 298
+	offsets: 4, 4, 103, 305
+ribbon_03
+	bounds: 515, 451, 103, 254
+	offsets: 4, 4, 109, 262
+	rotate: 90
+ribbon_04
+	bounds: 1426, 94, 225, 296
+	offsets: 5, 3, 235, 302
+	rotate: 90
+ring finger_01
+	bounds: 1023, 1309, 45, 52
+	offsets: 3, 3, 52, 59
+ring finger_02
+	bounds: 524, 1316, 66, 43
+	offsets: 4, 4, 74, 50
+ring finger_03
+	bounds: 92, 1643, 33, 19
+	offsets: 4, 5, 41, 28
+scarf
+	bounds: 351, 465, 359, 361
+	offsets: 4, 6, 363, 372
+	rotate: 270
+skirt
+	bounds: 920, 1087, 658, 356
+	offsets: 2, 0, 660, 356
+	rotate: 90
+thumb_01
+	bounds: 663, 1226, 59, 44
+	offsets: 2, 3, 65, 50
+thumb_02
+	bounds: 822, 1672, 83, 73
+	offsets: 1, 4, 88, 81
+thumb_03
+	bounds: 1660, 1386, 117, 81
+	offsets: 1, 2, 121, 87
+torso
+	bounds: 1571, 769, 259, 475
+	offsets: 1, 1, 260, 476
+	rotate: 270
+veil_01
+	bounds: 920, 804, 502, 465
+	offsets: 0, 4, 506, 470
+	rotate: 90
+veil_02
+	bounds: 1584, 237, 462, 495
+	offsets: 1, 0, 464, 495
+	rotate: 180
+veil_03
+	bounds: 1727, 295, 319, 160
+	offsets: 2, 0, 321, 163
+	rotate: 180
+veil_04
+	bounds: 691, 634, 540, 320
+	offsets: 4, 10, 547, 332
+	rotate: 180
+veil_05
+	bounds: 894, 1686, 51, 59
+	offsets: 4, 4, 56, 65
+veil_06
+	bounds: 2, 694, 313, 589
+	rotate: 270
+veil_07
+	bounds: 1275, 1142, 582, 603
+	offsets: 1, 0, 583, 603
+wrist
+	bounds: 1920, 449, 127, 101
+	offsets: 4, 3, 134, 106
+
+Sakurako_home2.png
+	size: 1024, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+00/fx_dark_02
+	bounds: 2, 3, 922, 821
+	offsets: 121, 28, 1123, 1007
+
+Sakurako_home3.png
+	size: 1024, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/BG fx
+	bounds: 2, 90, 502, 368
+	offsets: 69, 130, 673, 611
+	rotate: 180
+01/FX_candle light_01
+	bounds: 2, 442, 462, 439
+01/FX_fog_source_02
+	bounds: 736, 564, 286, 227
+	offsets: 1, 2, 287, 229
+	rotate: 270
+01/moon light_01
+	bounds: 773, 323, 169, 239
+01/moon light_02
+	bounds: 590, 3, 148, 340
+	rotate: 90
+01/moon light_03
+	bounds: 643, 102, 229, 460
+01/moon light_04
+	bounds: 536, 412, 235, 469
+	offsets: 2, 0, 237, 469
+	rotate: 180
+01/moon light_05
+	bounds: 508, 40, 167, 364
+	rotate: 180
+01/moon light_06
+	bounds: 406, 214, 231, 558
+	offsets: 0, 0, 233, 558

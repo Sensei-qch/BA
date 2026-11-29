@@ -8,8 +8,11 @@ const t = computed(() => configs.value?.translate ?? {})
 const lobbies = computed(() => configs.value?.memorialLobbies ?? [])
 const { currentIndex, requestSwitch } = useCharacterSelect()
 
-/** 角色显示名：去掉常见的括号备注，保留学生名 */
-const displayName = (name: string) => name.replace(/\s*[（(].*?[)）]\s*$/, '').trim()
+/** 拆分主名与形态：返回 { main, form }，形态即括号内的备注 */
+const splitName = (name: string) => {
+  const match = name.match(/^(.*?)\s*[（(](.+?)[)）]\s*$/)
+  return match ? { main: match[1].trim(), form: match[2].trim() } : { main: name.trim(), form: '' }
+}
 
 const select = (index: number) => {
   if (index === currentIndex.value) return
@@ -33,7 +36,10 @@ const select = (index: number) => {
         @click="select(index)"
       >
         <span class="char-card__check" aria-hidden="true">✓</span>
-        <span class="char-card__name">{{ displayName(lobby.name) }}</span>
+        <span class="char-card__name">{{ splitName(lobby.name).main }}</span>
+        <span v-if="splitName(lobby.name).form" class="char-card__form">
+          {{ splitName(lobby.name).form }}
+        </span>
         <span v-if="index === currentIndex" class="char-card__current">
           {{ t.settingsCharacterCurrent || '当前' }}
         </span>
@@ -101,6 +107,14 @@ const select = (index: number) => {
 
 .char-card.active .char-card__check {
   opacity: 1;
+}
+
+.char-card__form {
+  font-size: clamp(11px, calc(0.6875 * var(--u)), 100vw);
+  color: #6b7f8d;
+  background: #eef4f8;
+  border-radius: clamp(3px, calc(0.1875 * var(--u)), 100vw);
+  padding: clamp(1px, calc(0.0625 * var(--u)), 100vw) clamp(6px, calc(0.375 * var(--u)), 100vw);
 }
 
 .char-card__current {

@@ -1,0 +1,412 @@
+Eimi_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+L_T_eyebrow_defualt
+	bounds: 1778, 1521, 106, 51
+L_T_eyebrow_irritate
+	bounds: 1213, 1921, 72, 31
+L_T_eyebrow_serious
+	bounds: 434, 1275, 76, 24
+L_T_eyebrow_surprise
+	bounds: 1678, 1456, 70, 40
+L_backhair
+	bounds: 2, 468, 288, 431
+	offsets: 0, 0, 288, 437
+	rotate: 180
+L_bra_01
+	bounds: 1549, 1143, 496, 386
+	rotate: 180
+L_bra_02
+	bounds: 1815, 2016, 35, 31
+L_bra_03
+	bounds: 1331, 2010, 30, 37
+	offsets: 0, 0, 32, 37
+L_bra_04
+	bounds: 1235, 2025, 22, 22
+	offsets: 0, 2, 22, 24
+L_bra_L_lace_01
+	bounds: 1700, 283, 123, 160
+	offsets: 0, 1, 123, 164
+	rotate: 90
+L_bra_L_lace_02
+	bounds: 217, 91, 73, 274
+	rotate: 90
+L_bra_R_lace_01
+	bounds: 1665, 141, 93, 181
+	offsets: 14, 0, 107, 181
+	rotate: 90
+L_bra_R_lace_02
+	bounds: 711, 109, 40, 323
+	rotate: 90
+L_breast
+	bounds: 1342, 738, 269, 339
+	rotate: 90
+L_breast_light
+	bounds: 1690, 1096, 20, 47
+L_breast_shadow
+	bounds: 1499, 1381, 69, 122
+L_coat_forerarm_01
+	bounds: 292, 697, 380, 380
+	rotate: 180
+L_coat_forerarm_02
+	bounds: 1207, 258, 118, 194
+L_coat_forerarm_03
+	bounds: 1159, 1076, 72, 111
+L_coat_front_01
+	bounds: 2, 589, 402, 337
+L_coat_front_02
+	bounds: 269, 328, 221, 256
+L_coat_front_03
+	bounds: 308, 313, 266, 298
+L_coat_upperarm
+	bounds: 1923, 277, 122, 189
+L_ear
+	bounds: 1636, 944, 64, 84
+L_eye_01
+	bounds: 386, 1238, 48, 61
+L_eye_02
+	bounds: 1712, 2031, 10, 15
+L_eye_light_1
+	bounds: 1362, 2035, 14, 11
+L_eye_light_2
+	bounds: 1802, 1872, 23, 16
+L_eyebrow_default
+	bounds: 1371, 45, 105, 76
+L_eyebrow_eyeclose
+	bounds: 2, 1271, 93, 28
+L_eyebrow_irritate
+	bounds: 323, 618, 68, 42
+L_eyebrow_surprise
+	bounds: 282, 956, 70, 52
+L_forerarm
+	bounds: 1065, 1550, 74, 78
+	offsets: 0, 2, 74, 80
+L_hair_01
+	bounds: 136, 182, 93, 267
+	offsets: 8, 20, 101, 288
+	rotate: 90
+L_hair_02
+	bounds: 571, 226, 240, 460
+	offsets: 0, 0, 242, 460
+	rotate: 90
+L_hair_03
+	bounds: 188, 52, 147, 325
+	rotate: 90
+L_hand
+	bounds: 1258, 1944, 72, 102
+L_hand_index_01
+	bounds: 1951, 197, 95, 53
+L_hand_index_02
+	bounds: 1684, 1994, 30, 52
+L_hand_index_03
+	bounds: 1498, 1233, 46, 43
+L_hand_middle,ring,pinky
+	bounds: 766, 311, 93, 110
+L_hand_thumb_01
+	bounds: 1611, 1008, 89, 145
+L_hand_thumb_02
+	bounds: 792, 1248, 69, 51
+L_hand_thumb_03
+	bounds: 1154, 1787, 41, 19
+L_hanger_01
+	bounds: 1036, 20, 354, 280
+L_shirts_forerarm_01
+	bounds: 697, 1159, 118, 141
+	offsets: 0, 0, 118, 142
+L_shirts_forerarm_02
+	bounds: 1576, 1322, 63, 93
+L_shirts_shirtband
+	bounds: 417, 457, 99, 116
+	offsets: 0, 0, 99, 119
+L_thigh
+	bounds: 1065, 1907, 210, 140
+	offsets: 0, 0, 213, 222
+L_upperaram
+	bounds: 747, 501, 350, 180
+L_upperarm
+	bounds: 1874, 1687, 166, 360
+L_zipper_01
+	bounds: 723, 1082, 24, 98
+L_zipper_02
+	bounds: 1065, 1959, 14, 27
+L_zipper_shadow
+	bounds: 1863, 1905, 23, 66
+R_T_eyebrow_defualt
+	bounds: 1767, 1460, 86, 17
+R_T_eyebrow_irritate
+	bounds: 1149, 1871, 58, 12
+R_T_eyebrow_serious
+	bounds: 1144, 1780, 57, 7
+R_T_eyebrow_surprise
+	bounds: 1778, 1451, 59, 16
+R_backhair
+	bounds: 1377, 544, 199, 494
+	rotate: 90
+R_bra_01
+	bounds: 1143, 854, 467, 384
+R_bra_02
+	bounds: 567, 261, 353, 269
+	offsets: 0, 0, 361, 269
+R_bra_L_lace_01
+	bounds: 1027, 450, 129, 174
+	rotate: 90
+R_bra_L_lace_02
+	bounds: 30, 659, 197, 215
+R_bra_R_lace_01
+	bounds: 1629, 37, 102, 178
+	rotate: 90
+R_bra_R_lace_02
+	bounds: 1105, 536, 142, 217
+	rotate: 90
+R_bra_ribbon
+	bounds: 1888, 1150, 66, 59
+R_breast
+	bounds: 418, 935, 315, 364
+R_coat_forearm_01
+	bounds: 1391, 410, 241, 264
+R_coat_forearm_02
+	bounds: 1327, 296, 141, 203
+R_coat_forearm_03
+	bounds: 1560, 710, 149, 72
+R_coat_front_01
+	bounds: 1042, 392, 338, 364
+	offsets: 0, 0, 340, 364
+	rotate: 270
+R_coat_front_02_1
+	bounds: 2, 200, 502, 508
+R_coat_front_02_2
+	bounds: 1172, 877, 71, 67
+R_coat_front_03
+	bounds: 1371, 70, 190, 180
+R_coat_front_04
+	bounds: 622, 384, 167, 225
+	rotate: 90
+R_coat_front_belt_01
+	bounds: 288, 292, 203, 185
+R_coat_front_belt_02
+	bounds: 2, 53, 127, 223
+	rotate: 90
+R_coat_upperarm
+	bounds: 1065, 1619, 215, 156
+R_ear
+	bounds: 361, 653, 40, 89
+R_eye_01
+	bounds: 1065, 1746, 38, 62
+R_eye_02
+	bounds: 1672, 2017, 8, 14
+R_eye_light_1
+	bounds: 1851, 2007, 14, 11
+R_eye_light_2
+	bounds: 1140, 1891, 24, 16
+R_eyebrow_default
+	bounds: 476, 54, 81, 76
+R_eyebrow_eyeclose
+	bounds: 859, 1269, 71, 31
+	offsets: 0, 0, 74, 58
+R_eyebrow_irritate
+	bounds: 1683, 862, 55, 40
+R_eyebrow_surprise
+	bounds: 250, 842, 54, 52
+R_forearm
+	bounds: 1898, 1501, 137, 102
+R_hair_01
+	bounds: 704, 132, 125, 259
+	offsets: 4, 0, 129, 259
+	rotate: 90
+R_hair_02
+	bounds: 1524, 150, 183, 397
+	offsets: 0, 3, 183, 400
+	rotate: 270
+R_hair_03
+	bounds: 117, 46, 184, 357
+	offsets: 0, 0, 184, 359
+	rotate: 90
+R_hair_04
+	bounds: 883, 57, 67, 275
+	offsets: 0, 0, 79, 288
+	rotate: 90
+R_hand
+	bounds: 2, 177, 127, 169
+	offsets: 0, 5, 127, 174
+R_hand_index_01
+	bounds: 1859, 1425, 24, 58
+R_hand_index_02
+	bounds: 1226, 1097, 33, 53
+R_hand_index_03
+	bounds: 1169, 1880, 64, 37
+	offsets: 2, 0, 66, 37
+R_hand_pinky_01
+	bounds: 1512, 1267, 62, 80
+R_hand_pinky_02
+	bounds: 1141, 1596, 58, 33
+R_hand_ring,middle
+	bounds: 1957, 597, 89, 132
+R_hand_thumb_01
+	bounds: 395, 1031, 60, 86
+R_hand_thumb_02
+	bounds: 1992, 1426, 50, 73
+R_hanger_01
+	bounds: 1553, 48, 382, 273
+R_hanger_022
+	bounds: 647, 1267, 67, 32
+R_shirts_forearm_01
+	bounds: 1282, 66, 72, 102
+R_shirts_forearm_02
+	bounds: 1957, 1108, 89, 122
+R_shirts_shirtband
+	bounds: 1148, 242, 71, 160
+R_thigh
+	bounds: 810, 714, 258, 360
+	offsets: 0, 0, 265, 382
+	rotate: 90
+R_zipper_01
+	bounds: 115, 267, 48, 96
+R_zipper_02
+	bounds: 1852, 2020, 18, 27
+R_zipper_shadow
+	bounds: 2009, 1981, 34, 66
+backhead_01
+	bounds: 1701, 629, 344, 350
+	offsets: 0, 0, 344, 355
+backhead_02
+	bounds: 1705, 860, 293, 340
+	rotate: 90
+belt_01
+	bounds: 1033, 207, 280, 309
+	offsets: 3, 3, 283, 312
+belt_02
+	bounds: 824, 913, 37, 59
+belt_03
+	bounds: 678, 518, 95, 81
+	offsets: 0, 23, 112, 104
+belt_04
+	bounds: 1934, 1601, 26, 44
+belt_IDcard
+	bounds: 573, 115, 119, 110
+coat_back
+	bounds: 1065, 1416, 882, 630
+eyelid_full_1
+	bounds: 1415, 978, 69, 76
+eyelid_full_2
+	bounds: 1827, 1824, 58, 76
+eyelid_halfclose_1
+	bounds: 637, 870, 69, 76
+eyelid_halfclose_2
+	bounds: 1865, 785, 58, 76
+eyes_back_1
+	bounds: 2, 936, 69, 76
+eyes_back_2
+	bounds: 2, 544, 58, 76
+face
+	bounds: 2, 965, 334, 420
+	rotate: 90
+flush_color
+	bounds: 1680, 759, 181, 100
+flush_line
+	bounds: 1172, 814, 130, 45
+fronthair_01
+	bounds: 1634, 309, 125, 240
+	offsets: 0, 2, 125, 243
+fronthair_02
+	bounds: 931, 171, 132, 232
+	offsets: 0, 0, 132, 233
+fronthair_03
+	bounds: 501, 53, 162, 259
+fronthair_04
+	bounds: 811, 682, 71, 242
+	offsets: 85, 0, 156, 242
+	rotate: 90
+fronthair_05
+	bounds: 1407, 220, 193, 525
+	offsets: 0, 0, 212, 525
+	rotate: 90
+fronthair_07
+	bounds: 1746, 1472, 150, 73
+hair accessory_01
+	bounds: 667, 735, 39, 122
+hair accessory_02
+	bounds: 1329, 101, 86, 120
+	offsets: 0, 0, 86, 121
+hair shadow_01
+	bounds: 2, 102, 37, 107
+hair shadow_02'
+	bounds: 699, 275, 66, 120
+	offsets: 0, 3, 66, 123
+hair shadow_03
+	bounds: 1962, 1556, 83, 138
+	offsets: 0, 2, 83, 140
+hair shadow_04
+	bounds: 239, 599, 27, 79
+hair shadow_05
+	bounds: 1993, 1874, 48, 172
+halo
+	bounds: 1762, 422, 284, 163
+halo_light
+	bounds: 1037, 616, 303, 181
+headset_left
+	bounds: 1716, 1889, 150, 158
+	offsets: 0, 2, 150, 160
+headset_line_01
+	bounds: 765, 752, 136, 103
+headset_line_02
+	bounds: 693, 64, 60, 160
+headset_mid
+	bounds: 1090, 136, 264, 201
+headset_right
+	bounds: 2, 343, 128, 177
+mouth_default_a
+	bounds: 1664, 2033, 17, 14
+mouth_default_base
+	bounds: 1378, 2038, 17, 9
+mouth_irritate_a
+	bounds: 1721, 2041, 12, 5
+mouth_irritate_base
+	bounds: 1233, 2043, 11, 4
+neck
+	bounds: 499, 420, 165, 197
+	offsets: 7, 0, 172, 197
+nose
+	bounds: 2034, 2028, 10, 19
+shirts_01
+	bounds: 396, 559, 440, 451
+	offsets: 0, 0, 450, 451
+	rotate: 180
+shirts_02
+	bounds: 132, 262, 198, 158
+shirts_03
+	bounds: 81, 882, 81, 228
+	rotate: 90
+shirts_04
+	bounds: 1470, 277, 199, 144
+skirt
+	bounds: 741, 948, 423, 353
+sweat
+	bounds: 1322, 2037, 8, 10
+tie_01
+	bounds: 1880, 52, 166, 213
+tie_02
+	bounds: 1109, 202, 73, 84
+tie_03
+	bounds: 1065, 1773, 108, 127
+tie_04
+	bounds: 1919, 63, 110, 98
+	offsets: 0, 0, 113, 98
+tie_shadow
+	bounds: 761, 276, 53, 114
+toplight
+	bounds: 2, 1301, 1062, 746
+torso
+	bounds: 1065, 1152, 482, 505
+	offsets: 24, 6, 506, 511
+white
+	bounds: 1259, 2044, 3, 2
+
+Eimi_home2.png
+	size: 1024, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/back
+	bounds: 2, 296, 983, 691

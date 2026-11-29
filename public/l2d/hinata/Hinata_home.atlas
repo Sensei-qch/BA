@@ -1,0 +1,453 @@
+Hinata_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+L_T_eyeblow_calm smile
+	bounds: 2, 1597, 34, 9
+	offsets: 2, 1, 38, 12
+L_T_eyeblow_default
+	bounds: 397, 1720, 48, 10
+	offsets: 2, 2, 53, 15
+L_T_eyeblow_difficult
+	bounds: 35, 1940, 34, 8
+	offsets: 2, 1, 38, 11
+L_T_eyeblow_endure
+	bounds: 342, 1529, 34, 17
+	offsets: 2, 1, 37, 19
+L_T_eyeblow_pain
+	bounds: 543, 1912, 47, 10
+	offsets: 2, 1, 53, 13
+L_backhair_01_1
+	bounds: 1939, 1192, 97, 256
+	offsets: 2, 0, 99, 261
+L_backhair_01_2
+	bounds: 80, 1941, 78, 102
+	offsets: 35, 72, 114, 203
+L_backhair_02_blur
+	bounds: 147, 61, 278, 640
+	offsets: 19, 0, 298, 644
+	rotate: 270
+L_backhair_03_blur
+	bounds: 636, 439, 114, 145
+	offsets: 35, 39, 169, 203
+L_calf_blur
+	bounds: 1487, 1286, 420, 386
+	offsets: 0, 0, 427, 386
+	rotate: 90
+L_eye_01
+	bounds: 160, 2013, 23, 34
+	offsets: 2, 1, 27, 37
+L_eye_02
+	bounds: 15, 1604, 9, 12
+	offsets: 1, 1, 11, 15
+L_eye_03
+	bounds: 90, 1988, 5, 7
+	offsets: 3, 2, 11, 11
+L_eye_hightlight
+	bounds: 386, 2035, 12, 9
+	offsets: 6, 2, 21, 14
+L_eye_white
+	bounds: 2, 1908, 35, 42
+	offsets: 1, 5, 38, 54
+L_eyeblow_default
+	bounds: 245, 1492, 42, 42
+	offsets: 1, 0, 44, 43
+L_eyeblow_eyeclose_1
+	bounds: 530, 1167, 62, 52
+	offsets: 0, 1, 63, 53
+L_eyeblow_eyeclose_2
+	bounds: 539, 1901, 43, 36
+	offsets: 0, 0, 44, 37
+L_eyeblow_halfclose
+	bounds: 404, 1076, 59, 58
+	offsets: 1, 0, 61, 60
+L_eyeblow_pain
+	bounds: 680, 1288, 43, 40
+	offsets: 1, 0, 44, 41
+L_eyelid_full
+	bounds: 703, 1858, 38, 54
+L_eyelid_halfclose
+	bounds: 746, 1555, 37, 53
+	offsets: 0, 1, 38, 54
+L_eyelid_pain
+	bounds: 2, 1538, 38, 54
+L_foot_blur
+	bounds: 424, 1626, 203, 188
+	offsets: 2, 2, 206, 190
+L_thigh
+	bounds: 528, 1535, 461, 377
+	offsets: 0, 1, 480, 378
+L_upperarm
+	bounds: 483, 1579, 101, 113
+	offsets: 14, 51, 140, 164
+L_upperarm_cloth_bottom
+	bounds: 394, 1321, 61, 92
+	offsets: 23, 45, 85, 137
+L_upperarm_cloth_front_blur
+	bounds: 2, 778, 329, 496
+	offsets: 62, 1, 391, 498
+L_veil lace_01
+	bounds: 2, 1150, 94, 208
+	offsets: 11, 4, 105, 249
+L_veil_01
+	bounds: 1608, 1476, 220, 413
+	offsets: 1, 2, 221, 417
+L_veil_01_
+	bounds: 1036, 379, 128, 210
+	offsets: 6, 2, 135, 311
+	rotate: 90
+L_veil_02
+	bounds: 75, 210, 75, 114
+	offsets: 22, 133, 99, 336
+L_veil_04
+	bounds: 540, 95, 165, 279
+	offsets: 1, 0, 167, 280
+L_veil_05_blur
+	bounds: 1524, 1678, 174, 82
+	offsets: 0, 2, 188, 101
+M_backhair
+	bounds: 341, 1232, 340, 452
+	offsets: 0, 0, 368, 452
+M_veil_bottom_01
+	bounds: 330, 1054, 75, 145
+	offsets: 42, 156, 259, 393
+M_veil_bottom_02_blur
+	bounds: 1411, 1363, 248, 171
+	offsets: 24, 0, 436, 262
+M_veil_top_1
+	bounds: 2, 84, 299, 231
+	offsets: 0, 2, 314, 234
+M_veil_top_2
+	bounds: 1270, 1874, 111, 109
+	offsets: 12, 8, 125, 117
+R_T_eyeblow_calm smile
+	bounds: 258, 1463, 56, 28
+	offsets: 0, 0, 56, 29
+R_T_eyeblow_default
+	bounds: 727, 1818, 77, 42
+	offsets: 0, 0, 77, 43
+R_T_eyeblow_difficult
+	bounds: 346, 1498, 54, 30
+	offsets: 0, 0, 54, 32
+R_T_eyeblow_endure
+	bounds: 395, 2024, 65, 22
+	offsets: 0, 1, 65, 23
+R_T_eyeblow_pain
+	bounds: 320, 1473, 87, 43
+R_backhair_01
+	bounds: 258, 65, 65, 281
+	offsets: 41, 140, 107, 428
+	rotate: 90
+R_backhair_02
+	bounds: 1212, 67, 195, 543
+	offsets: 0, 1, 196, 545
+	rotate: 90
+R_backhair_03
+	bounds: 1724, 1222, 220, 824
+	offsets: 0, 0, 221, 824
+R_backhair_04
+	bounds: 1568, 251, 145, 441
+	offsets: 0, 18, 146, 461
+	rotate: 270
+R_backhair_05_blur
+	bounds: 391, 254, 413, 474
+	offsets: 0, 2, 413, 476
+	rotate: 90
+R_calf_blur
+	bounds: 907, 63, 322, 430
+	offsets: 0, 1, 324, 433
+R_eye_01
+	bounds: 468, 2012, 33, 35
+	offsets: 2, 2, 37, 39
+R_eye_02
+	bounds: 375, 2036, 11, 11
+	offsets: 1, 2, 14, 15
+R_eye_03
+	bounds: 93, 2040, 6, 6
+	offsets: 2, 3, 11, 12
+R_eye_hightlight
+	bounds: 211, 2038, 12, 10
+	offsets: 2, 2, 16, 14
+R_eye_white
+	bounds: 662, 2002, 55, 45
+	offsets: 1, 6, 57, 57
+R_eyeblow_default
+	bounds: 1085, 1708, 64, 48
+	offsets: 2, 0, 67, 50
+R_eyeblow_eyeclose_1
+	bounds: 1609, 1623, 82, 68
+	offsets: 0, 0, 85, 77
+R_eyeblow_eyeclose_2
+	bounds: 429, 1110, 59, 46
+	offsets: 1, 0, 61, 52
+R_eyeblow_halfclose
+	bounds: 1445, 1527, 90, 65
+	offsets: 1, 0, 93, 68
+R_eyeblow_pain
+	bounds: 1408, 2002, 67, 46
+	offsets: 0, 0, 68, 48
+R_eyelid_full
+	bounds: 193, 1510, 57, 57
+R_eyelid_halfclose
+	bounds: 66, 1295, 57, 57
+R_eyelid_pain
+	bounds: 117, 1269, 57, 57
+R_foot_blur
+	bounds: 675, 1378, 251, 192
+	offsets: 1, 0, 259, 192
+R_forearm
+	bounds: 669, 1583, 56, 54
+	offsets: 1, 14, 69, 118
+R_forearm_cloth_bottom
+	bounds: 1893, 1660, 387, 120
+	offsets: 1, 24, 388, 224
+	rotate: 90
+R_forearm_cloth_top
+	bounds: 703, 1685, 379, 363
+	offsets: 1, 3, 380, 366
+R_hand
+	bounds: 182, 137, 82, 78
+	offsets: 0, 8, 84, 87
+R_hand_index
+	bounds: 60, 1117, 25, 67
+	offsets: 1, 1, 28, 69
+R_hand_middle,ring,pinky
+	bounds: 557, 1663, 66, 70
+	offsets: 0, 1, 82, 72
+R_hand_thumb
+	bounds: 88, 1995, 38, 53
+	offsets: 18, 1, 57, 55
+R_thigh_OG
+	bounds: 2, 1150, 506, 406
+R_thigh_gaterbelt
+	bounds: 1975, 1152, 190, 70
+	offsets: 4, 0, 194, 86
+	rotate: 90
+R_thigh_gaterbelt_cover
+	bounds: 109, 2006, 11, 13
+	offsets: 0, 0, 12, 13
+R_thigh_ribbon 1
+	bounds: 300, 1616, 35, 40
+	offsets: 1, 0, 36, 40
+R_thigh_ribbon 2
+	bounds: 2, 1603, 22, 46
+R_thigh_ribbon 3
+	bounds: 1015, 888, 24, 113
+R_thigh_ribbon 4
+	bounds: 489, 1127, 47, 100
+	offsets: 0, 2, 47, 102
+R_upperarm
+	bounds: 1630, 1849, 124, 189
+	offsets: 4, 116, 137, 305
+R_upperarm_cloth
+	bounds: 727, 69, 225, 307
+	offsets: 1, 61, 226, 387
+R_veil lace_01
+	bounds: 270, 1507, 80, 114
+	offsets: 0, 1, 80, 125
+R_veil lace_02
+	bounds: 692, 1311, 49, 87
+	offsets: 0, 1, 50, 88
+R_veil_02
+	bounds: 938, 78, 109, 161
+	offsets: 0, 1, 113, 175
+R_veil_03
+	bounds: 252, 1367, 174, 209
+	offsets: 5, 0, 179, 229
+backhead
+	bounds: 942, 754, 79, 180
+	offsets: 30, 0, 242, 204
+blush_ear
+	bounds: 658, 1512, 92, 74
+	offsets: 0, 2, 93, 93
+blush_face
+	bounds: 507, 1925, 186, 122
+	offsets: 1, 2, 190, 127
+blush_face_line
+	bounds: 638, 1897, 70, 40
+	offsets: 0, 0, 143, 58
+blush_face_line2
+	bounds: 366, 1686, 42, 34
+	offsets: 101, 24, 143, 58
+earring_01
+	bounds: 414, 1730, 33, 19
+	offsets: 1, 1, 35, 22
+earring_02
+	bounds: 2, 1657, 11, 35
+	offsets: 1, 1, 14, 37
+face_1
+	bounds: 1045, 1747, 226, 287
+	offsets: 27, 0, 254, 287
+face_2
+	bounds: 2, 1103, 62, 79
+	offsets: 1, 1, 65, 81
+face_light
+	bounds: 688, 240, 58, 107
+	offsets: 0, 3, 58, 112
+flare_01
+	bounds: 2, 1947, 89, 101
+	offsets: 1, 1, 91, 103
+flare_02
+	bounds: 601, 479, 216, 251
+	offsets: 3, 61, 328, 312
+flare_03
+	bounds: 83, 875, 278, 249
+	offsets: 0, 22, 278, 271
+fronthair_01
+	bounds: 1916, 1409, 106, 245
+	offsets: 1, 2, 107, 247
+fronthair_02
+	bounds: 1835, 1814, 50, 140
+	offsets: 1, 0, 52, 140
+fronthair_03_1_
+	bounds: 1724, 70, 100, 182
+	offsets: 3, 0, 103, 182
+fronthair_03_2
+	bounds: 144, 1533, 33, 29
+	offsets: 0, 0, 35, 30
+fronthair_04_
+	bounds: 981, 1557, 107, 205
+	offsets: 2, 0, 110, 207
+fronthair_05
+	bounds: 1013, 337, 166, 266
+	offsets: 65, 1, 233, 268
+	rotate: 90
+fronthair_05_1_
+	bounds: 2, 641, 154, 221
+	offsets: 0, 1, 156, 226
+	rotate: 180
+fronthair_05_2
+	bounds: 598, 1212, 96, 168
+	offsets: 4, 1, 101, 171
+fronthair_base
+	bounds: 730, 2000, 174, 47
+	offsets: 0, 1, 174, 48
+hush_02
+	bounds: 1211, 121, 230, 231
+	offsets: 5, 4, 241, 241
+mouth_defualt _base
+	bounds: 2, 1906, 10, 8
+	offsets: 1, 0, 12, 9
+mouth_defualt_a
+	bounds: 68, 1925, 13, 10
+	offsets: 1, 1, 16, 13
+mouth_light
+	bounds: 15, 2042, 6, 5
+	offsets: 0, 0, 7, 6
+mouth_normal_a
+	bounds: 67, 1933, 17, 12
+	offsets: 2, 1, 21, 14
+mouth_normal_base
+	bounds: 444, 2039, 14, 8
+	offsets: 0, 0, 15, 9
+mouth_smile_a
+	bounds: 348, 2039, 17, 8
+	offsets: 1, 1, 18, 10
+mouth_smile_base
+	bounds: 143, 2039, 16, 8
+	offsets: 1, 0, 18, 9
+neck
+	bounds: 1318, 1319, 124, 121
+	offsets: 5, 0, 133, 148
+neck_lace_back
+	bounds: 182, 2033, 29, 14
+	offsets: 0, 51, 132, 67
+neck_lace_back2
+	bounds: 35, 1911, 33, 28
+	offsets: 98, 11, 132, 67
+neck_lace_font
+	bounds: 835, 1968, 130, 67
+	offsets: 1, 1, 131, 68
+nose
+	bounds: 83, 2026, 7, 8
+	offsets: 1, 1, 9, 10
+nose_light
+	bounds: 80, 2032, 12, 15
+	offsets: 1, 1, 14, 17
+sweat_1
+	bounds: 37, 1927, 8, 12
+	offsets: 1, 1, 10, 14
+sweat_2
+	bounds: 119, 2020, 11, 13
+	offsets: 1, 1, 14, 16
+sweat_7
+	bounds: 157, 2002, 8, 12
+	offsets: 2, 1, 11, 14
+sweat_8
+	bounds: 184, 2022, 11, 9
+	offsets: 2, 1, 14, 11
+sweat_9
+	bounds: 2, 1953, 6, 8
+	offsets: 1, 1, 9, 10
+tie
+	bounds: 1867, 152, 176, 373
+	offsets: 1, 0, 179, 374
+toplight_1
+	bounds: 1042, 317, 1050, 1005
+	offsets: 5, 5, 1055, 1012
+	rotate: 270
+toplight_2_1
+	bounds: 2, 325, 1629, 1723
+	offsets: 3, 1, 1633, 1726
+torso_02
+	bounds: 824, 454, 243, 324
+	offsets: 0, 74, 258, 441
+trso_01_1
+	bounds: 2, 1554, 537, 492
+	offsets: 46, 2, 584, 494
+trso_01_2
+	bounds: 1256, 1940, 171, 107
+	offsets: 0, 0, 172, 109
+weist belt_back
+	bounds: 2, 2027, 14, 20
+	offsets: 1, 1, 15, 21
+weist belt_front
+	bounds: 1824, 64, 208, 115
+	offsets: 1, 0, 210, 116
+	rotate: 90
+
+Hinata_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/BG
+	bounds: 2, 889, 1490, 1026
+	offsets: 35, 20, 1525, 1046
+BG/flare_04
+	bounds: 1387, 1751, 141, 136
+	offsets: 0, 1, 143, 137
+BG/flare_05
+	bounds: 2, 541, 271, 149
+	offsets: 0, 13, 271, 163
+BG/flare_06
+	bounds: 2, 783, 191, 106
+	offsets: 0, 24, 192, 130
+BG/flare_07
+	bounds: 2, 584, 589, 304
+	offsets: 2, 98, 887, 404
+BG/flare_08
+	bounds: 620, 160, 238, 234
+	rotate: 90
+BG/flare_09
+	bounds: 2, 684, 336, 204
+	offsets: 0, 0, 336, 205
+BG/glass_light_1
+	bounds: 1235, 40, 395, 847
+BG/glass_light_2
+	bounds: 313, 67, 329, 614
+	offsets: 0, 1, 329, 615
+	rotate: 270
+BG/glass_light_3
+	bounds: 896, 58, 412, 829
+BG/glass_light_4
+	bounds: 1452, 1127, 462, 788
+	offsets: 1, 0, 464, 788
+	rotate: 180
+BG/halo
+	bounds: 715, 247, 399, 218
+	offsets: 0, 1, 400, 219
+BG/toplight_4
+	bounds: 2, 175, 964, 712
+	offsets: 2, 0, 966, 712

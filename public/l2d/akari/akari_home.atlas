@@ -1,0 +1,345 @@
+akari_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Halo
+	bounds: 514, 401, 396, 571
+	rotate: 270
+L_T_eyebrow_defualt
+	bounds: 1893, 823, 62, 56
+L_T_eyebrow_respond
+	bounds: 1956, 875, 62, 60
+L_T_eyebrow_serious
+	bounds: 1587, 824, 68, 51
+L_T_eyebrow_taste
+	bounds: 1530, 822, 60, 60
+L_backhair_01_1
+	bounds: 535, 61, 184, 326
+L_backhair_01_2
+	bounds: 2, 518, 73, 292
+L_backhair_02
+	bounds: 1022, 298, 281, 794
+	offsets: 1, 0, 284, 794
+	rotate: 270
+L_backhair_03
+	bounds: 1347, 521, 241, 699
+	offsets: 0, 0, 241, 708
+	rotate: 90
+L_backhair_04
+	bounds: 1351, 289, 213, 695
+	offsets: 117, 0, 330, 695
+	rotate: 90
+L_blush
+	bounds: 1072, 488, 98, 92
+	offsets: 0, 0, 98, 93
+L_eye_01
+	bounds: 1647, 1774, 42, 58
+L_eye_01_0
+	bounds: 1568, 1445, 37, 58
+L_eye_02
+	bounds: 1679, 1922, 19, 26
+L_eye_02_0
+	bounds: 2029, 1880, 16, 26
+L_eye_highlight
+	bounds: 1118, 1121, 28, 56
+L_eye_highlight_01
+	bounds: 1830, 222, 38, 65
+L_eye_white
+	bounds: 1981, 753, 65, 79
+L_eyebrow_defualt
+	bounds: 1806, 112, 70, 82
+L_eyebrow_evil
+	bounds: 1091, 94, 69, 75
+	offsets: 0, 0, 71, 75
+L_eyebrow_eyeclose
+	bounds: 1664, 1235, 62, 57
+	offsets: 0, 0, 62, 59
+L_eyebrow_halfclose
+	bounds: 1957, 111, 70, 78
+	offsets: 0, 0, 71, 78
+L_eyebrow_respond
+	bounds: 1162, 83, 69, 82
+	offsets: 1, 0, 71, 82
+L_eyebrow_smile
+	bounds: 1353, 762, 64, 65
+	offsets: 3, 0, 67, 65
+L_eyelid_defualt
+	bounds: 990, 90, 65, 79
+L_eyelid_evil
+	bounds: 1981, 1218, 65, 79
+L_eyelid_full
+	bounds: 1819, 808, 65, 79
+L_forearam_coat_01
+	bounds: 1427, 146, 207, 204
+	offsets: 8, 0, 216, 205
+	rotate: 180
+L_forearam_coat_02
+	bounds: 1234, 175, 168, 208
+L_forearm
+	bounds: 600, 489, 153, 185
+	offsets: 149, 0, 302, 215
+	rotate: 270
+L_hand_1
+	bounds: 1519, 674, 197, 102
+L_hand_2
+	bounds: 1839, 1762, 91, 66
+L_hand_index_02
+	bounds: 1559, 841, 106, 62
+	offsets: 0, 0, 107, 62
+L_hand_thmb_03
+	bounds: 301, 580, 133, 85
+L_horn_01
+	bounds: 1927, 1265, 119, 152
+	offsets: 2, 0, 121, 152
+L_horn_02
+	bounds: 1241, 430, 140, 118
+	offsets: 0, 0, 140, 120
+L_horn_shadow
+	bounds: 1920, 1943, 125, 104
+	offsets: 0, 0, 137, 106
+L_ribbon_01
+	bounds: 139, 371, 65, 93
+	offsets: 0, 0, 65, 94
+L_ribbon_01_shadow
+	bounds: 958, 922, 65, 54
+L_ribbon_02
+	bounds: 671, 78, 132, 132
+	offsets: 0, 0, 135, 132
+L_ribbon_02_shadow
+	bounds: 1170, 451, 119, 101
+L_sidehair
+	bounds: 605, 193, 214, 423
+	offsets: 5, 0, 219, 423
+	rotate: 90
+L_tigh
+	bounds: 457, 307, 450, 179
+L_upperarm
+	bounds: 200, 398, 336, 411
+	offsets: 0, 0, 336, 412
+	rotate: 90
+R_T_eyebrow_defualt
+	bounds: 1760, 1784, 47, 17
+R_T_eyebrow_respond
+	bounds: 1870, 2028, 48, 18
+R_T_eyebrow_serious
+	bounds: 1820, 1767, 46, 23
+R_T_eyebrow_taste
+	bounds: 1712, 1887, 47, 16
+R_backhair
+	bounds: 1133, 543, 373, 698
+	offsets: 0, 0, 376, 698
+	rotate: 90
+R_blush
+	bounds: 1877, 121, 94, 88
+R_eye_01
+	bounds: 1634, 1725, 26, 59
+	offsets: 0, 0, 27, 59
+R_eye_01_0
+	bounds: 2021, 1907, 25, 59
+R_eye_02
+	bounds: 2031, 1855, 13, 25
+	offsets: 0, 0, 14, 25
+R_eye_02_0
+	bounds: 1685, 1948, 12, 25
+R_eye_highlight
+	bounds: 1481, 1331, 26, 51
+R_eye_highlight_01
+	bounds: 2010, 1431, 36, 60
+R_eye_white
+	bounds: 1294, 759, 52, 76
+R_eyebrow_defualt
+	bounds: 2003, 1151, 43, 72
+R_eyebrow_evil
+	bounds: 1481, 1259, 45, 68
+R_eyebrow_eyeclose
+	bounds: 1611, 1200, 53, 41
+R_eyebrow_halfclose
+	bounds: 737, 265, 44, 69
+R_eyebrow_respond
+	bounds: 596, 125, 44, 72
+R_eyebrow_smile
+	bounds: 1892, 1356, 51, 49
+R_eyelid_defualt
+	bounds: 1181, 246, 51, 76
+R_eyelid_evil
+	bounds: 1993, 364, 52, 76
+R_eyelid_full
+	bounds: 1075, 585, 52, 76
+R_forearm
+	bounds: 1664, 380, 137, 263
+	offsets: 0, 7, 137, 271
+	rotate: 90
+R_forearm_coat_01
+	bounds: 1839, 187, 172, 207
+	offsets: 0, 1, 172, 208
+	rotate: 90
+R_forearm_coat_02
+	bounds: 2, 147, 165, 188
+R_hand
+	bounds: 906, 115, 91, 118
+	offsets: 0, 3, 92, 121
+R_hand_index_01
+	bounds: 1804, 1777, 46, 34
+R_hand_index_02
+	bounds: 1927, 1742, 47, 31
+	offsets: 0, 0, 49, 32
+R_hand_index_03
+	bounds: 1996, 2015, 46, 32
+	offsets: 0, 0, 47, 32
+R_hand_middle_01
+	bounds: 1602, 1439, 50, 25
+	offsets: 0, 0, 51, 25
+R_hand_middle_02
+	bounds: 2007, 1691, 39, 33
+	offsets: 0, 0, 45, 34
+R_hand_middle_03
+	bounds: 1879, 1311, 46, 40
+R_hand_ring_pinky
+	bounds: 1612, 388, 50, 79
+R_hand_thumb_02
+	bounds: 1990, 1718, 56, 56
+	offsets: 1, 0, 57, 56
+R_hand_thumb_03
+	bounds: 1838, 1321, 43, 28
+R_ribbon_01
+	bounds: 1734, 671, 106, 54
+	offsets: 0, 1, 106, 56
+R_ribbon_01_shadow
+	bounds: 1481, 1163, 61, 25
+R_ribbon_02
+	bounds: 1149, 147, 200, 43
+	offsets: 0, 0, 200, 48
+R_ribbon_02_shadow
+	bounds: 1021, 261, 181, 43
+R_sidehair_01_1
+	bounds: 1712, 723, 256, 334
+	offsets: 0, 0, 258, 334
+	rotate: 270
+R_sidehair_01_2
+	bounds: 1725, 1281, 78, 186
+	offsets: 0, 5, 78, 191
+	rotate: 90
+R_sidehair_01_3
+	bounds: 1636, 1237, 31, 32
+R_sidehair_02
+	bounds: 538, 70, 68, 165
+R_tigh
+	bounds: 498, 669, 467, 307
+	offsets: 0, 0, 500, 313
+R_upperarm
+	bounds: 2, 175, 316, 296
+ahoge
+	bounds: 551, 309, 72, 206
+	rotate: 90
+ahoge_shadow
+	bounds: 494, 67, 44, 127
+backhead_base
+	bounds: 1250, 828, 493, 796
+	offsets: 0, 54, 493, 850
+	rotate: 90
+chopsticks_01
+	bounds: 162, 68, 267, 137
+chopsticks_02
+	bounds: 2, 79, 283, 102
+	offsets: 0, 0, 283, 103
+chopsticks_02_2
+	bounds: 787, 886, 116, 48
+coat collar
+	bounds: 38, 443, 279, 270
+	offsets: 0, 3, 280, 273
+	rotate: 180
+ear
+	bounds: 717, 927, 83, 49
+face
+	bounds: 1020, 656, 272, 320
+fronthair_01
+	bounds: 411, 204, 140, 273
+	offsets: 0, 1, 140, 274
+fronthair_02
+	bounds: 826, 656, 195, 320
+	offsets: 3, 0, 211, 320
+fronthair_03_1
+	bounds: 1510, 84, 185, 265
+	offsets: 0, 0, 191, 265
+	rotate: 180
+fronthair_03_2
+	bounds: 1619, 86, 137, 214
+	rotate: 180
+fronthair_base
+	bounds: 1383, 464, 179, 120
+	offsets: 0, 0, 179, 124
+fronthair_braided
+	bounds: 995, 168, 100, 281
+	offsets: 7, 0, 107, 289
+	rotate: 90
+fronthair_braided_shadow
+	bounds: 1966, 506, 72, 190
+fronthair_shadow_01
+	bounds: 1716, 162, 112, 186
+fronthair_shadow_02
+	bounds: 514, 756, 103, 160
+fronthair_shadow_03
+	bounds: 1172, 635, 122, 171
+	offsets: 0, 0, 125, 171
+	rotate: 90
+horon
+	bounds: 1669, 1797, 168, 130
+mouse_defualt_a
+	bounds: 1546, 1405, 43, 44
+mouse_defualt_a2
+	bounds: 1683, 1768, 40, 32
+	offsets: 0, 5, 43, 38
+mouse_defualt_base
+	bounds: 1799, 1304, 41, 33
+mouse_respond_a
+	bounds: 1657, 1844, 17, 24
+mouse_respond_base
+	bounds: 1702, 2031, 16, 16
+mouse_tastingsmile_a
+	bounds: 1112, 1165, 48, 48
+	offsets: 2, 4, 50, 53
+mouse_tastingsmile_base
+	bounds: 1754, 1323, 40, 34
+neck
+	bounds: 286, 216, 160, 162
+neck ruffle_01
+	bounds: 1359, 116, 148, 96
+neck ruffle_02
+	bounds: 1481, 1184, 148, 89
+nose
+	bounds: 2031, 1838, 14, 15
+shirts
+	bounds: 1138, 1041, 166, 138
+skirt
+	bounds: 1699, 1736, 311, 331
+	offsets: 0, 0, 311, 344
+	rotate: 270
+susi 1
+	bounds: 510, 493, 138, 69
+susi 2
+	bounds: 1104, 973, 139, 72
+susi_deco
+	bounds: 788, 121, 128, 86
+susi_shodw
+	bounds: 319, 126, 195, 89
+susi_zip
+	bounds: 1518, 1267, 247, 172
+table
+	bounds: 1104, 1144, 600, 902
+toplight_00
+	bounds: 2, 977, 1100, 1070
+torso_01
+	bounds: 1581, 1351, 464, 433
+	offsets: 0, 1, 464, 434
+weist chain_01
+	bounds: 909, 352, 113, 68
+weist chain_02
+	bounds: 1473, 95, 107, 79
+weist_01
+	bounds: 2, 667, 310, 511
+	offsets: 4, 0, 314, 511
+	rotate: 90
+weist_02
+	bounds: 816, 577, 258, 113
+	offsets: 20, 19, 278, 137

@@ -1,0 +1,123 @@
+Shiroko_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Back_body
+	bounds: 528, 944, 448, 308
+	rotate: 90
+Back_head
+	bounds: 2, 856, 524, 536
+Body_ac
+	bounds: 967, 1200, 30, 119
+Body_re
+	bounds: 1001, 1154, 719, 892
+Eye_01_point
+	bounds: 485, 735, 119, 41
+	rotate: 90
+Eye_back_W
+	bounds: 657, 167, 155, 67
+	rotate: 90
+F_Hair_01
+	bounds: 1461, 702, 270, 450
+F_Hair_02
+	bounds: 485, 28, 100, 294
+F_Hair_Shadow
+	bounds: 1859, 119, 125, 138
+F_L_Hair_01
+	bounds: 528, 324, 272, 618
+F_M_Head
+	bounds: 838, 671, 481, 621
+	rotate: 90
+F_M_Head_02
+	bounds: 2, 233, 481, 621
+F_R_Hair_01
+	bounds: 1722, 1366, 240, 680
+Hair_acc
+	bounds: 1915, 739, 67, 77
+	rotate: 90
+Halo_1
+	bounds: 1877, 808, 345, 138
+	rotate: 90
+Halo_1_fx
+	bounds: 1461, 298, 402, 198
+	rotate: 90
+Halo_1_fx2
+	bounds: 1661, 114, 345, 138
+	rotate: 90
+Halo_2
+	bounds: 1859, 54, 158, 63
+Halo_2_fx
+	bounds: 838, 1173, 219, 127
+	rotate: 90
+Halo_2_fx2
+	bounds: 587, 12, 158, 63
+	rotate: 90
+L_Ear
+	bounds: 1801, 259, 200, 189
+	rotate: 90
+L_Lag
+	bounds: 802, 331, 150, 338
+L_eye
+	bounds: 967, 1321, 32, 31
+	rotate: 90
+M_L_Hair_01
+	bounds: 1801, 15, 56, 242
+M_R_Hair_01
+	bounds: 587, 172, 68, 150
+Necktie
+	bounds: 1964, 1378, 67, 294
+R_Ear
+	bounds: 1831, 501, 188, 219
+R_Lag
+	bounds: 1722, 1155, 209, 324
+	rotate: 90
+R_eye
+	bounds: 967, 1355, 31, 37
+Scarf
+	bounds: 802, 213, 180, 116
+Top_eyebrows
+	bounds: 485, 587, 146, 35
+	rotate: 90
+Top_m_head
+	bounds: 1661, 461, 168, 239
+Weapon_01
+	bounds: 2, 1394, 997, 652
+eyebrows_00
+	bounds: 1733, 722, 180, 69
+eyebrows_01
+	bounds: 1964, 1856, 190, 75
+	rotate: 90
+eyebrows_02
+	bounds: 1733, 793, 360, 142
+	rotate: 90
+eyebrows_03
+	bounds: 1964, 1674, 180, 70
+	rotate: 90
+mouth_00
+	bounds: 993, 1181, 17, 6
+	rotate: 90
+mouth_01
+	bounds: 985, 1159, 26, 6
+	rotate: 90
+mouth_A
+	bounds: 838, 1154, 22, 17
+mouth_A02
+	bounds: 975, 1158, 27, 8
+	rotate: 90
+mouth_O
+	bounds: 975, 1187, 10, 11
+mouth_WM
+	bounds: 993, 1161, 18, 3
+	rotate: 90
+mouth_WW
+	bounds: 967, 1170, 28, 6
+	rotate: 90
+
+Shiroko_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Background/backmap
+	bounds: 2, 603, 2022, 1421

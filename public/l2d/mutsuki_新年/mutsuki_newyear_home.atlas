@@ -1,0 +1,541 @@
+mutsuki_newyear_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+B_Hair_01
+	bounds: 1460, 947, 71, 131
+	offsets: 0, 1, 72, 132
+B_Hair_02
+	bounds: 865, 462, 66, 59
+	offsets: 1, 0, 67, 60
+B_T_Hair_01
+	bounds: 467, 1745, 175, 125
+	offsets: 0, 0, 175, 126
+B_T_Hair_02
+	bounds: 1547, 1594, 63, 70
+	offsets: 0, 1, 63, 71
+B_T_Hair_03
+	bounds: 2, 622, 106, 133
+	offsets: 4, 2, 122, 138
+B_T_Hair_04
+	bounds: 453, 671, 59, 88
+	offsets: 0, 0, 62, 91
+	rotate: 90
+B_Torso_01
+	bounds: 832, 207, 417, 259
+	offsets: 1, 0, 418, 265
+	rotate: 180
+B_Torso_011
+	bounds: 433, 239, 475, 302
+	offsets: 1, 0, 479, 302
+Breath_01
+	bounds: 2, 1615, 300, 255
+Face_01
+	bounds: 1389, 532, 390, 395
+	offsets: 13, 5, 405, 400
+	rotate: 90
+Hair_Shadow
+	bounds: 1104, 928, 58, 165
+	offsets: 1, 0, 59, 165
+Halo_01
+	bounds: 485, 453, 98, 75
+Halo_02
+	bounds: 202, 618, 150, 111
+Halo_03
+	bounds: 1227, 140, 341, 282
+L_Arm_01
+	bounds: 1580, 340, 182, 225
+	offsets: 1, 0, 184, 226
+	rotate: 270
+L_B_Eyebrows_01
+	bounds: 445, 1769, 45, 46
+L_B_Eyebrows_02
+	bounds: 496, 1060, 44, 45
+	offsets: 1, 0, 45, 45
+L_B_Eyebrows_05
+	bounds: 787, 1712, 45, 44
+L_B_Eyehighlight_01
+	bounds: 286, 1792, 25, 29
+L_Eye_01
+	bounds: 594, 992, 49, 66
+	offsets: 0, 1, 50, 68
+L_Eye_02
+	bounds: 2, 1617, 15, 18
+	offsets: 0, 2, 15, 20
+L_Eye_White_01
+	bounds: 376, 674, 46, 55
+	offsets: 1, 1, 48, 57
+L_Eyebrows_01
+	bounds: 100, 894, 117, 140
+	rotate: 270
+L_Eyebrows_02
+	bounds: 1471, 913, 119, 135
+	rotate: 90
+L_Eyebrows_03
+	bounds: 1106, 9, 126, 120
+L_Eyebrows_04
+	bounds: 413, 16, 131, 100
+L_Eyebrows_05
+	bounds: 284, 8, 116, 134
+	offsets: 0, 0, 116, 135
+	rotate: 90
+L_Eyehighlight_01
+	bounds: 2, 1810, 15, 21
+	offsets: 2, 1, 18, 24
+L_Eyehighlight_02
+	bounds: 37, 1546, 15, 21
+	offsets: 2, 1, 18, 24
+L_Eyehighlight_03
+	bounds: 341, 1852, 14, 18
+	offsets: 1, 1, 16, 20
+L_Eyelid_01
+	bounds: 581, 1057, 77, 96
+	offsets: 2, 2, 82, 100
+L_Eyelid_02
+	bounds: 1708, 4, 73, 100
+	rotate: 270
+L_Eyelid_03
+	bounds: 1017, 4, 71, 89
+	offsets: 0, 1, 71, 90
+	rotate: 90
+L_Face_Makeup_01
+	bounds: 1389, 47, 98, 116
+	offsets: 0, 0, 100, 116
+L_Face_Makeup_02
+	bounds: 1710, 445, 95, 110
+	rotate: 180
+L_Face_Makeup_05
+	bounds: 1710, 445, 95, 110
+	rotate: 180
+L_Face_Makeup_03
+	bounds: 897, 688, 64, 54
+	offsets: 0, 1, 64, 55
+L_Face_Makeup_04
+	bounds: 2, 897, 43, 55
+L_Finger_01
+	bounds: 41, 1574, 89, 44
+	offsets: 1, 1, 90, 46
+L_Finger_02
+	bounds: 283, 1585, 108, 83
+	offsets: 1, 2, 110, 86
+L_Finger_04
+	bounds: 420, 662, 104, 67
+	offsets: 1, 2, 105, 72
+L_Foot_01
+	bounds: 1222, 94, 171, 165
+	offsets: 0, 1, 172, 167
+	rotate: 90
+L_Fush_01
+	bounds: 722, 1701, 73, 64
+L_Fush_Line_01
+	bounds: 2, 1197, 26, 32
+	offsets: 1, 0, 27, 32
+L_Hair_01
+	bounds: 1520, 3, 169, 195
+	offsets: 0, 1, 170, 196
+	rotate: 270
+L_Hand_01
+	bounds: 502, 1060, 78, 198
+	offsets: 9, 1, 90, 200
+L_Hand_02
+	bounds: 475, 76, 154, 186
+	offsets: 8, 0, 163, 200
+	rotate: 90
+L_Leg_01
+	bounds: 737, 1729, 356, 142
+	offsets: 0, 0, 358, 142
+L_Sleeve_01
+	bounds: 1265, 333, 358, 391
+	offsets: 0, 0, 359, 391
+	rotate: 270
+L_Sleeve_02
+	bounds: 1545, 49, 186, 208
+	offsets: 1, 1, 189, 209
+	rotate: 270
+L_T_Eyebrows_01
+	bounds: 488, 1055, 34, 48
+L_T_Eyebrows_02
+	bounds: 82, 896, 43, 40
+L_T_Eyebrows_03
+	bounds: 894, 1839, 62, 30
+L_Thumb_01
+	bounds: 1021, 1614, 60, 114
+	offsets: 2, 4, 62, 120
+L_Tigh_01
+	bounds: 90, 195, 433, 160
+	offsets: 0, 1, 434, 161
+	rotate: 180
+L_Wood_01
+	bounds: 1472, 1653, 118, 217
+	offsets: 0, 1, 118, 219
+M_B_Torso_01
+	bounds: 2, 1827, 29, 43
+	offsets: 0, 1, 30, 44
+M_B_Torso_02
+	bounds: 2, 576, 55, 65
+	offsets: 2, 0, 59, 66
+M_Screen
+	bounds: 586, 1029, 504, 680
+	offsets: 0, 0, 1148, 680
+	rotate: 180
+M_Screen_00
+	bounds: 440, 448, 492, 352
+	offsets: 656, 328, 1148, 680
+M_Torso_01
+	bounds: 593, 797, 281, 273
+	offsets: 0, 4, 281, 277
+Mouse_01_01
+	bounds: 951, 1828, 46, 42
+Mouse_01_02
+	bounds: 2, 1162, 44, 38
+Mouse_01_03
+	bounds: 1079, 1832, 43, 37
+Mouse_02_01
+	bounds: 392, 562, 49, 50
+Mouse_02_02
+	bounds: 186, 1011, 46, 42
+	offsets: 0, 1, 46, 43
+Mouse_02_03
+	bounds: 976, 1834, 42, 37
+	offsets: 0, 0, 43, 38
+Mouse_03
+	bounds: 959, 1650, 48, 42
+	offsets: 1, 0, 49, 43
+Mouse_04_01
+	bounds: 295, 1656, 40, 37
+	offsets: 0, 0, 41, 37
+Mouse_04_02
+	bounds: 428, 1836, 39, 34
+Mouse_04_03
+	bounds: 154, 1054, 37, 32
+	offsets: 0, 0, 37, 33
+Mouse_05_01
+	bounds: 427, 1814, 31, 33
+Mouse_05_02
+	bounds: 2, 1636, 23, 23
+	offsets: 0, 1, 24, 24
+Mouse_05_03
+	bounds: 2, 1668, 11, 11
+	offsets: 5, 4, 16, 15
+Nose_01
+	bounds: 30, 1840, 8, 10
+P_Screen
+	bounds: 928, 407, 346, 348
+	offsets: 0, 483, 1000, 832
+	rotate: 270
+P_Screen_00
+	bounds: 1066, 1142, 728, 451
+	offsets: 272, 0, 1000, 832
+	rotate: 270
+Pen_01
+	bounds: 2, 1414, 40, 228
+	offsets: 3, 2, 45, 231
+R_Arm_01
+	bounds: 840, 139, 169, 284
+	offsets: 1, 1, 171, 285
+	rotate: 270
+R_B_Eyebrows_01
+	bounds: 37, 1616, 31, 21
+R_B_Eyebrows_02
+	bounds: 436, 1609, 31, 21
+R_B_Eyebrows_05
+	bounds: 445, 1609, 30, 21
+	offsets: 0, 0, 31, 21
+R_B_Eyehighlight_01
+	bounds: 52, 1857, 17, 13
+R_B_Hair_01
+	bounds: 1289, 16, 111, 162
+	offsets: 0, 0, 111, 164
+	rotate: 270
+R_B_Hair_02
+	bounds: 2, 43, 96, 223
+	offsets: 0, 0, 96, 224
+	rotate: 270
+R_B_Hair_03
+	bounds: 737, 1636, 150, 286
+	offsets: 0, 0, 150, 288
+	rotate: 90
+R_B_Hair_04
+	bounds: 687, 1666, 60, 44
+	offsets: 0, 1, 60, 45
+R_Eye_01
+	bounds: 105, 670, 69, 59
+	offsets: 0, 1, 84, 60
+R_Eye_02
+	bounds: 231, 1607, 17, 17
+	offsets: 0, 0, 17, 18
+R_Eye_White_01
+	bounds: 614, 1830, 59, 41
+	offsets: 1, 1, 61, 43
+R_Eyebrows_01
+	bounds: 1067, 1091, 142, 106
+	offsets: 3, 4, 145, 110
+R_Eyebrows_02
+	bounds: 1249, 649, 131, 100
+	rotate: 90
+R_Eyebrows_03
+	bounds: 304, 608, 134, 120
+R_Eyebrows_04
+	bounds: 1423, 36, 143, 140
+	offsets: 0, 0, 144, 140
+R_Eyebrows_05
+	bounds: 1160, 44, 133, 100
+R_Eyehighlight_01
+	bounds: 155, 1598, 18, 16
+	offsets: 1, 1, 20, 18
+R_Eyehighlight_02
+	bounds: 175, 1599, 18, 16
+	offsets: 1, 1, 20, 18
+R_Eyehighlight_03
+	bounds: 32, 1853, 20, 18
+	offsets: 1, 1, 22, 20
+R_Eyelid_01
+	bounds: 1023, 1805, 99, 66
+	offsets: 2, 2, 104, 70
+R_Eyelid_02
+	bounds: 349, 4, 98, 70
+R_Eyelid_03
+	bounds: 1271, 3, 97, 60
+	rotate: 180
+R_Face_Makeup_01
+	bounds: 197, 352, 73, 87
+	offsets: 2, 2, 77, 90
+	rotate: 90
+R_Face_Makeup_02
+	bounds: 1725, 67, 77, 90
+R_Face_Makeup_03
+	bounds: 1404, 1811, 72, 59
+	offsets: 0, 1, 73, 63
+R_Face_Makeup_04
+	bounds: 1049, 1088, 79, 60
+R_Face_Makeup_05
+	bounds: 1532, 9, 77, 88
+	offsets: 0, 2, 77, 90
+	rotate: 90
+R_Finger_01
+	bounds: 607, 19, 82, 98
+	offsets: 0, 0, 82, 100
+R_Finger_02
+	bounds: 570, 761, 123, 73
+	offsets: 0, 0, 124, 80
+R_Finger_03
+	bounds: 2, 1112, 95, 49
+	offsets: 0, 1, 97, 50
+R_Finger_04
+	bounds: 2, 255, 81, 47
+	offsets: 1, 2, 84, 50
+R_Foot_01
+	bounds: 289, 355, 160, 151
+	offsets: 0, 0, 161, 151
+R_Fush_01
+	bounds: 743, 375, 74, 73
+R_Fush_Line_01
+	bounds: 126, 1586, 27, 28
+R_Hair_01
+	bounds: 1125, 899, 64, 136
+	offsets: 0, 3, 64, 139
+R_Hair_02
+	bounds: 1498, 1458, 59, 166
+	offsets: 0, 3, 60, 170
+R_Hair_03
+	bounds: 2, 5, 96, 193
+	offsets: 1, 0, 97, 197
+	rotate: 270
+R_Hair_04
+	bounds: 315, 44, 129, 280
+	offsets: 0, 0, 135, 280
+	rotate: 90
+R_Hand_01
+	bounds: 154, 92, 142, 182
+	offsets: 0, 17, 151, 200
+	rotate: 90
+R_Leg_01
+	bounds: 602, 142, 135, 250
+	offsets: 0, 0, 135, 251
+	rotate: 90
+R_Sleeve_01
+	bounds: 2, 928, 183, 187
+	offsets: 1, 0, 185, 188
+R_Sleeve_02
+	bounds: 931, 57, 136, 267
+	offsets: 0, 0, 137, 292
+	rotate: 90
+R_Sleeve_03
+	bounds: 2, 298, 377, 476
+	offsets: 0, 1, 377, 477
+	rotate: 270
+R_T_Eyebrows_01
+	bounds: 361, 1630, 53, 28
+R_T_Eyebrows_02
+	bounds: 686, 990, 48, 37
+R_T_Eyebrows_03
+	bounds: 579, 1140, 38, 54
+R_Thumb_01
+	bounds: 676, 1005, 65, 54
+	offsets: 2, 2, 68, 60
+R_Tigh_01
+	bounds: 1579, 141, 210, 243
+	offsets: 0, 1, 210, 246
+Scarf_01
+	bounds: 2, 99, 163, 152
+Scarf_02
+	bounds: 1548, 1778, 124, 92
+	offsets: 0, 0, 124, 97
+Scarf_03
+	bounds: 690, 44, 123, 118
+Scarf_04
+	bounds: 260, 1822, 82, 48
+	offsets: 0, 1, 82, 50
+T_B_Flower_01
+	bounds: 521, 1255, 55, 92
+	offsets: 0, 1, 55, 93
+T_Flowers_01
+	bounds: 800, 46, 106, 99
+T_Flowers_02_01
+	bounds: 370, 348, 59, 62
+	offsets: 0, 1, 60, 63
+	rotate: 90
+T_Flowers_02_02
+	bounds: 878, 12, 74, 76
+	offsets: 0, 0, 75, 76
+T_Flowers_03
+	bounds: 773, 5, 82, 75
+T_Flowers_04_01
+	bounds: 252, 1602, 30, 38
+	offsets: 0, 0, 31, 39
+T_Flowers_04_02
+	bounds: 1729, 815, 67, 96
+	offsets: 0, 0, 68, 96
+T_Flowers_05_01
+	bounds: 391, 1579, 59, 45
+	offsets: 1, 0, 60, 46
+T_Flowers_05_02
+	bounds: 2, 756, 53, 77
+	offsets: 0, 2, 53, 79
+T_Flowers_05_03
+	bounds: 1175, 1019, 40, 82
+T_Flowers_05_04
+	bounds: 1752, 540, 54, 96
+	offsets: 36, 0, 114, 96
+T_Flowers_Shadow
+	bounds: 737, 945, 217, 82
+T_Torso_01
+	bounds: 303, 1632, 275, 237
+	offsets: 1, 0, 276, 238
+Torso_Acc_01
+	bounds: 785, 778, 54, 61
+	offsets: 0, 1, 54, 62
+Torso_Acc_02
+	bounds: 1538, 1478, 49, 95
+	offsets: 1, 0, 50, 96
+Torso_Acc_03
+	bounds: 554, 1332, 28, 98
+	offsets: 0, 0, 29, 98
+W
+	bounds: 226, 26, 64, 64
+front_01
+	bounds: 840, 729, 619, 400
+	offsets: 0, 70, 619, 470
+front_02
+	bounds: 1346, 894, 459, 975
+front_03
+	bounds: 2, 1038, 733, 832
+	offsets: 0, 0, 733, 836
+front_04
+	bounds: 18, 730, 329, 575
+	offsets: 0, 4, 329, 579
+	rotate: 90
+
+mutsuki_newyear_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/BG_middle_02_00
+	bounds: 1733, 2020, 60, 27
+	offsets: 0, 1, 60, 28
+BG/BG_middle_02_01
+	bounds: 1579, 1977, 74, 69
+BG/BG_middle_02_02
+	bounds: 1496, 1998, 81, 49
+BG/BG_middle_02_03
+	bounds: 1688, 2006, 45, 40
+BG/BG_middle_02_04
+	bounds: 1633, 1994, 60, 52
+BG/Pebble
+	bounds: 518, 1483, 976, 563
+	offsets: 374, 0, 1350, 1002
+BG/merchant
+	bounds: 1697, 248, 350, 349
+	rotate: 90
+BG/sky
+	bounds: 724, 591, 600, 388
+	offsets: 0, 58, 600, 446
+BG/spindle_01
+	bounds: 241, 494, 450, 224
+	offsets: 0, 1, 450, 225
+	rotate: 180
+BG/spindle_02
+	bounds: 1600, 618, 274, 409
+	offsets: 0, 0, 275, 409
+	rotate: 270
+BG/spindle_03
+	bounds: 1535, 1224, 249, 480
+	offsets: 0, 0, 250, 480
+	rotate: 90
+BG/spindle_04
+	bounds: 2, 256, 300, 302
+BG/tree
+	bounds: 2, 1605, 350, 259
+	offsets: 0, 63, 350, 322
+BG/tree band_01
+	bounds: 1957, 1993, 44, 53
+BG/tree band_02
+	bounds: 1935, 1993, 44, 54
+	offsets: 0, 1, 44, 55
+BG/tree band_03
+	bounds: 1988, 2004, 33, 43
+BG/tree stick_01
+	bounds: 290, 1055, 400, 204
+BG/tree stick_02
+	bounds: 626, 194, 650, 297
+BG/tree stick_03
+	bounds: 692, 215, 850, 375
+	rotate: 180
+BG/tree stick_04
+	bounds: 1745, 1530, 300, 110
+BG/tree stick_05
+	bounds: 278, 218, 650, 180
+BG/tree1_reaf_01
+	bounds: 2, 645, 400, 287
+	offsets: 0, 0, 400, 288
+BG/tree1_reaf_02
+	bounds: 1454, 446, 400, 300
+	offsets: 0, 0, 400, 301
+BG/tree1_reaf_03
+	bounds: 1496, 1447, 600, 438
+	offsets: 0, 0, 600, 439
+	rotate: 270
+BG/tree1_reaf_04
+	bounds: 1114, 723, 550, 250
+BG/tree1_reaf_05
+	bounds: 2, 1219, 800, 450
+BG/tree1_reaf_06
+	bounds: 737, 975, 750, 268
+BG/tree1_reaf_07
+	bounds: 1462, 893, 550, 267
+	rotate: 180
+BG/tree2_1
+	bounds: 818, 1591, 150, 267
+BG/tree2_2
+	bounds: 803, 1221, 317, 172
+	offsets: 0, 56, 400, 228
+BG/tree2_3
+	bounds: 1907, 1679, 138, 222
+	offsets: 0, 0, 150, 222
+BG/tree_00
+	bounds: 2, 719, 750, 733
+	rotate: 90
+BG/wall
+	bounds: 2, 1160, 1500, 886

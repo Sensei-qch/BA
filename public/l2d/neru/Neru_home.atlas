@@ -1,0 +1,377 @@
+Neru_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+H_shadow_01
+	bounds: 944, 321, 110, 120
+H_shadow_02
+	bounds: 1787, 1446, 76, 111
+	rotate: 90
+H_shadow_03
+	bounds: 1592, 735, 77, 91
+	rotate: 90
+H_shadow_04
+	bounds: 1538, 636, 78, 92
+	rotate: 90
+H_shadow_05
+	bounds: 1273, 396, 81, 84
+H_shadow_06
+	bounds: 1655, 1231, 53, 58
+	rotate: 90
+H_shadow_07
+	bounds: 1715, 1232, 127, 52
+L_Face_Eyelid 01
+	bounds: 533, 400, 88, 93
+L_Face_Eyelid 02
+	bounds: 1788, 1525, 66, 71
+	rotate: 90
+L_Face_Eyelid 03
+	bounds: 312, 11, 60, 73
+L_arm_01
+	bounds: 2, 552, 217, 252
+L_arm_02
+	bounds: 374, 92, 152, 193
+L_arm_03
+	bounds: 1491, 549, 97, 78
+L_atm_02
+	bounds: 1437, 407, 93, 83
+L_atm_03
+	bounds: 1011, 472, 147, 169
+L_dot_01
+	bounds: 235, 579, 8, 9
+L_eye_01
+	bounds: 457, 750, 15, 17
+L_eye_02
+	bounds: 410, 452, 35, 35
+L_eyebrow_01
+	bounds: 1721, 1645, 27, 24
+L_eyebrow_02
+	bounds: 167, 298, 35, 29
+	rotate: 90
+L_eyebrow_03
+	bounds: 221, 684, 30, 18
+	rotate: 90
+L_eyelashes_01
+	bounds: 1807, 1593, 76, 77
+	rotate: 90
+L_eyelashes_02
+	bounds: 1787, 1371, 73, 75
+	rotate: 90
+L_eyelashes_03
+	bounds: 690, 118, 66, 68
+L_eyelashes_04
+	bounds: 1190, 645, 78, 73
+L_eyelashes_05
+	bounds: 944, 443, 64, 64
+L_eyelashes_06
+	bounds: 615, 117, 69, 73
+	rotate: 90
+L_hair_01
+	bounds: 871, 252, 71, 75
+L_hair_02
+	bounds: 1583, 1645, 400, 136
+	rotate: 90
+L_hand
+	bounds: 714, 5, 94, 116
+	rotate: 90
+L_highlight_01
+	bounds: 546, 736, 9, 10
+	rotate: 90
+L_ribbon_01
+	bounds: 1462, 1224, 60, 191
+	rotate: 90
+L_ribbon_02
+	bounds: 1188, 1224, 297, 272
+	rotate: 90
+L_white_01
+	bounds: 1787, 1297, 72, 74
+	rotate: 90
+R_Face_Eyelid 01
+	bounds: 1853, 1835, 52, 55
+R_Face_Eyelid 02
+	bounds: 821, 675, 45, 45
+R_Face_Eyelid 03
+	bounds: 325, 452, 44, 35
+R_arm_01
+	bounds: 2, 335, 194, 215
+R_arm_02
+	bounds: 1160, 500, 141, 115
+	rotate: 90
+R_dot_01
+	bounds: 235, 569, 7, 8
+R_eye_01
+	bounds: 490, 732, 13, 13
+R_eye_02
+	bounds: 1779, 1646, 26, 23
+R_eyebrow_01
+	bounds: 457, 720, 13, 28
+R_eyebrow_02
+	bounds: 221, 556, 12, 32
+R_eyebrow_03
+	bounds: 505, 735, 10, 24
+	rotate: 90
+R_eyelashes_01
+	bounds: 198, 452, 45, 47
+R_eyelashes_02
+	bounds: 457, 452, 41, 44
+	rotate: 90
+R_eyelashes_03
+	bounds: 761, 360, 31, 34
+R_eyelashes_04
+	bounds: 198, 501, 45, 49
+R_eyelashes_05
+	bounds: 371, 452, 35, 37
+	rotate: 90
+R_eyelashes_06
+	bounds: 1146, 938, 36, 40
+R_hand_01
+	bounds: 1356, 399, 81, 79
+	rotate: 90
+R_highlight_01
+	bounds: 558, 736, 9, 10
+	rotate: 90
+R_ribbon_01
+	bounds: 2, 47, 91, 161
+	rotate: 90
+R_ribbon_02
+	bounds: 1721, 1671, 130, 374
+R_white_01
+	bounds: 953, 529, 56, 59
+T_hair_01
+	bounds: 821, 722, 188, 192
+T_hair_02
+	bounds: 1190, 720, 194, 89
+	rotate: 90
+Tie_01
+	bounds: 2, 2, 43, 120
+	rotate: 90
+chain_01
+	bounds: 245, 452, 78, 35
+chain_02
+	bounds: 868, 677, 75, 43
+face_01
+	bounds: 2, 806, 231, 244
+	rotate: 90
+flush_01
+	bounds: 1426, 629, 85, 110
+	rotate: 90
+hair_01
+	bounds: 528, 117, 85, 150
+hair_01_1
+	bounds: 374, 8, 82, 149
+	rotate: 90
+hair_02
+	bounds: 627, 918, 119, 155
+	rotate: 90
+hair_03
+	bounds: 1277, 482, 122, 158
+	rotate: 90
+hair_04
+	bounds: 944, 151, 104, 168
+hair_05
+	bounds: 802, 329, 140, 178
+hair_06
+	bounds: 622, 188, 137, 206
+hair_07
+	bounds: 871, 82, 54, 168
+hair_08
+	bounds: 533, 269, 87, 129
+hair_09
+	bounds: 1281, 866, 48, 153
+	rotate: 90
+hair_10
+	bounds: 1146, 980, 57, 37
+	rotate: 90
+hair_11
+	bounds: 953, 590, 130, 56
+	rotate: 90
+hair_12
+	bounds: 528, 22, 184, 93
+hair_13
+	bounds: 474, 747, 290, 151
+	rotate: 90
+hair_14
+	bounds: 627, 669, 245, 192
+	rotate: 90
+hair_15
+	bounds: 198, 223, 227, 174
+	rotate: 90
+hair_15_01
+	bounds: 1853, 1892, 73, 69
+	rotate: 90
+hair_16
+	bounds: 2, 140, 163, 193
+hair_17
+	bounds: 374, 287, 157, 163
+hair_18
+	bounds: 784, 918, 128, 119
+hair_19
+	bounds: 1853, 1967, 78, 70
+	rotate: 90
+hair_20
+	bounds: 1056, 285, 100, 185
+hair_21
+	bounds: 802, 509, 149, 158
+hair_22
+	bounds: 1426, 716, 96, 164
+	rotate: 90
+hair_23
+	bounds: 1281, 821, 43, 107
+	rotate: 90
+halo_01
+	bounds: 1861, 1529, 71, 62
+halo_02
+	bounds: 167, 15, 206, 143
+	rotate: 90
+halo_02_AD
+	bounds: 1281, 606, 206, 143
+	rotate: 90
+halo_03
+	bounds: 1011, 643, 271, 177
+	rotate: 90
+halo_03_AD
+	bounds: 623, 396, 271, 177
+	rotate: 90
+headband_01
+	bounds: 457, 495, 223, 164
+	rotate: 90
+lace_01
+	bounds: 1583, 1524, 203, 119
+lace_02
+	bounds: 914, 921, 230, 116
+leg_01
+	bounds: 248, 769, 268, 224
+	rotate: 90
+leg__shawdow
+	bounds: 1160, 363, 135, 111
+	rotate: 90
+mouse_01
+	bounds: 221, 652, 18, 30
+mouse_02
+	bounds: 761, 323, 35, 30
+	rotate: 90
+mouse_02_2
+	bounds: 221, 716, 21, 25
+mouse_03
+	bounds: 1390, 831, 32, 33
+mouse_03_2
+	bounds: 221, 743, 22, 28
+mouse_04_2
+	bounds: 221, 743, 22, 28
+mouse_07_2
+	bounds: 221, 743, 22, 28
+mouse_08_2
+	bounds: 221, 743, 22, 28
+mouse_04
+	bounds: 167, 265, 28, 31
+mouse_05
+	bounds: 221, 590, 20, 16
+	rotate: 90
+mouse_05_2
+	bounds: 531, 735, 10, 13
+	rotate: 90
+mouse_09_2
+	bounds: 531, 735, 10, 13
+	rotate: 90
+mouse_06
+	bounds: 221, 632, 18, 18
+mouse_07
+	bounds: 221, 773, 22, 31
+mouse_08
+	bounds: 124, 10, 34, 35
+mouse_09
+	bounds: 221, 612, 18, 17
+	rotate: 90
+mouse_close_01
+	bounds: 1750, 1646, 23, 27
+	rotate: 90
+mouse_close_02
+	bounds: 472, 732, 13, 16
+	rotate: 90
+neck_01
+	bounds: 761, 101, 103, 106
+skirt_01
+	bounds: 245, 489, 278, 210
+	rotate: 90
+tag_01
+	bounds: 761, 209, 108, 112
+tag_02
+	bounds: 1437, 492, 135, 52
+	rotate: 90
+tag_03
+	bounds: 312, 86, 135, 60
+	rotate: 90
+tag_04
+	bounds: 1625, 1148, 130, 74
+tile_01
+	bounds: 2, 1039, 1184, 1006
+tile_Light_01
+	bounds: 1188, 916, 306, 248
+	rotate: 90
+tile_Light_02
+	bounds: 1438, 814, 408, 185
+	rotate: 90
+torso_01
+	bounds: 1462, 1286, 235, 323
+	rotate: 90
+torso_02
+	bounds: 1188, 1523, 393, 522
+
+Neru_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/B_light_01
+	bounds: 1529, 668, 408, 287
+01/P_light_02
+	bounds: 1849, 1502, 84, 389
+01/P_light_03
+	bounds: 1849, 1893, 153, 153
+01/P_light_red
+	bounds: 1888, 1350, 81, 83
+01/building_01
+	bounds: 1529, 957, 357, 475
+01/building_02
+	bounds: 2, 1436, 1236, 610
+01/building_03
+	bounds: 2, 363, 1071, 967
+	rotate: 90
+01/building_04
+	bounds: 1240, 1434, 612, 607
+	rotate: 90
+01/building_05
+	bounds: 971, 514, 918, 556
+	rotate: 90
+01/building_06
+	bounds: 971, 2, 510, 890
+	rotate: 90
+01/building_06_light
+	bounds: 2, 123, 255, 238
+01/building_Light
+	bounds: 1916, 1467, 41, 33
+01/light_00
+	bounds: 259, 146, 306, 215
+01/winddow_Close_02
+	bounds: 1849, 1435, 65, 65
+01/winddow_Close_Close
+	bounds: 1849, 1435, 65, 65
+
+Neru_home3.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+02/B_halo_01
+	bounds: 2, 963, 1377, 960
+02/B_halo_03
+	bounds: 1381, 1193, 306, 218
+02/B_halo_05
+	bounds: 2, 2, 1020, 959
+02/B_halo_06
+	bounds: 1024, 43, 918, 766
+	rotate: 90
+02/background_01
+	bounds: 1381, 1413, 510, 359
+	rotate: 90

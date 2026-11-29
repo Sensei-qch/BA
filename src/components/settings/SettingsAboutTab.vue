@@ -16,7 +16,14 @@ const projectDescription = computed(
   () => configs.value?.manifest?.description || configs.value?.description || ''
 )
 const projectIcon = computed(() => configs.value?.favicon || '/favicon144.png')
-const repoUrl = 'https://github.com/Sensei-qch/BA'
+
+/** 相关站点与仓库链接 */
+const links = [
+  { label: '本站仓库', url: 'https://github.com/Sensei-qch/BA' },
+  { label: '原型站', url: 'https://yuzifu.top/' },
+  { label: '原型仓库', url: 'https://github.com/sf-yuzifu/BA-style-homepage' },
+  { label: '模型来源', url: 'https://github.com/kiraio-moe/Schale-Archive' }
+]
 </script>
 
 <template>
@@ -24,17 +31,22 @@ const repoUrl = 'https://github.com/Sensei-qch/BA'
     <div class="about-hero">
       <img class="about-logo" :src="projectIcon" alt="" />
       <h2 class="about-title">
-        <a
-          class="about-title-link css-cursor-hover-enabled"
-          :href="repoUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {{ projectTitle }}
-        </a>
+        <span class="about-title-text">{{ projectTitle }}</span>
       </h2>
       <p v-if="projectDescription" class="about-tagline">{{ projectDescription }}</p>
     </div>
+    <nav class="about-links" aria-label="相关链接">
+      <a
+        v-for="link in links"
+        :key="link.url"
+        class="about-link css-cursor-hover-enabled"
+        :href="link.url"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ link.label }}
+      </a>
+    </nav>
     <footer class="about-footer">
       <p class="about-copyright">© {{ copyrightYear }} {{ authorName }}</p>
       <p class="about-build">
@@ -87,14 +99,35 @@ const repoUrl = 'https://github.com/Sensei-qch/BA'
   line-height: 1.2;
 }
 
-.about-title-link {
+.about-title-text {
   color: #003153;
-  text-decoration: none;
-  transition: color 0.2s;
 }
 
-.about-title-link:hover {
-  color: #4ec3f5;
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
+  max-width: clamp(420px, calc(26.25 * var(--u)), 100vw);
+}
+
+.about-link {
+  appearance: none;
+  display: inline-block;
+  padding: clamp(6px, calc(0.375 * var(--u)), 100vw) clamp(12px, calc(0.75 * var(--u)), 100vw);
+  font-size: clamp(13px, calc(0.8125 * var(--u)), 100vw);
+  font-weight: bold;
+  color: #003153;
+  background: #e8f6fd;
+  border: clamp(1px, calc(0.0625 * var(--u)), 100vw) solid #c9d8e2;
+  border-radius: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.about-link:hover {
+  color: #003153;
+  background: #d3effc;
 }
 
 .about-tagline {

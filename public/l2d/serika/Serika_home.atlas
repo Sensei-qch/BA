@@ -1,0 +1,549 @@
+Serika_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+FX_chain_2_2
+	bounds: 800, 647, 28, 41
+FX_chain_2_5
+	bounds: 2, 437, 26, 27
+FX_chain_3_3_light
+	bounds: 787, 830, 24, 39
+F_Hair_00
+	bounds: 1356, 179, 69, 127
+	offsets: 0, 1, 69, 128
+F_Hair_01
+	bounds: 864, 203, 75, 240
+	offsets: 0, 0, 99, 253
+	rotate: 90
+F_Hair_02
+	bounds: 1426, 231, 112, 222
+	offsets: 11, 8, 123, 243
+	rotate: 90
+F_Hair_03
+	bounds: 829, 810, 89, 156
+	offsets: 17, 0, 106, 157
+F_Hair_04
+	bounds: 1517, 884, 61, 140
+	offsets: 0, 0, 64, 143
+F_Hair_05
+	bounds: 1590, 1667, 49, 145
+	offsets: 1, 0, 56, 146
+F_Hair_06
+	bounds: 1639, 180, 162, 198
+	offsets: 10, 0, 174, 198
+	rotate: 90
+F_Hair_07
+	bounds: 1850, 1896, 151, 187
+	offsets: 4, 0, 175, 187
+	rotate: 90
+F_Hair_08
+	bounds: 1904, 254, 142, 147
+	offsets: 0, 3, 142, 150
+F_Hair_09
+	bounds: 383, 259, 64, 182
+	offsets: 0, 0, 69, 183
+	rotate: 90
+F_Hair_10
+	bounds: 881, 486, 93, 70
+F_Hair_11
+	bounds: 846, 708, 50, 127
+	offsets: 0, 0, 51, 127
+ID_Card
+	bounds: 1494, 1743, 71, 69
+	offsets: 0, 0, 71, 70
+ID_Card_clip_Down
+	bounds: 1000, 1956, 9, 9
+	offsets: 0, 0, 10, 9
+ID_Card_clip_up
+	bounds: 2, 1038, 11, 11
+	offsets: 0, 0, 12, 12
+ID_Card_shadow
+	bounds: 67, 667, 52, 75
+	offsets: 0, 0, 64, 75
+L_B_Eyebrows_00
+	bounds: 960, 1925, 8, 5
+L_B_Eyebrows_01
+	bounds: 954, 1790, 8, 6
+L_Eye_01
+	bounds: 954, 1989, 11, 35
+	offsets: 1, 0, 13, 35
+L_Eye_02
+	bounds: 954, 1919, 5, 14
+	offsets: 0, 0, 5, 15
+L_Eye_P_01
+	bounds: 2, 1027, 7, 10
+L_Eye_P_02
+	bounds: 954, 1983, 5, 6
+	offsets: 0, 0, 6, 7
+L_Eye_White
+	bounds: 2, 1048, 19, 43
+	offsets: 0, 0, 19, 44
+L_Eye_tear
+	bounds: 954, 1820, 9, 29
+L_Eyebrows_00
+	bounds: 236, 636, 29, 29
+	offsets: 0, 0, 30, 30
+L_Eyebrows_01
+	bounds: 446, 503, 29, 27
+	offsets: 0, 1, 30, 29
+L_Eyebrows_02
+	bounds: 2, 843, 22, 18
+	offsets: 0, 2, 23, 20
+L_Eyebrows_03
+	bounds: 868, 659, 29, 30
+	offsets: 0, 0, 30, 30
+L_Eyebrows_eyeclose_00
+	bounds: 1026, 1755, 21, 11
+	offsets: 2, 1, 24, 12
+L_Eyebrows_eyeclose_01
+	bounds: 522, 956, 20, 13
+	offsets: 3, 0, 24, 13
+L_Face_Eyelid_00
+	bounds: 1007, 1974, 9, 8
+L_Face_Eyelid_01
+	bounds: 797, 757, 21, 41
+	offsets: 0, 0, 23, 41
+L_Face_Eyelid_02
+	bounds: 523, 907, 22, 47
+	offsets: 0, 0, 23, 47
+L_eyeblow_00
+	bounds: 232, 1083, 18, 8
+	offsets: 4, 3, 22, 11
+L_eyeblow_01
+	bounds: 1154, 1768, 22, 8
+	offsets: 0, 0, 22, 9
+L_eyeblow_02
+	bounds: 341, 1078, 22, 13
+	offsets: 0, 0, 23, 14
+L_eyeblow_03
+	bounds: 87, 805, 23, 16
+	offsets: 0, 1, 23, 17
+L_eyeblow_04
+	bounds: 1091, 1743, 22, 10
+	offsets: 0, 2, 24, 13
+L_eyeblow_05
+	bounds: 1010, 1378, 20, 17
+L_flush
+	bounds: 954, 1770, 14, 17
+L_foot
+	bounds: 1620, 443, 198, 147
+L_foot_ribbon 01
+	bounds: 1016, 1385, 32, 67
+L_foot_ribbon 02
+	bounds: 2, 645, 40, 41
+	offsets: 0, 1, 40, 43
+L_foot_ribbon 03
+	bounds: 1261, 1963, 44, 74
+	offsets: 1, 0, 45, 75
+L_foot_ribbon 04
+	bounds: 954, 1323, 17, 84
+	offsets: 0, 0, 24, 84
+L_forearm_01_1
+	bounds: 1555, 337, 80, 153
+L_forearm_01_2
+	bounds: 954, 1930, 66, 117
+	offsets: 1, 0, 67, 117
+L_forearm_02
+	bounds: 457, 469, 69, 40
+	offsets: 6, 0, 75, 40
+L_hand
+	bounds: 1582, 1606, 52, 80
+	offsets: 13, 0, 65, 91
+L_hand_index 01
+	bounds: 2, 922, 17, 33
+	offsets: 0, 1, 17, 34
+L_hand_index 02
+	bounds: 1002, 1757, 23, 17
+	offsets: 0, 10, 23, 27
+L_hand_index 03
+	bounds: 954, 2024, 15, 23
+	offsets: 3, 2, 19, 27
+L_hand_middle
+	bounds: 153, 706, 29, 43
+	offsets: 0, 0, 29, 44
+L_hand_ring,pinky
+	bounds: 471, 1049, 40, 42
+	offsets: 0, 1, 40, 43
+L_hand_thumb 01
+	bounds: 685, 778, 25, 48
+	offsets: 0, 0, 30, 48
+L_hand_thumb 02
+	bounds: 822, 938, 33, 47
+	offsets: 0, 0, 34, 47
+L_lower leg
+	bounds: 1462, 618, 198, 350
+	offsets: 0, 1, 202, 352
+L_nekoear
+	bounds: 702, 696, 95, 104
+L_ribbon line 01
+	bounds: 1229, 803, 51, 110
+	offsets: 0, 1, 52, 112
+L_ribbon line 02
+	bounds: 1712, 1627, 44, 96
+	offsets: 0, 2, 45, 98
+L_terar_0
+	bounds: 181, 1086, 8, 6
+L_twintale
+	bounds: 1422, 1207, 311, 713
+L_upper leg
+	bounds: 1493, 1918, 343, 129
+	offsets: 0, 0, 343, 130
+L_upperarm
+	bounds: 1738, 499, 162, 224
+	offsets: 6, 0, 168, 224
+	rotate: 90
+R_B_Eyebrows_00
+	bounds: 281, 1081, 23, 10
+R_B_Eyebrows_01
+	bounds: 91, 788, 24, 11
+R_Eye_01
+	bounds: 367, 1055, 31, 36
+	offsets: 0, 0, 32, 36
+R_Eye_02
+	bounds: 975, 1874, 9, 16
+R_Eye_P_01
+	bounds: 398, 1080, 11, 11
+R_Eye_P_02
+	bounds: 224, 1084, 6, 6
+R_Eye_White
+	bounds: 954, 1728, 49, 52
+R_Eye_tear
+	bounds: 954, 1848, 22, 29
+R_Eyebrows_00
+	bounds: 1558, 1359, 61, 48
+R_Eyebrows_01
+	bounds: 1623, 1549, 62, 44
+	offsets: 0, 0, 63, 44
+R_Eyebrows_02
+	bounds: 166, 427, 55, 32
+R_Eyebrows_03
+	bounds: 633, 808, 62, 47
+R_Eyebrows_eyeclose_00
+	bounds: 301, 1067, 55, 24
+	offsets: 26, 0, 81, 47
+R_Eyebrows_eyeclose_01
+	bounds: 191, 1069, 52, 22
+	offsets: 1, 1, 55, 23
+R_Face_Eyelid_00
+	bounds: 544, 900, 23, 12
+R_Face_Eyelid_01
+	bounds: 416, 970, 53, 30
+R_Face_Eyelid_02
+	bounds: 184, 654, 53, 41
+	offsets: 0, 0, 53, 42
+R_eyeblow_00
+	bounds: 517, 446, 61, 30
+R_eyeblow_01
+	bounds: 524, 472, 52, 25
+R_eyeblow_02
+	bounds: 151, 452, 58, 17
+	offsets: 3, 0, 61, 17
+R_eyeblow_03
+	bounds: 1622, 2032, 63, 14
+R_eyeblow_04
+	bounds: 544, 869, 48, 39
+	offsets: 1, 0, 49, 39
+R_eyeblow_05
+	bounds: 526, 463, 58, 15
+	offsets: 6, 1, 64, 17
+R_flush
+	bounds: 87, 742, 63, 47
+	offsets: 0, 0, 64, 47
+R_foot
+	bounds: 1091, 180, 212, 150
+	offsets: 3, 0, 217, 172
+R_foot_ribbon 01
+	bounds: 839, 913, 44, 41
+	offsets: 1, 2, 46, 45
+R_foot_ribbon 02
+	bounds: 778, 673, 37, 56
+	offsets: 1, 0, 38, 56
+R_foot_ribbon 03
+	bounds: 1494, 1659, 24, 83
+	offsets: 1, 0, 25, 84
+R_foot_ribbon 04
+	bounds: 861, 681, 38, 80
+	offsets: 5, 0, 43, 80
+R_forearm_01_1
+	bounds: 2, 687, 88, 178
+	offsets: 0, 0, 88, 185
+R_forearm_01_2
+	bounds: 1578, 1806, 64, 101
+R_forearm_02
+	bounds: 400, 1042, 75, 50
+	offsets: 0, 0, 76, 50
+R_hand
+	bounds: 757, 867, 64, 83
+	offsets: 1, 8, 67, 91
+R_hand_index
+	bounds: 513, 1060, 19, 29
+	offsets: 2, 0, 22, 30
+R_hand_thumb_01
+	bounds: 954, 1878, 44, 59
+	offsets: 0, 0, 44, 61
+R_hand_thumb_02
+	bounds: 1142, 1732, 19, 42
+R_lower leg
+	bounds: 1764, 1595, 106, 382
+	offsets: 1, 18, 117, 400
+R_nekoear_01
+	bounds: 2, 855, 41, 61
+	offsets: 0, 0, 46, 61
+R_nekoear_02
+	bounds: 1494, 1793, 85, 136
+	offsets: 0, 4, 85, 140
+R_ribbon 01
+	bounds: 210, 389, 36, 45
+R_ribbon 02
+	bounds: 954, 1678, 21, 53
+	offsets: 0, 1, 22, 54
+R_ribbon line 01
+	bounds: 1727, 1748, 27, 118
+	offsets: 1, 0, 28, 119
+R_ribbon line 02
+	bounds: 1620, 1693, 29, 101
+	offsets: 0, 0, 30, 102
+R_terar_0
+	bounds: 1021, 1450, 26, 12
+R_twintale_1
+	bounds: 1588, 588, 157, 701
+R_twintale_2
+	bounds: 854, 360, 80, 251
+	offsets: 0, 0, 81, 252
+	rotate: 90
+R_twintale_3
+	bounds: 954, 1267, 191, 503
+	offsets: 23, 2, 223, 506
+R_twintale_4
+	bounds: 815, 403, 106, 571
+R_twintale_5
+	bounds: 483, 929, 46, 134
+	offsets: 0, 0, 47, 134
+R_upper leg
+	bounds: 460, 297, 466, 163
+	offsets: 0, 0, 466, 164
+R_upperarm
+	bounds: 1494, 1535, 131, 270
+backhead
+	bounds: 2, 230, 219, 239
+chain_2_1
+	bounds: 1023, 1461, 108, 286
+chain_2_2
+	bounds: 1842, 1571, 118, 272
+chain_2_2_down
+	bounds: 1040, 1603, 30, 55
+chain_2_2_up
+	bounds: 1053, 1660, 28, 55
+chain_2_3
+	bounds: 1838, 174, 89, 159
+chain_2_3_down
+	bounds: 1853, 1819, 99, 176
+	offsets: 30, 0, 129, 229
+	rotate: 90
+chain_2_4
+	bounds: 1649, 643, 92, 286
+chain_2_4_down
+	bounds: 836, 757, 24, 57
+	offsets: 0, 0, 24, 60
+chain_2_4_up
+	bounds: 996, 1325, 24, 57
+chain_2_5
+	bounds: 452, 333, 55, 62
+	offsets: 0, 0, 55, 63
+chain_3_1
+	bounds: 1688, 683, 99, 274
+chain_3_1_down
+	bounds: 1121, 1678, 29, 55
+chain_3_2
+	bounds: 1693, 925, 131, 266
+chain_3_3
+	bounds: 1704, 1007, 112, 264
+chain_3_3_down
+	bounds: 978, 1268, 31, 56
+	offsets: 0, 2, 32, 59
+chain_3_3_up
+	bounds: 1013, 1989, 31, 54
+chain_3_4
+	bounds: 247, 989, 102, 235
+	rotate: 90
+face
+	bounds: 1269, 712, 249, 300
+	rotate: 180
+face_light
+	bounds: 893, 1065, 26, 17
+	offsets: 3, 4, 29, 21
+flush_full
+	bounds: 1482, 1161, 233, 196
+hairshadow_01
+	bounds: 866, 967, 72, 108
+	offsets: 8, 0, 80, 126
+hairshadow_02
+	bounds: 1502, 1333, 56, 85
+hairshadow_03
+	bounds: 954, 1165, 38, 105
+	offsets: 1, 0, 44, 105
+halo 1
+	bounds: 1598, 1467, 100, 97
+halo 2
+	bounds: 1677, 1392, 263, 238
+mouth_00
+	bounds: 453, 974, 26, 15
+	offsets: 0, 1, 27, 16
+mouth_01
+	bounds: 449, 1021, 34, 20
+mouth_02
+	bounds: 264, 622, 31, 28
+	offsets: 0, 0, 32, 28
+mouth_03
+	bounds: 90, 797, 19, 13
+mouth_03_2
+	bounds: 1118, 1746, 19, 14
+	offsets: 0, 0, 19, 17
+mouth_04
+	bounds: 1011, 2038, 12, 9
+mouth_05
+	bounds: 475, 1031, 15, 22
+	offsets: 0, 1, 16, 24
+mouth_06
+	bounds: 103, 665, 31, 28
+	offsets: 1, 0, 33, 28
+mouth_07
+	bounds: 452, 952, 28, 18
+mouth_08
+	bounds: 377, 1000, 28, 15
+	offsets: 1, 0, 29, 15
+neck
+	bounds: 221, 313, 70, 84
+	offsets: 2, 0, 72, 84
+serika shadow_01
+	bounds: 531, 798, 365, 294
+	offsets: 5, 0, 373, 298
+serika shadow_02
+	bounds: 954, 1766, 336, 281
+	offsets: 0, 0, 336, 301
+serika shadow_03
+	bounds: 876, 386, 490, 324
+	offsets: 3, 0, 493, 324
+skirt_01
+	bounds: 1380, 992, 278, 215
+	offsets: 0, 3, 294, 225
+skirt_02
+	bounds: 1243, 380, 259, 260
+	offsets: 0, 1, 259, 262
+	rotate: 90
+skirt_03
+	bounds: 1668, 1868, 93, 69
+skirt_04
+	bounds: 1822, 640, 223, 136
+skirt_05
+	bounds: 1176, 712, 86, 98
+sunlight_01
+	bounds: 901, 547, 1500, 591
+	rotate: 270
+sunlight_02
+	bounds: 2, 437, 850, 654
+sunlight_03
+	bounds: 2, 1092, 950, 954
+sweat
+	bounds: 995, 1938, 8, 10
+	offsets: 0, 0, 9, 11
+swing pillar_01
+	bounds: 2, 172, 171, 1150
+	rotate: 270
+swing pillar_02
+	bounds: 1249, 182, 796, 822
+	offsets: 104, 0, 900, 822
+swing_base
+	bounds: 1555, 1291, 302, 182
+tear 1_0
+	bounds: 997, 1948, 11, 7
+tear 1_1
+	bounds: 21, 1076, 7, 13
+tear 1_2
+	bounds: 1003, 1966, 10, 8
+torso_01
+	bounds: 2, 366, 363, 459
+	offsets: 0, 0, 363, 485
+	rotate: 270
+torso_02
+	bounds: 261, 246, 197, 129
+	offsets: 0, 2, 198, 157
+
+Serika_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/backmap
+	bounds: 754, 723, 850, 423
+	offsets: 0, 162, 850, 585
+	rotate: 180
+01/cloud 01
+	bounds: 2, 906, 1750, 704
+	rotate: 180
+01/ground
+	bounds: 2, 1296, 1250, 751
+01/sky
+	bounds: 2, 698, 750, 455
+01/skyhalo_veritical_L
+	bounds: 2, 232, 291, 863
+	rotate: 270
+01/sunlight_01
+	bounds: 2, 361, 850, 335
+01/sunlight_02
+	bounds: 1508, 371, 700, 538
+	rotate: 90
+01/sunlight_03
+	bounds: 1254, 1296, 750, 753
+	rotate: 90
+01/tree 1
+	bounds: 788, 383, 550, 263
+01/tree 3
+	bounds: 1698, 256, 348, 250
+	offsets: 0, 0, 350, 250
+	rotate: 180
+
+Serika_home3.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+F/FX_bokhe_00
+	bounds: 1454, 1453, 548, 550
+F/FX_bokhe_L
+	bounds: 2, 17, 662, 722
+	rotate: 90
+F/FX_flares_Cenert
+	bounds: 725, 146, 787, 533
+	offsets: 1, 1, 789, 535
+F/FX_lense flares_01
+	bounds: 1514, 369, 247, 289
+	offsets: 0, 0, 248, 289
+F/FX_lense flares_02
+	bounds: 725, 105, 40, 39
+F/FX_lense flares_03
+	bounds: 1514, 659, 400, 286
+F/FX_roundflare
+	bounds: 1454, 948, 500, 504
+F/FX_toplight
+	bounds: 2, 681, 1450, 1321
+F/chain_1_1
+	bounds: 1577, 467, 191, 410
+	rotate: 90
+F/chain_1_1_up
+	bounds: 1454, 784, 47, 84
+F/chain_1_2
+	bounds: 1514, 169, 160, 399
+	offsets: 0, 0, 160, 400
+	rotate: 90
+F/chain_1_2_down
+	bounds: 1454, 704, 46, 84
+F/chain_1_3
+	bounds: 1514, 252, 191, 411
+	rotate: 90
+F/chain_1_4
+	bounds: 1514, 208, 164, 400
+	rotate: 90
+F/chain_1_4_up
+	bounds: 1454, 862, 48, 84
