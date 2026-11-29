@@ -3,7 +3,7 @@ import { Modal } from '@arco-design/web-vue'
 import { useResourceLoader } from './useResourceLoader'
 import { useConfig } from './useConfig'
 import { loadFonts } from '@/init/fonts'
-import { getFailedLobbyPaths, initLive2D } from '@/init/live2d'
+import { getFailedLobbyPaths, getInitialLobbyIndex, initLive2D } from '@/init/live2d'
 import { prefersReducedMotionNow } from './useReducedMotion'
 
 export function useLoading() {
@@ -129,11 +129,13 @@ export function useLoading() {
     // 添加字体加载任务
     resourceLoader.addResource('fonts_ready', '', 'font')
 
-    // 添加Live2D资源：按角色注册（粒度 N+1），逐角色完成时进度条线性推进
-    if (config.memorialLobbies && Array.isArray(config.memorialLobbies)) {
-      config.memorialLobbies.forEach((lobby, index) => {
-        resourceLoader.addResource(`live2d_${index}`, lobby.path + lobby.skel, 'live2d')
-      })
+    // 首屏只注册「当前选中」的一个角色作为加载任务。
+    // 其余角色由 doSetL2D 在切换时按需加载；若把 90 个全部注册进来，
+    // 加载屏会一直等待永远不在首屏完成的 Promise，停在 15% 不动。
+    if (config?.memorialLobbies?.length) {
+      const index = getInitialLobbyIndex(config.memorialLobbies.length)
+      const lobby = config.memorialLobbies[index]
+      resourceLoader.addResource(`live2d_${index}`, lobby.path + lobby.skel, 'live2d')
     }
   }
 
