@@ -7,6 +7,7 @@ import type { ModalReturn } from '@arco-design/web-vue'
 import { prefersReducedMotionNow } from '@/composables/useReducedMotion'
 import { consumeLocaleChangePending } from '@/composables/useConfig'
 import { useSettings } from '@/composables/useSettings'
+import { useCharacterSelect } from '@/composables/useCharacterSelect'
 import type { AppConfig } from '@/types/config'
 import { retryAsync } from '@/utils/retry'
 import { initTracks } from './useSpineTracks'
@@ -84,8 +85,11 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
     pointer
   } = deps
 
+  const characterSelect = useCharacterSelect()
   let animation: Spine | null = null
-  let id = 0
+  // 初始角色取 localStorage 里保存的索引（设置面板选择后跨次访问保留）
+  let id = characterSelect.readStoredIndex()
+  characterSelect.syncCurrent(id)
   let animationReady = false
   let modalRef: ModalReturn | null = null
   let originalOffsetPercent = 70
@@ -163,6 +167,10 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
 
     const lobbies = currentConfig.value.memorialLobbies
 
+    // 偏好里保存的索引可能来自旧版本（角色数变化），首次越界时回退到第一个角色
+    if (id >= lobbies.length) id = 0
+    characterSelect.syncCurrent(id)
+
     let newId: number
     switch (num) {
       case '-':
@@ -191,6 +199,7 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
     }
 
     id = newId
+    characterSelect.syncCurrent(newId)
     canSkip.value = true
     emit('canskip', true)
     talkPlayer.reset()

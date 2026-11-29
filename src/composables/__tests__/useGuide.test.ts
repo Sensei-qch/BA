@@ -46,15 +46,14 @@ describe('useGuide 步骤解析', () => {
       'contact',
       'icp',
       'footer',
-      'switch',
       'stage'
     ])
     const { useGuide, GUIDE_STEPS } = await importGuide()
-    expect(GUIDE_STEPS).toHaveLength(11)
+    expect(GUIDE_STEPS).toHaveLength(10)
     const guide = useGuide()
     await guide.requestStart(0)
     expect(guide.active.value).toBe(true)
-    expect(guide.steps.value).toHaveLength(11)
+    expect(guide.steps.value).toHaveLength(10)
   })
 
   it('无 icp 点位：条件步自动跳过，剩 10 步', async () => {
@@ -67,13 +66,12 @@ describe('useGuide 步骤解析', () => {
       'l2d-toggle',
       'contact',
       'footer',
-      'switch',
       'stage'
     ])
     const { useGuide } = await importGuide()
     const guide = useGuide()
     await guide.requestStart(0)
-    expect(guide.steps.value).toHaveLength(10)
+    expect(guide.steps.value).toHaveLength(9)
     expect(guide.steps.value.map((s) => s.selector)).not.toContain('[data-tour="icp"]')
   })
 
@@ -87,7 +85,7 @@ describe('useGuide 步骤解析', () => {
   })
 
   it('MusicBanner 未挂载等零星缺失：按序跳过，剩余步骤保持原顺序', async () => {
-    seedTargets(['level', 'wallet', 'settings', 'task', 'contact', 'footer', 'switch', 'stage'])
+    seedTargets(['level', 'wallet', 'settings', 'task', 'contact', 'footer', 'stage'])
     const { useGuide } = await importGuide()
     const guide = useGuide()
     await guide.requestStart(0)
@@ -99,7 +97,6 @@ describe('useGuide 步骤解析', () => {
       '[data-tour="task"]',
       '[data-tour="contact"]',
       '[data-tour="footer"]',
-      '[data-tour="switch"]',
       '#l2d-canvas'
     ])
   })

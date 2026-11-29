@@ -1,0 +1,547 @@
+Momoi_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+FX_Drop_Sweat_01
+	bounds: 2020, 1710, 26, 23
+FX_Drop_Sweat_02
+	bounds: 1937, 2026, 20, 21
+FX_Drop_Sweat_03
+	bounds: 1924, 2035, 10, 11
+FX_Drop_Sweat_04
+	bounds: 2028, 1751, 17, 18
+FX_Screen
+	bounds: 2, 1340, 1085, 706
+FX_nekomimi_01
+	bounds: 1088, 1771, 211, 275
+FX_nekomimi_02
+	bounds: 1370, 1239, 188, 284
+F_Hair_01
+	bounds: 1195, 219, 282, 329
+	offsets: 0, 0, 283, 329
+	rotate: 270
+F_Hair_02
+	bounds: 1205, 698, 168, 243
+	offsets: 1, 0, 169, 243
+	rotate: 90
+F_Hair_03
+	bounds: 101, 346, 210, 275
+	offsets: 0, 0, 210, 276
+	rotate: 270
+F_Hair_04
+	bounds: 1231, 572, 100, 242
+	offsets: 0, 1, 100, 243
+	rotate: 90
+F_Hair_05
+	bounds: 51, 449, 41, 218
+	offsets: 1, 1, 42, 220
+	rotate: 90
+F_Hair_06
+	bounds: 1703, 919, 100, 296
+	offsets: 0, 1, 100, 297
+	rotate: 90
+F_Hair_07
+	bounds: 1540, 297, 131, 356
+	rotate: 90
+Face
+	bounds: 2, 965, 374, 439
+	rotate: 90
+Hair_01
+	bounds: 794, 165, 171, 279
+	offsets: 1, 0, 172, 279
+	rotate: 270
+Hair_Shadow_01
+	bounds: 1336, 333, 93, 165
+	rotate: 90
+Hair_Shadow_02
+	bounds: 1961, 1825, 82, 221
+Hair_Shadow_03
+	bounds: 1983, 1709, 44, 170
+	offsets: 15, 0, 59, 171
+Hair_Shadow_04
+	bounds: 1025, 1242, 46, 97
+Hair_Shadow_05
+	bounds: 1211, 433, 67, 127
+	offsets: 0, 0, 67, 143
+	rotate: 90
+Hair_Shadow_06
+	bounds: 431, 527, 107, 189
+	offsets: 1, 0, 108, 189
+Hair_Shadow_07
+	bounds: 1208, 294, 40, 173
+	rotate: 90
+Hair_Shadow_08
+	bounds: 1983, 1890, 25, 79
+	offsets: 0, 0, 25, 108
+Head
+	bounds: 191, 657, 462, 385
+	offsets: 0, 1, 462, 386
+	rotate: 180
+L_Collar_01
+	bounds: 1676, 607, 303, 369
+	rotate: 270
+L_Eye_1_01
+	bounds: 1793, 1264, 64, 77
+L_Eye_1_02
+	bounds: 1088, 1646, 22, 27
+	offsets: 0, 1, 22, 28
+L_Eye_1_03
+	bounds: 613, 937, 60, 32
+L_Eye_2_01
+	bounds: 1982, 954, 64, 77
+L_Eye_2_02
+	bounds: 1890, 1710, 21, 28
+L_Eye_2_03
+	bounds: 1983, 1674, 60, 33
+L_Eye_3_01
+	bounds: 1557, 1853, 64, 77
+L_Eye_White
+	bounds: 640, 832, 120, 116
+L_Eyeblow_01
+	bounds: 654, 220, 97, 100
+L_Eyeblow_01_1
+	bounds: 1408, 1425, 43, 25
+	offsets: 0, 0, 44, 26
+L_Eyeblow_02
+	bounds: 88, 399, 101, 48
+	offsets: 0, 1, 101, 49
+L_Eyeblow_03
+	bounds: 752, 232, 102, 53
+L_Eyeblow_04
+	bounds: 224, 210, 99, 100
+L_Eyeblow_05
+	bounds: 224, 210, 99, 100
+L_Eyeblow_04_1
+	bounds: 1719, 1460, 47, 23
+	offsets: 0, 1, 47, 24
+L_Face_01
+	bounds: 1506, 1930, 120, 116
+L_Face_02
+	bounds: 1680, 1421, 87, 42
+L_Flush
+	bounds: 935, 280, 140, 136
+	offsets: 0, 10, 148, 146
+L_Forearm1_01
+	bounds: 843, 695, 300, 399
+	offsets: 0, 1, 301, 400
+L_Forearm2_02
+	bounds: 1615, 2006, 57, 40
+L_Forearm2_03
+	bounds: 1322, 1271, 58, 35
+	offsets: 6, 0, 77, 69
+L_Forearm3_01
+	bounds: 1872, 1644, 110, 403
+L_Forearm3_02
+	bounds: 819, 405, 110, 386
+	offsets: 0, 0, 110, 387
+	rotate: 90
+L_HairRibbon
+	bounds: 79, 684, 77, 67
+L_Hair_01
+	bounds: 1593, 398, 200, 454
+	rotate: 270
+L_Hair_03
+	bounds: 1758, 237, 82, 189
+	offsets: 1, 0, 83, 189
+	rotate: 90
+L_Hair_04
+	bounds: 346, 223, 208, 215
+	offsets: 0, 0, 208, 216
+L_Hair_05
+	bounds: 1462, 230, 107, 49
+	offsets: 1, 0, 108, 49
+L_Hair_06
+	bounds: 2, 233, 187, 147
+	rotate: 180
+L_Hair_07
+	bounds: 1044, 212, 107, 125
+	offsets: 0, 0, 107, 126
+	rotate: 90
+L_Hand
+	bounds: 71, 736, 100, 112
+L_Hood_01
+	bounds: 2, 283, 292, 117
+	offsets: 1, 0, 293, 117
+L_Hood_02
+	bounds: 621, 276, 263, 202
+	offsets: 0, 0, 269, 202
+L_Hood_03
+	bounds: 302, 819, 89, 68
+L_Hood_05
+	bounds: 1510, 1506, 55, 83
+L_Hood_06
+	bounds: 691, 1262, 126, 77
+	offsets: 0, 0, 126, 78
+L_Hood_08
+	bounds: 1231, 1926, 26, 25
+	offsets: 1, 0, 28, 25
+L_Index_01
+	bounds: 1088, 1805, 32, 25
+L_Index_02
+	bounds: 1629, 1984, 33, 25
+	offsets: 0, 1, 34, 26
+L_Index_03
+	bounds: 1125, 1594, 35, 34
+	offsets: 1, 1, 38, 35
+L_Middle_01
+	bounds: 1534, 1577, 35, 30
+	offsets: 1, 1, 37, 31
+L_Middle_02
+	bounds: 1352, 1973, 41, 33
+	offsets: 1, 1, 42, 34
+L_Middle_03
+	bounds: 1169, 1561, 37, 38
+	offsets: 1, 0, 39, 38
+L_Nekomimi
+	bounds: 962, 578, 210, 527
+	offsets: 0, 0, 211, 527
+	rotate: 90
+L_Palm_01
+	bounds: 917, 1275, 122, 65
+	offsets: 4, 0, 126, 66
+L_Palm_02
+	bounds: 818, 1255, 112, 84
+	offsets: 0, 1, 112, 85
+L_Pinky_01
+	bounds: 1088, 1829, 22, 34
+	offsets: 0, 1, 23, 35
+L_Pinky_02
+	bounds: 1258, 1777, 40, 25
+L_Pinky_03
+	bounds: 2006, 1992, 29, 55
+	offsets: 0, 1, 29, 56
+L_Ring_01
+	bounds: 1929, 1587, 37, 26
+	offsets: 0, 1, 38, 27
+L_Ring_02
+	bounds: 1603, 1930, 40, 34
+	offsets: 0, 1, 40, 35
+L_Ring_03
+	bounds: 1426, 1449, 42, 40
+	offsets: 0, 17, 42, 57
+L_Strap_01
+	bounds: 1088, 1380, 667, 496
+	rotate: 90
+L_T_Eyeblow_01
+	bounds: 1352, 1373, 86, 46
+	offsets: 0, 0, 86, 47
+L_T_Eyeblow_01_1
+	bounds: 1298, 2033, 52, 14
+	offsets: 0, 0, 53, 14
+L_T_Eyeblow_02
+	bounds: 1454, 1224, 99, 25
+L_T_Eyeblow_03
+	bounds: 1694, 1309, 92, 33
+L_T_Eyeblow_03_1
+	bounds: 1201, 1386, 53, 13
+	offsets: 0, 0, 53, 14
+L_Thumb_01
+	bounds: 1843, 1205, 63, 65
+	offsets: 1, 0, 64, 65
+Mouse_01
+	bounds: 1134, 1750, 71, 20
+	offsets: 2, 0, 75, 25
+Mouse_02
+	bounds: 1861, 1591, 80, 66
+	offsets: 1, 0, 82, 66
+Mouse_03
+	bounds: 790, 1319, 63, 20
+	offsets: 0, 0, 63, 21
+Mouse_04
+	bounds: 1088, 1753, 65, 50
+	offsets: 1, 0, 67, 50
+Mouse_05
+	bounds: 2, 1302, 64, 38
+	offsets: 1, 0, 65, 38
+Mouse_06
+	bounds: 1207, 1762, 60, 16
+Mouse_07
+	bounds: 1971, 895, 74, 53
+	offsets: 1, 0, 75, 55
+Mouse_08
+	bounds: 1605, 1923, 31, 14
+Mouse_09
+	bounds: 1300, 1785, 35, 9
+	offsets: 1, 0, 37, 10
+Mouse_10
+	bounds: 1139, 2007, 61, 41
+Mouse_11
+	bounds: 1511, 2034, 22, 12
+NeckCollar_01
+	bounds: 1088, 1494, 87, 141
+	offsets: 1, 0, 88, 142
+NeckCollar_02
+	bounds: 1617, 625, 58, 120
+	offsets: 0, 0, 59, 122
+NeckCollar_03
+	bounds: 1907, 571, 138, 81
+Neck_01
+	bounds: 1929, 1029, 107, 99
+Neck_02
+	bounds: 1227, 1273, 143, 115
+Necktie_01
+	bounds: 1594, 1329, 121, 249
+	offsets: 0, 0, 121, 250
+	rotate: 90
+Necktie_02
+	bounds: 1987, 1857, 28, 31
+	offsets: 0, 0, 28, 32
+Necktie_03
+	bounds: 1140, 1541, 35, 35
+Nose
+	bounds: 1884, 1670, 31, 32
+R_Coat_01
+	bounds: 588, 438, 266, 356
+	rotate: 90
+R_Coat_06
+	bounds: 1560, 1379, 668, 331
+	offsets: 0, 0, 762, 339
+	rotate: 270
+R_Collar_01
+	bounds: 1774, 366, 148, 244
+	offsets: 1, 0, 150, 244
+	rotate: 90
+R_Collar_02
+	bounds: 1648, 1191, 75, 42
+	offsets: 15, 23, 90, 66
+R_Eye_1_01
+	bounds: 1939, 293, 64, 74
+R_Eye_1_02
+	bounds: 1180, 1981, 22, 28
+	offsets: 0, 0, 23, 29
+R_Eye_1_03
+	bounds: 1896, 988, 58, 41
+R_Eye_2_01
+	bounds: 1715, 431, 63, 75
+	offsets: 0, 0, 63, 76
+R_Eye_2_02
+	bounds: 2026, 1802, 21, 28
+	offsets: 1, 1, 22, 30
+R_Eye_2_03
+	bounds: 490, 669, 57, 41
+R_Eye_3_01
+	bounds: 1135, 727, 64, 75
+R_Eye_White
+	bounds: 1553, 1210, 117, 106
+R_Eyeblow_01
+	bounds: 1645, 225, 109, 81
+	offsets: 1, 0, 110, 82
+R_Eyeblow_01_1
+	bounds: 2001, 1663, 44, 11
+	offsets: 1, 0, 45, 11
+R_Eyeblow_02
+	bounds: 709, 409, 103, 30
+R_Eyeblow_03
+	bounds: 579, 1298, 103, 41
+R_Eyeblow_04
+	bounds: 543, 227, 110, 85
+R_Eyeblow_05
+	bounds: 543, 227, 110, 85
+R_Eyeblow_04_1
+	bounds: 1624, 1392, 48, 9
+	offsets: 0, 0, 49, 9
+R_Face_01
+	bounds: 393, 787, 117, 106
+R_Face_02
+	bounds: 321, 1312, 94, 27
+	offsets: 0, 0, 95, 27
+R_Flush
+	bounds: 1202, 1938, 149, 110
+	offsets: 0, 16, 149, 162
+R_Forearm1_01 re
+	bounds: 851, 787, 508, 479
+R_Forearm1_03
+	bounds: 856, 495, 124, 48
+R_Forearm2_02
+	bounds: 2, 673, 176, 310
+	offsets: 1, 0, 216, 310
+R_Forearm3_01
+	bounds: 450, 563, 374, 418
+	offsets: 1, 0, 388, 418
+	rotate: 90
+R_Forearm3_02
+	bounds: 2, 475, 243, 358
+	offsets: 0, 0, 369, 420
+	rotate: 270
+R_HairRibbon
+	bounds: 505, 479, 73, 75
+	offsets: 1, 1, 74, 76
+R_Hair_01
+	bounds: 317, 398, 302, 410
+	offsets: 0, 0, 302, 411
+R_Hair_03
+	bounds: 1368, 234, 69, 213
+	offsets: 0, 1, 69, 214
+	rotate: 90
+R_Hair_04
+	bounds: 1181, 718, 173, 207
+	offsets: 0, 1, 173, 208
+	rotate: 90
+R_Hair_05
+	bounds: 1125, 1502, 47, 40
+	offsets: 0, 0, 48, 40
+R_Hair_06
+	bounds: 616, 286, 185, 147
+	offsets: 1, 1, 186, 148
+R_Hair_07
+	bounds: 1576, 1786, 31, 65
+	offsets: 0, 0, 32, 68
+R_Hair_08
+	bounds: 1492, 238, 174, 130
+	offsets: 0, 2, 174, 132
+R_Hair_09
+	bounds: 2, 974, 79, 36
+	offsets: 0, 0, 79, 37
+R_Hood_01
+	bounds: 375, 292, 222, 352
+	offsets: 0, 1, 222, 354
+	rotate: 90
+R_Hood_02
+	bounds: 1522, 351, 163, 347
+	rotate: 90
+R_Hood_03_re
+	bounds: 1083, 980, 848, 468
+	rotate: 180
+R_Hood_04
+	bounds: 431, 710, 109, 87
+	offsets: 8, 20, 120, 107
+R_Hood_06
+	bounds: 1301, 1852, 19, 47
+R_Index_01
+	bounds: 1766, 1448, 77, 103
+R_Index_02
+	bounds: 1749, 870, 59, 65
+	offsets: 1, 7, 60, 72
+R_Index_03
+	bounds: 1985, 239, 62, 84
+R_Middle_01
+	bounds: 1864, 265, 77, 113
+R_Middle_02
+	bounds: 874, 255, 64, 80
+R_Middle_03
+	bounds: 1359, 999, 67, 95
+	offsets: 1, 0, 68, 95
+R_Nekomimi
+	bounds: 1124, 482, 239, 534
+	offsets: 1, 0, 240, 534
+	rotate: 270
+R_Pinky_01
+	bounds: 1262, 1900, 73, 38
+	offsets: 0, 1, 73, 39
+R_Pinky_02
+	bounds: 1352, 2004, 63, 44
+R_Pinky_03
+	bounds: 1088, 1436, 80, 66
+R_Ring_01
+	bounds: 403, 1248, 83, 91
+	offsets: 0, 0, 84, 91
+R_Ring_02
+	bounds: 436, 236, 53, 77
+	offsets: 1, 0, 55, 78
+R_Ring_03
+	bounds: 1163, 289, 100, 105
+R_T_Eyeblow_01
+	bounds: 953, 1266, 94, 25
+R_T_Eyeblow_01_1
+	bounds: 1653, 1398, 50, 23
+R_T_Eyeblow_03_1
+	bounds: 1653, 1398, 50, 23
+R_T_Eyeblow_02
+	bounds: 173, 955, 97, 32
+R_T_Eyeblow_03
+	bounds: 1408, 1007, 75, 67
+R_Upperarm_01
+	bounds: 1355, 721, 337, 396
+	rotate: 270
+R_palm
+	bounds: 921, 517, 156, 102
+Ribbon_01
+	bounds: 1262, 343, 203, 166
+	offsets: 0, 0, 203, 167
+Ribbon_04
+	bounds: 1939, 1523, 107, 149
+Ribbon_06
+	bounds: 288, 253, 146, 130
+Ribbon_07
+	bounds: 870, 1092, 128, 92
+Ribbon_09
+	bounds: 1484, 1982, 26, 65
+	offsets: 0, 1, 26, 66
+Ribbon_11
+	bounds: 1804, 1419, 39, 33
+	offsets: 1, 1, 40, 34
+Skirt_02
+	bounds: 1844, 1119, 475, 201
+	rotate: 90
+Skirt_04
+	bounds: 1058, 239, 212, 183
+	offsets: 0, 0, 212, 318
+Sweat
+	bounds: 2031, 1967, 15, 25
+Sweat_01
+	bounds: 2035, 2021, 10, 11
+Sweat_02
+	bounds: 1988, 2034, 13, 13
+Sweat_03
+	bounds: 1414, 2033, 13, 14
+Sweat_04
+	bounds: 2030, 2034, 12, 13
+Sweat_05
+	bounds: 1657, 2007, 14, 12
+Sweat_06
+	bounds: 1984, 1974, 14, 12
+Sweat_07
+	bounds: 1132, 2038, 9, 10
+Ticket
+	bounds: 405, 930, 485, 409
+Ticket_Shadow_01
+	bounds: 2, 402, 95, 93
+	offsets: 0, 0, 98, 93
+Ticket_Shadow_02
+	bounds: 1282, 1791, 48, 59
+	offsets: 2, 2, 52, 62
+white
+	bounds: 1088, 2044, 3, 2
+
+Momoi_home2.png
+	size: 1024, 1024
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+01/BG2
+	bounds: 2, 563, 581, 431
+01/B_Hair_01
+	bounds: 584, 802, 193, 193
+01/B_Hair_04
+	bounds: 789, 723, 92, 140
+	offsets: 0, 0, 126, 204
+01/B_Hair_05
+	bounds: 721, 567, 110, 159
+	offsets: 0, 0, 113, 219
+	rotate: 180
+01/B_Hair_06
+	bounds: 764, 568, 127, 201
+	offsets: 1, 0, 148, 255
+	rotate: 180
+01/B_Hair_07
+	bounds: 851, 814, 112, 178
+	offsets: 0, 2, 156, 239
+01/B_Hair_1
+	bounds: 834, 633, 71, 270
+	offsets: 0, 1, 71, 271
+01/B_Hair_2
+	bounds: 838, 559, 172, 155
+	offsets: 0, 0, 172, 156
+	rotate: 270
+01/B_Hair_3
+	bounds: 860, 750, 116, 212
+	offsets: 0, 1, 116, 213
+01/Halo
+	bounds: 584, 683, 190, 119
+01/L_Hood_07
+	bounds: 772, 903, 91, 78
+	offsets: 0, 0, 108, 104
+	rotate: 90
+01/R_Leg
+	bounds: 584, 591, 138, 90

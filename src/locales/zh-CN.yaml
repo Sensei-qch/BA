@@ -54,6 +54,9 @@ memorialLobbies:
   - name: 爱丽丝(临战)
   - name: 凯伊
   - name: 星野
+  - name: 柚子
+  - name: 桃
+  - name: 绿
 
 # 爱丽丝(临战)角色的语音对话翻译
 memorialLobbies[0]:
@@ -88,6 +91,37 @@ memorialLobbies[2]:
     Hoshino_MemorialLobby_3_1: 老师，我的头……
     Hoshino_MemorialLobby_3_2: 嘿嘿，开玩笑的。
     Hoshino_MemorialLobby_3_3: 稍微陪我休息一下吧。
+# 柚子角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
+memorialLobbies[3]:
+  voice:
+    Yuzu_MemorialLobby_1: 老师，来得正好！游戏开发部今天也要好好加油。
+    Yuzu_MemorialLobby_2: 这次的作品，一定会完成的。
+    Yuzu_MemorialLobby_3_1: 老师觉得……这个玩法怎么样？
+    Yuzu_MemorialLobby_3_2: 我会一直做下去的，直到您满意为止。
+    Yuzu_MemorialLobby_4: 只要有老师在，我就不害怕了。
+# 桃角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
+memorialLobbies[4]:
+  voice:
+    Momoi_MemorialLobby_1_1: 老师老师，来看新游戏吗？
+    Momoi_MemorialLobby_1_2: 桃桃可是游戏开发部的王牌哦！
+    Momoi_MemorialLobby_2_1: 嘿嘿，玩得开心就好啦。
+    Momoi_MemorialLobby_2_2: 接下来还有更厉害的创意呢。
+    Momoi_MemorialLobby_3_1: 老师，试试看这个吧！
+    Momoi_MemorialLobby_3_2: 怎么样，是不是很有趣？
+    Momoi_MemorialLobby_4: 能和老师一起玩，桃桃最开心了。
+    Momoi_MemorialLobby_5_1: 以后也要一直陪我玩哦，老师。
+    Momoi_MemorialLobby_5_2: 约好了！
+# 绿角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
+memorialLobbies[5]:
+  voice:
+    Midori_MemorialLobby_1_1: 老师……欢迎来到游戏开发部。
+    Midori_MemorialLobby_1_2: 那个，请坐，我泡了茶。
+    Midori_MemorialLobby_2: 这个游戏，是我和姐姐一起做的。
+    Midori_MemorialLobby_3_1: 嗯……您觉得哪里还可以改进？
+    Midori_MemorialLobby_3_2: 我会努力做到更好的。
+    Midori_MemorialLobby_4_1: 老师总是这么温柔。
+    Midori_MemorialLobby_4_2: 有您在，我就有信心了。
+    Midori_MemorialLobby_4_3: 嗯……请多指教，老师。
 
 # 通用界面翻译字符串
 translate:
@@ -123,6 +157,9 @@ translate:
   settings: 设置
   settingsAudio: 音量
   settingsPresentation: 演出
+  settingsCharacter: 角色
+  settingsCharacterDesc: 选择回忆大厅中陪伴你的学生。
+  settingsCharacterCurrent: 当前角色
   settingsLanguage: 语言
   settingsLanguageDesc: 选择界面显示语言。「跟随浏览器」将按系统语言自动匹配。
   settingsLanguageAuto: 跟随浏览器

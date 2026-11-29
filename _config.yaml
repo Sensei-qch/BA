@@ -256,6 +256,42 @@ memorialLobbies:
       offsetX: 40
       offsetY: 40
 
+  # 角色4 - Yuzu(柚子 / 千禧年游戏开发部，3.8→4.2 转换)
+  - name: Yuzu
+    path: '/l2d/yuzu/'
+    skel: 'Yuzu_home.skel'
+    atlas: 'Yuzu_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
+  # 角色5 - Momoi(桃 / 千禧年游戏开发部，3.8→4.2 转换)
+  - name: Momoi
+    path: '/l2d/momoi/'
+    skel: 'Momoi_home.skel'
+    atlas: 'Momoi_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
+  # 角色6 - Midori(绿 / 千禧年游戏开发部，3.8→4.2 转换)
+  - name: Midori
+    path: '/l2d/midori/'
+    skel: 'Midori_home.skel'
+    atlas: 'Midori_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
 
 bio:
   student:

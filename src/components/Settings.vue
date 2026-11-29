@@ -5,6 +5,7 @@ import { useGuide } from '@/composables/useGuide'
 import SettingsAboutTab from '@/components/settings/SettingsAboutTab.vue'
 import SettingsAudioTab from '@/components/settings/SettingsAudioTab.vue'
 import SettingsPresentationTab from '@/components/settings/SettingsPresentationTab.vue'
+import SettingsCharacterTab from '@/components/settings/SettingsCharacterTab.vue'
 
 const props = defineProps<{
   visible: boolean
@@ -18,12 +19,13 @@ const { configs } = useConfig()
 
 const t = computed(() => configs.value?.translate ?? {})
 
-type TabKey = 'audio' | 'presentation' | 'about'
+type TabKey = 'audio' | 'presentation' | 'character' | 'about'
 const activeTab = ref<TabKey>('audio')
 
 const tabs = computed<Array<{ key: TabKey; label: string }>>(() => [
   { key: 'audio', label: t.value.settingsAudio || 'Volume' },
   { key: 'presentation', label: t.value.settingsPresentation || 'Presentation' },
+  { key: 'character', label: t.value.settingsCharacter || '角色' },
   { key: 'about', label: t.value.about || 'About' }
 ])
 
@@ -109,6 +111,7 @@ const moveTab = (step: number) => {
       <div class="panel scroll-hidden" role="tabpanel">
         <SettingsAudioTab v-if="activeTab === 'audio'" />
         <SettingsPresentationTab v-else-if="activeTab === 'presentation'" />
+        <SettingsCharacterTab v-else-if="activeTab === 'character'" />
         <SettingsAboutTab v-else-if="activeTab === 'about'" />
       </div>
     </div>

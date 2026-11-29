@@ -1,0 +1,116 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { useConfig } from '@/composables/useConfig'
+import { useCharacterSelect } from '@/composables/useCharacterSelect'
+
+const { configs } = useConfig()
+const t = computed(() => configs.value?.translate ?? {})
+const lobbies = computed(() => configs.value?.memorialLobbies ?? [])
+const { currentIndex, requestSwitch } = useCharacterSelect()
+
+/** 角色显示名：去掉常见的括号备注，保留学生名 */
+const displayName = (name: string) => name.replace(/\s*[（(].*?[)）]\s*$/, '').trim()
+
+const select = (index: number) => {
+  if (index === currentIndex.value) return
+  requestSwitch(index)
+}
+</script>
+
+<template>
+  <section class="row">
+    <h3 class="row-title">{{ t.settingsCharacter || '角色' }}</h3>
+    <p class="row-desc">{{ t.settingsCharacterDesc }}</p>
+
+    <div class="char-grid">
+      <button
+        v-for="(lobby, index) in lobbies"
+        :key="lobby.name + index"
+        type="button"
+        class="char-card css-cursor-hover-enabled"
+        :class="{ active: index === currentIndex }"
+        :aria-pressed="index === currentIndex"
+        @click="select(index)"
+      >
+        <span class="char-card__check" aria-hidden="true">✓</span>
+        <span class="char-card__name">{{ displayName(lobby.name) }}</span>
+        <span v-if="index === currentIndex" class="char-card__current">
+          {{ t.settingsCharacterCurrent || '当前' }}
+        </span>
+      </button>
+    </div>
+
+    <p v-if="lobbies.length === 0" class="char-empty">暂无可用角色</p>
+  </section>
+</template>
+
+<style scoped>
+.char-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(clamp(96px, calc(6 * var(--u)), 100vw), 1fr));
+  gap: clamp(8px, calc(0.5 * var(--u)), 100vw);
+}
+
+.char-card {
+  position: relative;
+  appearance: none;
+  font: inherit;
+  border: clamp(2px, calc(0.125 * var(--u)), 100vw) solid #c9d8e2;
+  background: #f7fbfe;
+  border-radius: clamp(6px, calc(0.375 * var(--u)), 100vw);
+  padding: clamp(12px, calc(0.75 * var(--u)), 100vw) clamp(8px, calc(0.5 * var(--u)), 100vw);
+  min-height: clamp(64px, calc(4 * var(--u)), 100vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  color: #003153;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.char-card:hover {
+  background: #e8f6fd;
+}
+
+.char-card:active {
+  transform: scale(0.96);
+}
+
+.char-card.active {
+  border-color: #4ec3f5;
+  background: #e8f6fd;
+}
+
+.char-card__name {
+  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  font-weight: bold;
+  word-break: break-word;
+  text-align: center;
+}
+
+.char-card__check {
+  position: absolute;
+  top: clamp(4px, calc(0.25 * var(--u)), 100vw);
+  right: clamp(6px, calc(0.375 * var(--u)), 100vw);
+  font-size: clamp(14px, calc(0.875 * var(--u)), 100vw);
+  color: #4ec3f5;
+  opacity: 0;
+}
+
+.char-card.active .char-card__check {
+  opacity: 1;
+}
+
+.char-card__current {
+  font-size: clamp(11px, calc(0.6875 * var(--u)), 100vw);
+  color: #4ec3f5;
+}
+
+.char-empty {
+  font-size: clamp(13px, calc(0.8125 * var(--u)), 100vw);
+  color: #8a97a5;
+  text-align: center;
+}
+</style>

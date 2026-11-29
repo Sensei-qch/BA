@@ -17,10 +17,10 @@ import {
 import { findDialogueAnchorBone } from '@/composables/spine/boneDetect'
 import { boneToClientPoint } from '@/composables/spine/boneToClient'
 import type { SpineInteractionContext } from '@/composables/spine/types'
-import { useSettings } from '@/composables/useSettings'
+import { useCharacterSelect } from '@/composables/useCharacterSelect'
 
 const { configs, locale } = useConfig()
-const { lobbyArrowKeys } = useSettings()
+const { switchRequest } = useCharacterSelect()
 const { modalOpen } = useModalOpen()
 const emit = defineEmits<{
   canskip: [value: boolean]
@@ -107,6 +107,12 @@ pointerHooks.cancelHoverRaf = pointer.cancelHoverRaf
 
 const { setL2D, skipStartIdle, webglFailed } = spine
 
+// 设置面板发出的角色切换请求在这里落地执行
+watch(switchRequest, (req) => {
+  if (!req) return
+  void setL2D(req.index)
+})
+
 /** SKIP 按钮瞬态可见：演出开始展示 1s 后自动隐藏，之后由 hover（桌面）/ 点按（触屏）唤起 */
 const skipShown = ref(false)
 let skipHideTimer: number | null = null
@@ -164,38 +170,16 @@ const {
 /** 弹窗打开时不显示台词（避免挡在 Modal 上方） */
 const dialogueVisible = computed(() => showDialogue.value && !modalOpen.value)
 
-const isEditableTarget = (target: EventTarget | null): boolean => {
-  if (!(target instanceof HTMLElement)) return false
-  const tag = target.tagName
-  return tag === 'INPUT' || tag === 'TEXTAREA' || target.isContentEditable
-}
-
-const onLobbyKeydown = (e: KeyboardEvent) => {
-  if (!lobbyArrowKeys.value) return
-  if (props.l2dOnly || webglFailed.value) return
-  if (isEditableTarget(e.target)) return
-  if (modalOpen.value) return
-  if (e.key === 'ArrowLeft') {
-    e.preventDefault()
-    setL2D('-')
-  } else if (e.key === 'ArrowRight') {
-    e.preventDefault()
-    setL2D('+')
-  }
-}
-
 const onWindowResize = () => {
   onDialogueResize()
 }
 
 onMounted(() => {
-  window.addEventListener('keydown', onLobbyKeydown)
   window.addEventListener('resize', onWindowResize)
   hoverMedia.addEventListener('change', onHoverMediaChange)
 })
 
 onUnmounted(() => {
-  window.removeEventListener('keydown', onLobbyKeydown)
   window.removeEventListener('resize', onWindowResize)
   hoverMedia.removeEventListener('change', onHoverMediaChange)
   if (skipHideTimer) {
@@ -251,32 +235,7 @@ if (import.meta.env.DEV) {
 </script>
 
 <template>
-  <div id="change" v-if="!props.l2dOnly && !webglFailed">
-    <!-- 原生 button：Enter/Space 由浏览器接管；←/→ 方向键切换角色保留（非原生行为）。
-         引导点位挂在箭头 button 而非全屏容器 #change——后者 rect 是整屏，框选失真 -->
-    <button
-      type="button"
-      class="css-cursor-hover-enabled"
-      data-tour="switch"
-      :aria-label="currentConfig?.translate?.prevPage"
-      @click="setL2D('-')"
-      @keydown.left.prevent="setL2D('-')"
-      @keydown.right.prevent="setL2D('+')"
-    >
-      <img src="/l2d/arrow.png" alt="" />
-    </button>
-    <button
-      type="button"
-      class="css-cursor-hover-enabled"
-      data-tour="switch"
-      :aria-label="currentConfig?.translate?.nextPage"
-      @click="setL2D('+')"
-      @keydown.left.prevent="setL2D('-')"
-      @keydown.right.prevent="setL2D('+')"
-    >
-      <img src="/l2d/arrow.png" alt="" />
-    </button>
-  </div>
+  <!-- 角色切换已移至「设置 → 角色」，大厅不再显示左右箭头 -->
   <!-- 演出期间全屏点击跳过层（桌面点任意处弹确认；触屏点按先唤起下方 SKIP 按钮）。
        透明层不再可聚焦——「可聚焦不可见」是 a11y 瑕疵，键盘走下方可见 SKIP 按钮 -->
   <div

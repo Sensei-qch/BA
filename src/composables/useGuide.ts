@@ -38,12 +38,6 @@ export const GUIDE_STEPS: GuideStep[] = [
   { selector: '[data-tour="icp"]', titleKey: 'guideStep8Title', descKey: 'guideStep8Desc' },
   { selector: '[data-tour="footer"]', titleKey: 'guideStep9Title', descKey: 'guideStep9Desc' },
   {
-    selector: '[data-tour="switch"]',
-    titleKey: 'guideStep10Title',
-    descKey: 'guideStep10Desc',
-    multi: true
-  },
-  {
     selector: '#l2d-canvas',
     titleKey: 'guideStep11Title',
     descKey: 'guideStep11Desc',

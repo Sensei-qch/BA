@@ -8,29 +8,15 @@ import SettingRadio from '@/components/SettingRadio.vue'
 
 const { configs } = useConfig()
 const { prefersReducedMotion } = useReducedMotion()
-const { introMode, lobbyArrowKeys } = useSettings()
+const { introMode } = useSettings()
 const { requestStart } = useGuide()
 
 const t = computed(() => configs.value?.translate ?? {})
-
-const onOffOptions = computed(() => [
-  { value: 'on', label: t.value.settingsOn || 'On' },
-  { value: 'off', label: t.value.settingsOff || 'Off' }
-])
 
 const introOptions = computed(() => [
   { value: 'always', label: t.value.settingsIntroAlways || 'Every visit' },
   { value: 'once', label: t.value.settingsIntroOnce || 'First visit only' }
 ])
-
-const boolToSwitch = (value: boolean) => (value ? 'on' : 'off')
-
-const lobbyArrowKeysSwitch = computed({
-  get: () => boolToSwitch(lobbyArrowKeys.value),
-  set: (value: string) => {
-    lobbyArrowKeys.value = value === 'on'
-  }
-})
 
 const introSwitch = computed({
   get: () => introMode.value,
@@ -53,16 +39,6 @@ const introSwitch = computed({
       :options="introOptions"
       :label="t.settingsIntro"
       :disabled="prefersReducedMotion"
-    />
-  </section>
-
-  <section class="row">
-    <h3 class="row-title">{{ t.settingsLobbyArrowKeys || 'Arrow keys' }}</h3>
-    <p class="row-desc">{{ t.settingsLobbyArrowKeysDesc }}</p>
-    <SettingRadio
-      v-model="lobbyArrowKeysSwitch"
-      :options="onOffOptions"
-      :label="t.settingsLobbyArrowKeys"
     />
   </section>
 
