@@ -51,99 +51,38 @@ icp:
 
 # 纪念大厅角色显示名称翻译
 memorialLobbies:
-  - name: 爱丽丝(临战)
-  - name: 凯伊
   - name: 星野
-  - name: 柚子
-  - name: 桃
-  - name: 绿
+  - name: 日奈
+  - name: 爱丽丝(临战)
+  - name: 优香
+  - name: 爱丽丝
+  - name: 佳代子
+  - name: 凯伊
+  - name: 白子
+  - name: 阿鲁
+  - name: 梓
+  - name: 若藻
+  - name: 千夏
+  - name: 玛丽
+  - name: 伊织
+  - name: 日富美
+  - name: 小春
+  - name: 野乃美
+  - name: 真白
   - name: 星野(泳装)
   - name: 星野(对策委员会)
-  - name: 爱理
-  - name: 茜
-  - name: 明里
-  - name: 亚子
-  - name: 亚子(少女)
-  - name: 爱丽丝
-  - name: 阿鲁
-  - name: 阿鲁(新年)
-  - name: 明日奈
-  - name: 敦子
-  - name: 绫音
-  - name: 梓
-  - name: 梓(泳装)
-  - name: 切里诺
-  - name: 千夏
-  - name: 千世
-  - name: 永美
-  - name: 吹雪
-  - name: 花绘
-  - name: 花子
-  - name: 晴
-  - name: 遥
-  - name: 春香
-  - name: 响
-  - name: Hihumi
-  - name: 日奈
-  - name: 日向
-  - name: 日和
-  - name: 伊吹
-  - name: 伊织
-  - name: 泉
-  - name: 泉(泳装)
-  - name: 泉奈
-  - name: 枫
-  - name: 花凛
-  - name: 佳代子
-  - name: 和纱
-  - name: 绮良良
-  - name: 桐乃
-  - name: 小春
-  - name: 小玉
-  - name: 小鸟
-  - name: 真纪
-  - name: 玛丽
-  - name: 玛丽娜
-  - name: 真白
-  - name: 真白(泳装)
-  - name: 美森
-  - name: 美咲
-  - name: 宫子
-  - name: 萌
-  - name: 红叶
-  - name: 睦月
-  - name: 睦月(新年)
-  - name: 凪咲
-  - name: 涅露
-  - name: 和
-  - name: 野乃美
-  - name: 皮娜
-  - name: 樱子
-  - name: 纱织
-  - name: 纱夜
-  - name: 纱夜(便服)
-  - name: 芹香
-  - name: 芹香(新年)
-  - name: 芹梨
-  - name: 时雨
-  - name: 志美子
-  - name: 白子
-  - name: 白子(骑行服)
-  - name: 静子
-  - name: 旬
-  - name: 堇
-  - name: 铃美
-  - name: 巴
-  - name: 椿
-  - name: 剑崎
-  - name: 宇多春
-  - name: 若藻
-  - name: 芳美
-  - name: 优香
-  - name: 娘口
 
-# 爱丽丝(临战)角色的语音对话翻译
+# 星野角色的语音对话翻译
 memorialLobbies[0]:
+  voice:
+    Hoshino_MemorialLobby_0: 嗯——老师，今天也要悠闲地度过吗？
+    Hoshino_MemorialLobby_1: 啊……好困。
+    Hoshino_MemorialLobby_2: 和老师在一起的话，哪里都能睡着呢。
+    Hoshino_MemorialLobby_3_1: 老师，我的头……
+    Hoshino_MemorialLobby_3_2: 嘿嘿，开玩笑的。
+    Hoshino_MemorialLobby_3_3: 稍微陪我休息一下吧。
+# 爱丽丝(临战)角色的语音对话翻译
+memorialLobbies[2]:
   voice:
     CH0334_MemorialLobby_1_1: 诶嘿嘿。老师，吓到了吗？
     CH0334_MemorialLobby_1_2: 因为想要和老师欣赏这片夜空……所以呼唤了您。
@@ -154,7 +93,7 @@ memorialLobbies[0]:
     CH0334_MemorialLobby_4: 就如同那片星空一般，这个世界的美好，明明已经可以多到和大家一起分享也没关系的程度了……
     CH0334_MemorialLobby_5: ……果然，爱丽丝还是不能理解。
 # 凯伊角色的语音对话翻译
-memorialLobbies[1]:
+memorialLobbies[6]:
   voice:
     CH0335_MemorialLobby_1_1: 别担心。
     CH0335_MemorialLobby_1_2: 我是不会消失的。
@@ -166,48 +105,8 @@ memorialLobbies[1]:
     CH0335_MemorialLobby_4_2: 我会一直在这里。
     CH0335_MemorialLobby_5_1: 这话我只在这里说……我——
     CH0335_MemorialLobby_5_2: 并不讨厌老师呢。
-# 星野角色的语音对话翻译（Schale-Archive 3.8→4.2 转换 PoC；该仓库无语音，仅台词气泡）
-memorialLobbies[2]:
-  voice:
-    Hoshino_MemorialLobby_0: 嗯——老师，今天也要悠闲地度过吗？
-    Hoshino_MemorialLobby_1: 啊……好困。
-    Hoshino_MemorialLobby_2: 和老师在一起的话，哪里都能睡着呢。
-    Hoshino_MemorialLobby_3_1: 老师，我的头……
-    Hoshino_MemorialLobby_3_2: 嘿嘿，开玩笑的。
-    Hoshino_MemorialLobby_3_3: 稍微陪我休息一下吧。
-# 柚子角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
-memorialLobbies[3]:
-  voice:
-    Yuzu_MemorialLobby_1: 老师，来得正好！游戏开发部今天也要好好加油。
-    Yuzu_MemorialLobby_2: 这次的作品，一定会完成的。
-    Yuzu_MemorialLobby_3_1: 老师觉得……这个玩法怎么样？
-    Yuzu_MemorialLobby_3_2: 我会一直做下去的，直到您满意为止。
-    Yuzu_MemorialLobby_4: 只要有老师在，我就不害怕了。
-# 桃角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
-memorialLobbies[4]:
-  voice:
-    Momoi_MemorialLobby_1_1: 老师老师，来看新游戏吗？
-    Momoi_MemorialLobby_1_2: 桃桃可是游戏开发部的王牌哦！
-    Momoi_MemorialLobby_2_1: 嘿嘿，玩得开心就好啦。
-    Momoi_MemorialLobby_2_2: 接下来还有更厉害的创意呢。
-    Momoi_MemorialLobby_3_1: 老师，试试看这个吧！
-    Momoi_MemorialLobby_3_2: 怎么样，是不是很有趣？
-    Momoi_MemorialLobby_4: 能和老师一起玩，桃桃最开心了。
-    Momoi_MemorialLobby_5_1: 以后也要一直陪我玩哦，老师。
-    Momoi_MemorialLobby_5_2: 约好了！
-# 绿角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；该仓库无语音，仅台词气泡）
-memorialLobbies[5]:
-  voice:
-    Midori_MemorialLobby_1_1: 老师……欢迎来到游戏开发部。
-    Midori_MemorialLobby_1_2: 那个，请坐，我泡了茶。
-    Midori_MemorialLobby_2: 这个游戏，是我和姐姐一起做的。
-    Midori_MemorialLobby_3_1: 嗯……您觉得哪里还可以改进？
-    Midori_MemorialLobby_3_2: 我会努力做到更好的。
-    Midori_MemorialLobby_4_1: 老师总是这么温柔。
-    Midori_MemorialLobby_4_2: 有您在，我就有信心了。
-    Midori_MemorialLobby_4_3: 嗯……请多指教，老师。
-# 星野(泳装)角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；无语音，仅台词气泡）
-memorialLobbies[6]:
+# 星野(泳装)角色的语音对话翻译
+memorialLobbies[18]:
   voice:
     HoshinoSwimsuit_MemorialLobby_1: 嗯——夏天果然还是要这样悠闲地度过呢。
     HoshinoSwimsuit_MemorialLobby_2_1: 老师，海水凉凉的，很舒服哦。
