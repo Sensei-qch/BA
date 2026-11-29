@@ -292,6 +292,30 @@ memorialLobbies:
       offsetX: 40
       offsetY: 40
 
+  # 角色7 - Hoshino(泳装)（Schale-Archive 3.8→4.2 转换）
+  - name: Hoshino(泳装)
+    path: '/l2d/hoshino_swimsuit/'
+    skel: 'Hoshino_swimsuit.skel'
+    atlas: 'Hoshino_swimsuit.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
+  # 角色8 - Hoshino等·对策委员会（群像，Schale-Archive 3.8→4.2 转换）
+  - name: Hoshino(对策委员会)
+    path: '/l2d/hoshino_multi/'
+    skel: 'LobbyHoshino_multi.skel'
+    atlas: 'LobbyHoshino_multi.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
 
 bio:
   student:

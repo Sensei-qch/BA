@@ -57,6 +57,8 @@ memorialLobbies:
   - name: 柚子
   - name: 桃
   - name: 绿
+  - name: 星野(泳装)
+  - name: 星野(对策委员会)
 
 # 爱丽丝(临战)角色的语音对话翻译
 memorialLobbies[0]:
@@ -122,6 +124,19 @@ memorialLobbies[5]:
     Midori_MemorialLobby_4_1: 老师总是这么温柔。
     Midori_MemorialLobby_4_2: 有您在，我就有信心了。
     Midori_MemorialLobby_4_3: 嗯……请多指教，老师。
+# 星野(泳装)角色的语音对话翻译（Schale-Archive 3.8→4.2 转换；无语音，仅台词气泡）
+memorialLobbies[6]:
+  voice:
+    HoshinoSwimsuit_MemorialLobby_1: 嗯——夏天果然还是要这样悠闲地度过呢。
+    HoshinoSwimsuit_MemorialLobby_2_1: 老师，海水凉凉的，很舒服哦。
+    HoshinoSwimsuit_MemorialLobby_2_2: 要不要也来一起泡一泡？
+    HoshinoSwimsuit_MemorialLobby_3_1: 氮气……啊，我是说，好清爽。
+    HoshinoSwimsuit_MemorialLobby_3_2: 嘿嘿，被老师看到偷懒了。
+    HoshinoSwimsuit_MemorialLobby_4_1: 这样的夏天，要是能一直持续下去就好了。
+    HoshinoSwimsuit_MemorialLobby_4_2: 因为有老师在嘛。
+    HoshinoSwimsuit_MemorialLobby_5_1: 稍微睡一会儿……老师就在旁边吧？
+    HoshinoSwimsuit_MemorialLobby_5_2: 嗯，那就安心了。
+# 星野(对策委员会)为群像动画，无台词事件。
 
 # 通用界面翻译字符串
 translate:
