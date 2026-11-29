@@ -244,6 +244,18 @@ memorialLobbies:
       offsetX: 40
       offsetY: 40
 
+  # 角色3 - Hoshino(星野，由 Schale-Archive 3.8 转换为 4.2)
+  - name: Hoshino
+    path: '/l2d/hoshino/'
+    skel: 'Hoshino_home.skel'
+    atlas: 'Hoshino_home.atlas'
+    offset: 0.5
+    dialogueDisplay:
+      mode: auto
+      side: right
+      offsetX: 40
+      offsetY: 40
+
 
 bio:
   student:

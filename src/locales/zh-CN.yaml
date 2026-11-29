@@ -53,7 +53,7 @@ icp:
 memorialLobbies:
   - name: 爱丽丝(临战)
   - name: 凯伊
-  - name: 日奈(泳装)
+  - name: 星野
 
 # 爱丽丝(临战)角色的语音对话翻译
 memorialLobbies[0]:
@@ -79,6 +79,15 @@ memorialLobbies[1]:
     CH0335_MemorialLobby_4_2: 我会一直在这里。
     CH0335_MemorialLobby_5_1: 这话我只在这里说……我——
     CH0335_MemorialLobby_5_2: 并不讨厌老师呢。
+# 星野角色的语音对话翻译（Schale-Archive 3.8→4.2 转换 PoC；该仓库无语音，仅台词气泡）
+memorialLobbies[2]:
+  voice:
+    Hoshino_MemorialLobby_0: 嗯——老师，今天也要悠闲地度过吗？
+    Hoshino_MemorialLobby_1: 啊……好困。
+    Hoshino_MemorialLobby_2: 和老师在一起的话，哪里都能睡着呢。
+    Hoshino_MemorialLobby_3_1: 老师，我的头……
+    Hoshino_MemorialLobby_3_2: 嘿嘿，开玩笑的。
+    Hoshino_MemorialLobby_3_3: 稍微陪我休息一下吧。
 
 # 通用界面翻译字符串
 translate:

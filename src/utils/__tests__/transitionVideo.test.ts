@@ -33,7 +33,7 @@ describe('TRANSITION_SETS', () => {
       const set = TRANSITION_SETS[key]
       expect(set.mov).toMatch(/^\/.+\.mov$/)
       expect(set.webm).toMatch(/^\/.+\.webm$/)
-      expect(set.curtainBg).toMatch(/^\/.+\.png$/)
+      expect(set.curtainBg).toMatch(/^\/.+\.(png|webp)$/)
     }
   })
 
