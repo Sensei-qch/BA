@@ -1,0 +1,354 @@
+Chinatsu_home.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+Background_02
+	bounds: 2, 546, 1330, 1502
+	offsets: 1287, 655, 3536, 3025
+Eyebrows_01_1
+	bounds: 1332, 1253, 60, 97
+Eyebrows_01_2
+	bounds: 1732, 2021, 24, 26
+	offsets: 2, 2, 26, 29
+Eyebrows_02_1
+	bounds: 1332, 1474, 45, 79
+	offsets: 1, 1, 46, 80
+Eyebrows_02_2
+	bounds: 22, 1965, 21, 24
+	offsets: 1, 2, 23, 27
+Eyebrows_03_1
+	bounds: 1818, 1646, 78, 72
+Eyebrows_03_2
+	bounds: 2033, 1873, 14, 52
+	offsets: 1, 1, 16, 55
+Glasses_01
+	bounds: 119, 1543, 127, 195
+	offsets: 0, 0, 128, 195
+Glasses_02
+	bounds: 1498, 828, 118, 35
+	offsets: 0, 1, 120, 36
+L_Eyebrows_01
+	bounds: 2011, 1824, 36, 78
+	offsets: 1, 0, 37, 79
+L_Eyebrows_02
+	bounds: 122, 1746, 28, 62
+	offsets: 1, 1, 31, 64
+L_Eyebrows_03
+	bounds: 1873, 1672, 26, 60
+	offsets: 2, 2, 29, 64
+L_arm_01
+	bounds: 213, 182, 162, 272
+	offsets: 22, 37, 190, 309
+	rotate: 90
+L_arm_02
+	bounds: 1220, 295, 342, 341
+	offsets: 7, 0, 351, 343
+L_arm_03
+	bounds: 842, 382, 400, 181
+L_arm_04
+	bounds: 1985, 1568, 61, 56
+	offsets: 0, 16, 61, 74
+L_arm_05
+	bounds: 1860, 176, 186, 158
+	offsets: 64, 26, 250, 184
+L_eye_01
+	bounds: 1787, 2025, 13, 22
+	offsets: 2, 2, 18, 26
+L_eye_012
+	bounds: 1800, 2032, 11, 15
+	offsets: 1, 2, 15, 20
+L_eye_02
+	bounds: 2, 2011, 10, 15
+	offsets: 2, 2, 15, 20
+L_eye_03
+	bounds: 2, 1967, 21, 45
+	offsets: 1, 1, 23, 47
+L_finger_01
+	bounds: 1821, 1685, 52, 96
+	offsets: 2, 3, 55, 101
+L_hand_01
+	bounds: 1332, 1520, 125, 132
+	offsets: 0, 5, 127, 139
+L_leg_01
+	bounds: 221, 540, 518, 256
+	offsets: 0, 0, 520, 256
+L_leg_02
+	bounds: 2, 386, 214, 205
+	offsets: 0, 63, 438, 268
+	rotate: 90
+L_leg_03
+	bounds: 683, 267, 236, 148
+	offsets: 88, 3, 340, 152
+L_leg_04
+	bounds: 1333, 1654, 83, 66
+	offsets: 20, 57, 129, 123
+R_Eyebrows_01
+	bounds: 1332, 1475, 70, 105
+R_Eyebrows_02
+	bounds: 1332, 1286, 76, 83
+	offsets: 3, 0, 79, 85
+R_Eyebrows_03
+	bounds: 112, 1609, 60, 80
+	offsets: 0, 1, 60, 81
+R_arm_01
+	bounds: 1893, 825, 138, 368
+	offsets: 2, 0, 141, 368
+R_arm_02
+	bounds: 1579, 1206, 96, 111
+	offsets: 3, 15, 101, 137
+R_arm_03
+	bounds: 1775, 1562, 115, 112
+	offsets: 1, 5, 121, 119
+R_arm_04
+	bounds: 477, 369, 450, 287
+	offsets: 2, 1, 452, 289
+R_eye_01
+	bounds: 1870, 2023, 20, 24
+	offsets: 2, 2, 24, 28
+R_eye_012
+	bounds: 1333, 1922, 16, 15
+	offsets: 1, 1, 19, 18
+R_eye_02
+	bounds: 5, 1952, 13, 15
+	offsets: 1, 2, 15, 19
+R_eye_03
+	bounds: 1759, 2003, 28, 45
+	offsets: 2, 2, 32, 49
+R_finger_01
+	bounds: 7, 1839, 89, 64
+	offsets: 1, 0, 90, 64
+R_finger_02
+	bounds: 1559, 1397, 77, 39
+	offsets: 2, 2, 79, 43
+R_finger_03
+	bounds: 271, 1445, 66, 28
+	offsets: 1, 2, 69, 32
+R_finger_04
+	bounds: 2, 1534, 71, 50
+	offsets: 2, 1, 74, 52
+R_finger_05
+	bounds: 111, 1023, 122, 94
+	offsets: 1, 4, 126, 104
+R_hand_01
+	bounds: 107, 705, 170, 162
+	offsets: 2, 2, 174, 167
+R_leg_01
+	bounds: 1332, 949, 534, 238
+	offsets: 11, 0, 545, 239
+R_leg_02
+	bounds: 985, 232, 268, 215
+	offsets: 0, 254, 414, 469
+R_leg_03
+	bounds: 1816, 1712, 227, 335
+	offsets: 4, 0, 232, 337
+R_leg_04
+	bounds: 959, 183, 214, 117
+	offsets: 0, 13, 221, 130
+Ribbon_01
+	bounds: 1333, 1932, 84, 116
+	offsets: 1, 1, 88, 118
+Ribbon_02
+	bounds: 1333, 1705, 53, 50
+	offsets: 1, 1, 55, 52
+Ribbon_03
+	bounds: 1332, 746, 119, 92
+	offsets: 1, 0, 120, 93
+Ribbon_04
+	bounds: 5, 1432, 155, 198
+	offsets: 2, 2, 169, 205
+	rotate: 90
+Ribbon_05
+	bounds: 1436, 2019, 31, 28
+	offsets: 1, 1, 34, 32
+Ribbon_06
+	bounds: 1792, 1920, 68, 127
+	offsets: 2, 2, 71, 130
+Ribbon_07
+	bounds: 1332, 1199, 115, 55
+	offsets: 1, 2, 117, 59
+Ribbon_08
+	bounds: 12, 882, 106, 146
+	offsets: 2, 2, 109, 149
+Ribbon_09
+	bounds: 925, 563, 159, 23
+	offsets: 0, 1, 161, 26
+Ribbon_10
+	bounds: 1817, 1131, 99, 40
+	offsets: 1, 2, 100, 43
+Ribbon_11
+	bounds: 204, 1526, 64, 58
+	offsets: 1, 1, 66, 61
+Skirt_01
+	bounds: 1720, 518, 326, 310
+	offsets: 1, 1, 327, 311
+Skirt_02
+	bounds: 377, 1140, 103, 63
+	offsets: 24, 29, 127, 95
+Skirt_03
+	bounds: 2, 1577, 184, 289
+	offsets: 2, 0, 187, 294
+Skirt_04
+	bounds: 1597, 1151, 448, 423
+	offsets: 0, 0, 449, 425
+Skirt_05
+	bounds: 1892, 321, 153, 181
+Skirt_06
+	bounds: 2, 933, 124, 235
+	offsets: 1, 3, 126, 239
+Sweat_01
+	bounds: 1888, 2028, 20, 19
+	offsets: 1, 1, 22, 22
+collar_01
+	bounds: 1423, 142, 156, 112
+	offsets: 2, 1, 159, 114
+collar_02
+	bounds: 1900, 1676, 34, 44
+	offsets: 2, 2, 37, 47
+collar_03
+	bounds: 1552, 1176, 199, 65
+	offsets: 2, 11, 201, 77
+ear_01
+	bounds: 1561, 177, 158, 59
+	offsets: 2, 2, 160, 61
+eyewhite_01
+	bounds: 1949, 1471, 98, 102
+	offsets: 1, 1, 99, 104
+eyewhite_02
+	bounds: 2, 1883, 56, 80
+	offsets: 2, 0, 60, 82
+face_shadow_01
+	bounds: 1332, 1196, 256, 318
+	offsets: 0, 2, 257, 320
+facecover_01
+	bounds: 268, 1233, 146, 213
+	offsets: 0, 0, 148, 215
+hair_01
+	bounds: 1692, 869, 212, 168
+	offsets: 0, 2, 212, 172
+	rotate: 180
+hair_02
+	bounds: 1721, 188, 309, 344
+hair_03
+	bounds: 1088, 142, 213, 167
+	offsets: 0, 1, 214, 170
+	rotate: 180
+hair_04
+	bounds: 1890, 1533, 156, 288
+	offsets: 0, 0, 158, 288
+hair_05
+	bounds: 1240, 181, 193, 232
+	offsets: 1, 0, 195, 232
+hair_06
+	bounds: 100, 122, 156, 194
+	offsets: 1, 0, 159, 196
+	rotate: 90
+hair_07
+	bounds: 1901, 667, 211, 143
+	offsets: 0, 0, 213, 144
+	rotate: 270
+hair_08
+	bounds: 756, 207, 248, 178
+	offsets: 0, 1, 249, 179
+hair_09
+	bounds: 1528, 870, 373, 221
+	offsets: 0, 0, 375, 221
+hair_10
+	bounds: 165, 138, 181, 202
+	offsets: 2, 2, 185, 205
+	rotate: 90
+hair_11
+	bounds: 1532, 1418, 145, 99
+	offsets: 3, 2, 149, 102
+hair_12
+	bounds: 1407, 175, 314, 207
+	offsets: 0, 2, 316, 209
+hair_13
+	bounds: 1385, 1645, 46, 32
+	offsets: 2, 1, 50, 34
+hair_14
+	bounds: 362, 1197, 114, 54
+	offsets: 5, 2, 121, 74
+hair_15
+	bounds: 1426, 252, 318, 264
+	offsets: 14, 3, 332, 267
+hair_16
+	bounds: 2, 1117, 360, 410
+hair_17
+	bounds: 2, 128, 371, 158
+	offsets: 1, 4, 373, 163
+	rotate: 90
+hair_18
+	bounds: 1364, 1916, 71, 132
+	offsets: 2, 1, 76, 134
+hair_19
+	bounds: 481, 191, 182, 239
+	offsets: 26, 3, 210, 243
+	rotate: 90
+hair_20
+	bounds: 1526, 841, 128, 36
+	offsets: 2, 2, 132, 40
+hair_21
+	bounds: 670, 604, 163, 93
+	offsets: 1, 1, 164, 97
+hair_22
+	bounds: 1814, 914, 101, 71
+	offsets: 0, 0, 103, 71
+hair_23
+	bounds: 534, 932, 88, 60
+	offsets: 2, 2, 92, 63
+hair_24
+	bounds: 2, 761, 198, 226
+	offsets: 12, 3, 212, 232
+halo_01
+	bounds: 56, 169, 536, 598
+	offsets: 0, 0, 537, 598
+	rotate: 90
+halo_02
+	bounds: 1299, 452, 543, 602
+	offsets: 0, 2, 543, 605
+	rotate: 90
+head_01_nose
+	bounds: 179, 770, 381, 361
+	offsets: 0, 0, 382, 361
+mouse_01
+	bounds: 2021, 1794, 24, 40
+	offsets: 2, 1, 27, 43
+mouse_02
+	bounds: 1850, 2011, 19, 36
+	offsets: 6, 7, 27, 45
+mouse_03
+	bounds: 1417, 2016, 11, 25
+	offsets: 2, 2, 15, 28
+mouse_04
+	bounds: 1782, 1986, 10, 21
+	offsets: 2, 2, 13, 25
+mouse_05
+	bounds: 1801, 1886, 25, 38
+	offsets: 1, 2, 29, 42
+mouse_06
+	bounds: 2, 1795, 28, 43
+	offsets: 2, 1, 32, 46
+mouse_07
+	bounds: 2021, 2009, 21, 38
+	offsets: 5, 3, 29, 41
+neck_01
+	bounds: 482, 788, 167, 139
+	offsets: 5, 5, 173, 144
+nose_01
+	bounds: 1333, 1881, 38, 35
+	offsets: 0, 1, 39, 36
+torso_01
+	bounds: 1333, 1512, 535, 488
+	offsets: 0, 0, 536, 488
+	rotate: 90
+
+Chinatsu_home2.png
+	size: 2048, 2048
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+BG/Background_01
+	bounds: 2, 504, 1935, 1435
+	offsets: 211, 472, 2829, 2421
+	rotate: 180
