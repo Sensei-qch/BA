@@ -13,9 +13,12 @@ import { initSiteSeo } from '@/init/seo'
 import { useConfig } from '@/composables/useConfig'
 import { useWallet } from '@/composables/useWallet'
 import { useSettings } from '@/composables/useSettings'
+import { useStaticRender } from '@/composables/useStaticRender'
 
 // 尽早应用页面缩放偏好，避免首屏闪烁
 useSettings()
+// 建立静态模式对渲染冻结的全局监听（常驻，脱离组件作用域）
+useStaticRender()
 
 // 初始化应用
 initApp()

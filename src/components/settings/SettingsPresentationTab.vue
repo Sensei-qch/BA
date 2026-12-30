@@ -8,7 +8,7 @@ import SettingRadio from '@/components/SettingRadio.vue'
 
 const { configs } = useConfig()
 const { prefersReducedMotion } = useReducedMotion()
-const { introMode, pageZoom } = useSettings()
+const { introMode, pageZoom, staticMode, clickEffect } = useSettings()
 const { requestStart } = useGuide()
 
 const t = computed(() => configs.value?.translate ?? {})
@@ -43,6 +43,25 @@ const zoomSwitch = computed({
     pageZoom.value = Number(value) as typeof pageZoom.value
   }
 })
+
+const onOffOptions = computed(() => [
+  { value: 'on', label: t.value.settingsOn || '开启' },
+  { value: 'off', label: t.value.settingsOff || '关闭' }
+])
+
+const staticSwitch = computed({
+  get: () => (staticMode.value ? 'on' : 'off'),
+  set: (value: string) => {
+    staticMode.value = value === 'on'
+  }
+})
+
+const clickEffectSwitch = computed({
+  get: () => (clickEffect.value ? 'on' : 'off'),
+  set: (value: string) => {
+    clickEffect.value = value === 'on'
+  }
+})
 </script>
 
 <template>
@@ -62,12 +81,32 @@ const zoomSwitch = computed({
   </section>
 
   <section class="row">
+    <h3 class="row-title">{{ t.settingsClickFx || '鼠标与点击特效' }}</h3>
+    <p class="row-desc">{{ t.settingsClickFxDesc }}</p>
+    <SettingRadio
+      v-model="clickEffectSwitch"
+      :options="onOffOptions"
+      :label="t.settingsClickFx || '鼠标与点击特效'"
+    />
+  </section>
+
+  <section class="row">
     <h3 class="row-title">{{ t.settingsPageZoom || '页面缩放' }}</h3>
     <p class="row-desc">{{ t.settingsPageZoomDesc || '调整整个页面的显示比例。' }}</p>
     <SettingRadio
       v-model="zoomSwitch"
       :options="zoomOptions"
       :label="t.settingsPageZoom || '页面缩放'"
+    />
+  </section>
+
+  <section class="row">
+    <h3 class="row-title">{{ t.settingsStaticMode || '静态模式' }}</h3>
+    <p class="row-desc">{{ t.settingsStaticModeDesc }}</p>
+    <SettingRadio
+      v-model="staticSwitch"
+      :options="onOffOptions"
+      :label="t.settingsStaticMode || '静态模式'"
     />
   </section>
 

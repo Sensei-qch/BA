@@ -19,6 +19,10 @@ interface SettingsPersistedState {
   lobbyArrowKeys?: boolean
   /** 页面缩放比例，默认 80% */
   pageZoom?: number
+  /** 静态模式：角色渲染一帧后停渲染、背景/音频动效全停，默认关闭 */
+  staticMode?: boolean
+  /** 自定义光标与点击特效，默认开启 */
+  clickEffect?: boolean
 }
 
 const STORAGE_KEY = 'fa-settings'
@@ -38,6 +42,9 @@ const bgmVolume = ref(DEFAULT_BGM_VOLUME)
 const introMode = ref<IntroMode>('once')
 const lobbyArrowKeys = ref(true)
 const pageZoom = ref<PageZoom>(DEFAULT_PAGE_ZOOM)
+/** 静态模式开关（模块级导出，供渲染冻结控制读取） */
+export const staticMode = ref(false)
+const clickEffect = ref(true)
 
 // 「已看过开场」不是用户可调项，不进 UI，只用于 introMode === 'once' 的判断
 let introSeen = false
@@ -76,6 +83,12 @@ const applyPageZoom = (value: PageZoom) => {
   document.documentElement.style.setProperty('--page-scale', String(value))
 }
 
+/** 静态模式：把 class 挂到根元素，CSS 动效用一条 html.static-mode 规则统一关 */
+const applyStaticMode = (value: boolean) => {
+  if (typeof document === 'undefined') return
+  document.documentElement.classList.toggle('static-mode', value)
+}
+
 const applyPersistedState = (state: SettingsPersistedState) => {
   applyingRemote = true
   try {
@@ -86,12 +99,15 @@ const applyPersistedState = (state: SettingsPersistedState) => {
     introMode.value = state.introMode === 'always' ? 'always' : 'once'
     lobbyArrowKeys.value = state.lobbyArrowKeys ?? true
     pageZoom.value = readPageZoom(state.pageZoom)
+    staticMode.value = state.staticMode ?? false
+    clickEffect.value = state.clickEffect ?? true
     if (state.introSeen !== undefined) introSeen = state.introSeen
     if (state.guideSeen !== undefined) guideSeen = state.guideSeen
   } finally {
     applyingRemote = false
   }
   applyPageZoom(pageZoom.value)
+  applyStaticMode(staticMode.value)
 }
 
 const saveState = () => {
@@ -108,7 +124,9 @@ const saveState = () => {
         introSeen,
         guideSeen,
         lobbyArrowKeys: lobbyArrowKeys.value,
-        pageZoom: pageZoom.value
+        pageZoom: pageZoom.value,
+        staticMode: staticMode.value,
+        clickEffect: clickEffect.value
       })
     )
   } catch {
@@ -147,10 +165,21 @@ const ensureInit = () => {
 
   scope.run(() => {
     watch(
-      [voiceMuted, voiceVolume, bgmMuted, bgmVolume, introMode, lobbyArrowKeys, pageZoom],
+      [
+        voiceMuted,
+        voiceVolume,
+        bgmMuted,
+        bgmVolume,
+        introMode,
+        lobbyArrowKeys,
+        pageZoom,
+        staticMode,
+        clickEffect
+      ],
       saveState
     )
     watch(pageZoom, (value) => applyPageZoom(value))
+    watch(staticMode, (value) => applyStaticMode(value))
   })
 }
 
@@ -198,6 +227,8 @@ export function useSettings() {
     introMode,
     lobbyArrowKeys,
     pageZoom,
+    staticMode,
+    clickEffect,
     effectiveVoiceVolume,
     effectiveBgmVolume,
     shouldPlayIntro,

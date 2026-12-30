@@ -29,7 +29,7 @@ export interface PlaylistEntry {
  */
 export function useMusicPlayer() {
   const { configs } = useConfig()
-  const { effectiveBgmVolume } = useSettings()
+  const { effectiveBgmVolume, staticMode } = useSettings()
 
   const translate = computed(() => configs.value?.translate)
 
@@ -47,6 +47,8 @@ export function useMusicPlayer() {
   let currentHowl: Howl | null = null
   let retryTimer: ReturnType<typeof setTimeout> | null = null
   let progressRafId: number | null = null
+  /** 静态模式下的低频进度定时器（替代 rAF，避免逐帧刷新） */
+  let progressIntervalId: ReturnType<typeof setInterval> | null = null
   let retryCount = 0
   const MAX_RETRY_COUNT = 3
   /** play() 被浏览器自动播放策略拦下的待播标记（页面无手势直达大厅时触发）：不换歌，等首次点击补播 */
@@ -73,25 +75,43 @@ export function useMusicPlayer() {
       cancelAnimationFrame(progressRafId)
       progressRafId = null
     }
+    if (progressIntervalId !== null) {
+      clearInterval(progressIntervalId)
+      progressIntervalId = null
+    }
   }
 
-  /** 播放期间用 rAF 同步进度（howler 本身没有进度事件） */
+  /** 读取一次播放进度（howler 本身没有进度事件） */
+  const syncProgress = () => {
+    const howl = currentHowl
+    if (!howl) return
+    if (!seeking.value) {
+      const pos = howl.seek()
+      if (typeof pos === 'number') progress.value = pos
+    }
+    const d = howl.duration()
+    if (d > 0 && d !== duration.value) duration.value = d
+  }
+
+  /** 播放期间同步进度：常态用 rAF 逐帧；静态模式降为每 1 秒一次 */
   const startProgressLoop = () => {
     stopProgressLoop()
-    const tick = () => {
-      const howl = currentHowl
-      if (howl) {
-        if (!seeking.value) {
-          const pos = howl.seek()
-          if (typeof pos === 'number') progress.value = pos
-        }
-        const d = howl.duration()
-        if (d > 0 && d !== duration.value) duration.value = d
+    if (staticMode.value) {
+      syncProgress()
+      progressIntervalId = setInterval(syncProgress, 1000)
+    } else {
+      const tick = () => {
+        syncProgress()
+        progressRafId = requestAnimationFrame(tick)
       }
       progressRafId = requestAnimationFrame(tick)
     }
-    progressRafId = requestAnimationFrame(tick)
   }
+
+  // 静态模式切换时按当前播放状态重建进度循环（不影响播放本身）
+  watch(staticMode, () => {
+    if (playing.value) startProgressLoop()
+  })
 
   /** 释放当前曲目（切歌/卸载/隐藏前调用），避免多个 Howl 同时挂载 */
   const releaseCurrent = () => {

@@ -18,10 +18,14 @@ const projectDescription = computed(
 const projectIcon = computed(() => configs.value?.favicon || '/favicon144.png')
 
 /** 相关站点与仓库链接 */
+const originalAuthor = '小鱼yuzifu（Yuzifu）'
+const originalAuthorUrl = 'https://github.com/sf-yuzifu'
+const originalRepoUrl = 'https://github.com/sf-yuzifu/BA-style-homepage'
+
 const links = [
   { label: '本站仓库', url: 'https://github.com/Sensei-qch/BA' },
   { label: '原型站', url: 'https://yuzifu.top/' },
-  { label: '原型仓库', url: 'https://github.com/sf-yuzifu/BA-style-homepage' },
+  { label: '原作仓库', url: originalRepoUrl },
   { label: '模型来源', url: 'https://github.com/kiraio-moe/Schale-Archive' }
 ]
 </script>
@@ -49,6 +53,23 @@ const links = [
     </nav>
     <footer class="about-footer">
       <p class="about-copyright">© {{ copyrightYear }} {{ authorName }}</p>
+      <p class="about-credits">
+        原作者：<a
+          class="about-credits-link css-cursor-hover-enabled"
+          :href="originalAuthorUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ originalAuthor }}</a
+        >
+        · 原作仓库：
+        <a
+          class="about-credits-link css-cursor-hover-enabled"
+          :href="originalRepoUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ originalRepoUrl }}</a
+        >
+      </p>
       <p class="about-build">
         {{ t.buildVersion || 'Build' }}
         <a
@@ -151,9 +172,24 @@ const links = [
 }
 
 .about-copyright,
-.about-made-by,
+.about-credits,
 .about-build {
   margin: 0;
+}
+
+.about-credits {
+  word-break: break-all;
+}
+
+.about-credits-link {
+  color: #4ec3f5;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.about-credits-link:hover {
+  color: #003153;
+  text-decoration: underline;
 }
 
 .about-build-link {

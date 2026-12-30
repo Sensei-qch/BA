@@ -241,6 +241,8 @@ export interface TranslateConfig {
   settingsLobbyArrowKeys?: string
   settingsLobbyArrowKeysDesc?: string
   settingsReducedMotion?: string
+  settingsStaticMode?: string
+  settingsStaticModeDesc?: string
   guidePrev?: string
   guideNext?: string
   guideSkip?: string

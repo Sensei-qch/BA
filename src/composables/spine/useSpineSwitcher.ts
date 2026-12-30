@@ -7,6 +7,7 @@ import type { ModalReturn } from '@arco-design/web-vue'
 import { prefersReducedMotionNow } from '@/composables/useReducedMotion'
 import { consumeLocaleChangePending } from '@/composables/useConfig'
 import { useSettings } from '@/composables/useSettings'
+import { requestFreeze } from '@/composables/useStaticRender'
 import { useCharacterSelect } from '@/composables/useCharacterSelect'
 import type { AppConfig } from '@/types/config'
 import { retryAsync } from '@/utils/retry'
@@ -99,7 +100,7 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
   // 首帧加载才受「开场演出」偏好约束；手动切换角色始终播放各自的入场
   let introDecided = false
 
-  const { shouldPlayIntro, markIntroSeen } = useSettings()
+  const { shouldPlayIntro, markIntroSeen, staticMode } = useSettings()
 
   const changeL2D = (value: boolean) => {
     emit('update:changeL2D', value)
@@ -117,7 +118,7 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
     gaze.attach(spine)
     pat.attach(spine)
     boneDrag.attach(spine)
-    if (!prefersReducedMotionNow()) {
+    if (!prefersReducedMotionNow() && !staticMode.value) {
       randomClips.start()
     }
   }
@@ -245,6 +246,7 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
     const playStartIdle =
       !skipIntroForLocale &&
       !prefersReducedMotionNow() &&
+      !staticMode.value &&
       animation.state.data.skeletonData.findAnimation(startIdle) &&
       (!isInitialLoad || shouldPlayIntro())
     if (playStartIdle) {
@@ -294,6 +296,8 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
 
     animationReady = true
     pointer.addEventListenersToCanvas()
+    // 静态模式：新角色摆好 Idle 后渲染几帧再冻结定格
+    requestFreeze()
   }
 
   const setL2D = (num: L2DTarget): Promise<void> => {
@@ -354,6 +358,8 @@ export function useSpineSwitcher(deps: SpineSwitcherDeps) {
     talkPlayer.attachEventListener(animation.state)
     animationReady = true
     pointer.addEventListenersToCanvas()
+    // 静态模式：返回大厅装配的角色渲染几帧后冻结定格
+    requestFreeze()
   }
 
   const stopAllVoiceAndCleanup = () => {

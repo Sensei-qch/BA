@@ -169,13 +169,15 @@ translate:
   settingsIntroDesc: 手动切换角色时始终播放各自的入场演出。
   settingsIntroAlways: 每次进入
   settingsIntroOnce: 仅首次访问
-  settingsClickFx: 点击特效
-  settingsClickFxDesc: 点击页面时的蔚蓝档案风格特效。
+  settingsClickFx: 鼠标与点击特效
+  settingsClickFxDesc: 启用蔚蓝档案风格光标与点击特效；关闭后恢复系统光标。系统开启「减少动效」时点击特效自动停用。
   settingsLobbyArrowKeys: 方向键切换角色
   settingsLobbyArrowKeysDesc: 大厅界面展开时，按键盘 ← / → 切换回忆大厅角色（与底部箭头相同；全屏观赏或输入框聚焦时不响应）。
   settingsReducedMotion: 系统已开启「减少动效」，演出相关选项暂不生效。
   settingsPageZoom: 页面缩放
   settingsPageZoomDesc: 调整整个页面的显示比例，让内容更大或更紧凑。
+  settingsStaticMode: 静态模式
+  settingsStaticModeDesc: 角色渲染一帧后定格，并停止背景与音乐播放器的动效，降低耗电。音乐播放本身不受影响。
   guidePrev: 上一步
   guideNext: 下一步
   guideSkip: 跳过

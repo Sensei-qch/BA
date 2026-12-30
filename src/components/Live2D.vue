@@ -4,6 +4,12 @@ import * as PIXI from 'pixi.js'
 import { ref, onMounted, onUnmounted, onActivated, onDeactivated, computed } from 'vue'
 import { useConfig } from '@/composables/useConfig'
 import { tryCreatePixiApp } from '@/composables/spine/createPixiApp'
+import { staticMode } from '@/composables/useSettings'
+import {
+  registerStaticApp,
+  unregisterStaticApp,
+  requestFreeze
+} from '@/composables/useStaticRender'
 
 const { configs } = useConfig()
 const LIVE2D_TIME_SCALE = 0.8
@@ -56,6 +62,7 @@ onMounted(async () => {
   })
   if (!pixiApp || isUnmounted) return
   app = pixiApp
+  registerStaticApp(pixiApp)
 
   l2dContainer.value.appendChild(pixiApp.canvas as HTMLCanvasElement)
 
@@ -108,6 +115,8 @@ onMounted(async () => {
         spine.state.timeScale = LIVE2D_TIME_SCALE
         spine.state.setAnimation(0, 'Idle_01', true)
       }
+      // 静态模式：Idle 姿势就位后渲染几帧再冻结定格
+      requestFreeze()
     })
   } catch (error) {
     console.error('Live2D 加载失败:', error)
@@ -117,7 +126,11 @@ onMounted(async () => {
 // keep-alive 缓存（路由离开）期间停止/恢复 PIXI 渲染循环，避免不可见 canvas 空转耗电耗 GPU
 // （onActivated 在首次挂载时也会触发，此时 app 可能尚未创建或 ticker 已在运行，判空后调用无副作用）
 onActivated(() => {
-  app?.ticker.start()
+  if (staticMode.value) {
+    requestFreeze()
+  } else {
+    app?.ticker.start()
+  }
 })
 
 onDeactivated(() => {
@@ -132,6 +145,7 @@ onUnmounted(() => {
     spine.destroy()
     spine = null
   }
+  if (app) unregisterStaticApp(app)
   if (app) {
     // PIXI 8：baseTexture 选项更名为 textureSource
     app.destroy(true, { children: true, texture: true, textureSource: true })

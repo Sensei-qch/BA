@@ -468,4 +468,14 @@ if (import.meta.env.DEV) {
     transform: rotate(180deg) translateX(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
   }
 }
+
+/* 静态模式：切换箭头固定在静止位置（与减少动效一致） */
+:global(html.static-mode) #change button {
+  animation: none;
+  transform: translateX(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
+}
+
+:global(html.static-mode) #change button:last-child {
+  transform: rotate(180deg) translateX(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
+}
 </style>

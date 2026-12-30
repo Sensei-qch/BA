@@ -174,6 +174,8 @@ export default defineConfig(async ({ mode }): Promise<UserConfig> => {
         // 只预缓存壳资源（HTML/JS/CSS/图标），Live2D 模型体量大且按需加载，
         // 交给下方 runtimeCaching 在前台切换角色时缓存，避免首装预缓存数百 MB
         globPatterns: ['**/*.{html,js,css,webmanifest,svg}'],
+        // 点击特效 426KB 由 Cursor.vue 在加载屏结束后按需动态 import，不进首装预缓存
+        globIgnores: ['**/assets/click-fx-*.js'],
         // SPA 导航回退（navigateFallback 默认为 index.html）不拦截静态资源直链：
         // URL 带文件扩展名时不返回 index.html，直接走网络，避免图片/媒体/CSS 直链被回退成首页
         navigateFallbackDenylist: [/\.[a-zA-Z0-9]{1,10}(\?.*)?$/],

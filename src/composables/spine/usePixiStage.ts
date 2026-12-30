@@ -1,6 +1,8 @@
 import { ref, onMounted, onActivated, onDeactivated, onUnmounted, type Ref } from 'vue'
 import * as PIXI from 'pixi.js'
 import { tryCreatePixiApp } from './createPixiApp'
+import { staticMode } from '@/composables/useSettings'
+import { registerStaticApp, unregisterStaticApp, requestFreeze } from '@/composables/useStaticRender'
 
 /**
  * 舞台对外回调：应用层（useSpineLifecycle）注入，角色逻辑（useSpineSwitcher）不直接知情。
@@ -63,6 +65,7 @@ export function usePixiStage(hooks: PixiStageHooks): PixiStage {
     l2d = app
     canvas = app.canvas as HTMLCanvasElement
     spineLayer = app.stage
+    registerStaticApp(app)
     return app
   })
 
@@ -121,9 +124,16 @@ export function usePixiStage(hooks: PixiStageHooks): PixiStage {
       }
       // appReady resolve 前组件可能已停用/卸载——不要把 ticker 重新拉起
       if (!viewActive || isComponentUnmounted) return
-      app.ticker.start()
-      addCanvasToBackground()
-      hooks.onStageActivated()
+      if (staticMode.value) {
+        // 静态模式：装配角色后渲染几帧再冻结，保持定格画面
+        addCanvasToBackground()
+        hooks.onStageActivated()
+        requestFreeze()
+      } else {
+        app.ticker.start()
+        addCanvasToBackground()
+        hooks.onStageActivated()
+      }
     })
   })
 
@@ -138,6 +148,7 @@ export function usePixiStage(hooks: PixiStageHooks): PixiStage {
       clearTimeout(canvasRetryTimer)
       canvasRetryTimer = null
     }
+    if (l2d) unregisterStaticApp(l2d)
     // 先摘交互/指针监听（hooks），再销毁 app——保持原单文件时代的同帧清理顺序
     hooks.beforeDestroy()
     canvas?.removeEventListener('webglcontextlost', handleContextLost)
