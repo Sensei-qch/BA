@@ -470,11 +470,6 @@ onBeforeUnmount(() => {
   }
 }
 
-/* 静态模式：跑马灯停滚（文本定格在开头） */
-:global(html.static-mode) .music-banner__marquee.is-active {
-  animation: none;
-}
-
 /* 播放/暂停与下一首：半透黑底白图标圆钮（压在海报上） */
 .music-banner__actions {
   position: absolute;
@@ -654,11 +649,6 @@ onBeforeUnmount(() => {
   .music-banner.is-mini .music-banner__cover {
     animation: none;
   }
-}
-
-/* 静态模式：唱片停转 */
-:global(html.static-mode) .music-banner.is-mini .music-banner__cover {
-  animation: none;
 }
 
 /* ---- 极小/短窗紧凑档（≤495px 移动档 ∪ max-height:768px 矮窗档）----

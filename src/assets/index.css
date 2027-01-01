@@ -292,3 +292,20 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+/* 静态模式：背景切换箭头、音乐跑马灯与唱片停在当前位置。
+   必须写在全局样式表中——scoped 样式里的 :global(html.static-mode) 会被
+   Vue 编译器错误地输出一条裸 html.static-mode 规则，把 transform 应用到根元素导致整页倒置。 */
+html.static-mode #change button {
+  animation: none;
+  transform: translateX(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
+}
+
+html.static-mode #change button:last-child {
+  transform: rotate(180deg) translateX(clamp(calc(30px * var(--page-scale, 1)), calc(1.875 * var(--u)), 100vw));
+}
+
+html.static-mode .music-banner__marquee.is-active,
+html.static-mode .music-banner.is-mini .music-banner__cover {
+  animation: none;
+}
